@@ -1,0 +1,18 @@
+{
+  "id": "hamzaibrahim44/phase3-transformer-batch",
+  "title": "phase3-transformer-batch",
+  "code_file": "phase3-transformer-batch.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "hamzaibrahim44/swan-sf-cycle24-windows"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

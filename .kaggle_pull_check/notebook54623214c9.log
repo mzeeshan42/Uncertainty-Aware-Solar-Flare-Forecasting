@@ -1,0 +1,68 @@
+[{"stream_name":"stderr","time":6.862551049,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.862584068,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.862589585,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.862593295,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.430637332,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.430666557,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.4306710129999995,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.430674498,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.559994088,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":10.560611484,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":10.560627553,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":10.560639328,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.560643464,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":10.56064731,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":10.560650632,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":10.560653909,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":10.560657534,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":10.560660735999999,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":10.560664152,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":10.56066751,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":10.5606724,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":10.560695751,"data":"FileNotFoundError                         Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":10.560699859,"data":"/tmp/ipykernel_23/2967470651.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":10.560703957,"data":"     14 WINDOW_ROWS = 60\n"}
+,{"stream_name":"stderr","time":10.560707869,"data":"     15 \n"}
+,{"stream_name":"stderr","time":10.560711865,"data":"---\u003e 16 meta_all = pd.read_parquet(meta_path)\n"}
+,{"stream_name":"stderr","time":10.560715921,"data":"     17 ts_all = pd.read_parquet(ts_path)\n"}
+,{"stream_name":"stderr","time":10.560719281,"data":"     18 print(f\"loaded meta: {len(meta_all)} windows, ts: {len(ts_all)} timestep-rows\")\n"}
+,{"stream_name":"stderr","time":10.560722848,"data":"\n"}
+,{"stream_name":"stderr","time":10.560726025,"data":"/usr/local/lib/python3.13/dist-packages/pandas/io/parquet.py in read_parquet(path, engine, columns, storage_options, use_nullable_dtypes, dtype_backend, filesystem, filters, **kwargs)\n"}
+,{"stream_name":"stderr","time":10.560740813,"data":"    667     check_dtype_backend(dtype_backend)\n"}
+,{"stream_name":"stderr","time":10.560744384,"data":"    668 \n"}
+,{"stream_name":"stderr","time":10.560747509,"data":"--\u003e 669     return impl.read(\n"}
+,{"stream_name":"stderr","time":10.560750792,"data":"    670         path,\n"}
+,{"stream_name":"stderr","time":10.560754002,"data":"    671         columns=columns,\n"}
+,{"stream_name":"stderr","time":10.56075725,"data":"\n"}
+,{"stream_name":"stderr","time":10.560760319,"data":"/usr/local/lib/python3.13/dist-packages/pandas/io/parquet.py in read(self, path, columns, filters, use_nullable_dtypes, dtype_backend, storage_options, filesystem, **kwargs)\n"}
+,{"stream_name":"stderr","time":10.560763967,"data":"    256         if manager == \"array\":\n"}
+,{"stream_name":"stderr","time":10.560767244,"data":"    257             to_pandas_kwargs[\"split_blocks\"] = True\n"}
+,{"stream_name":"stderr","time":10.56077079,"data":"--\u003e 258         path_or_handle, handles, filesystem = _get_path_or_handle(\n"}
+,{"stream_name":"stderr","time":10.560779935,"data":"    259             path,\n"}
+,{"stream_name":"stderr","time":10.560783163,"data":"    260             filesystem,\n"}
+,{"stream_name":"stderr","time":10.560798099,"data":"\n"}
+,{"stream_name":"stderr","time":10.560801967,"data":"/usr/local/lib/python3.13/dist-packages/pandas/io/parquet.py in _get_path_or_handle(path, fs, storage_options, mode, is_dir)\n"}
+,{"stream_name":"stderr","time":10.560806,"data":"    139         # fsspec resources can also point to directories\n"}
+,{"stream_name":"stderr","time":10.560810068,"data":"    140         # this branch is used for example when reading from non-fsspec URLs\n"}
+,{"stream_name":"stderr","time":10.56081406,"data":"--\u003e 141         handles = get_handle(\n"}
+,{"stream_name":"stderr","time":10.56081782,"data":"    142             path_or_handle, mode, is_text=False, storage_options=storage_options\n"}
+,{"stream_name":"stderr","time":10.560821167,"data":"    143         )\n"}
+,{"stream_name":"stderr","time":10.560824305,"data":"\n"}
+,{"stream_name":"stderr","time":10.56082733,"data":"/usr/local/lib/python3.13/dist-packages/pandas/io/common.py in get_handle(path_or_buf, mode, encoding, compression, memory_map, is_text, errors, storage_options)\n"}
+,{"stream_name":"stderr","time":10.560830888,"data":"    880         else:\n"}
+,{"stream_name":"stderr","time":10.560834002,"data":"    881             # Binary mode\n"}
+,{"stream_name":"stderr","time":10.560837203,"data":"--\u003e 882             handle = open(handle, ioargs.mode)\n"}
+,{"stream_name":"stderr","time":10.560840431,"data":"    883         handles.append(handle)\n"}
+,{"stream_name":"stderr","time":10.560843639,"data":"    884 \n"}
+,{"stream_name":"stderr","time":10.560846748,"data":"\n"}
+,{"stream_name":"stderr","time":10.56084982,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/out/swan_sf_cycle24_windows_meta.parquet'\n"}
+,{"stream_name":"stderr","time":10.560853281,"data":"\n"}
+,{"stream_name":"stderr","time":12.737518958999999,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12.73754993,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12.873850487,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12.87388967,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":13.605427242,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":13.678540919,"data":"[NbConvertApp] Writing 58181 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":16.114706504,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":16.774193937,"data":"[NbConvertApp] Writing 500297 bytes to __results__.html\n"}
+]

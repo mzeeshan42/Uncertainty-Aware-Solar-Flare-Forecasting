@@ -1,0 +1,1810 @@
+[{"stream_name":"stderr","time":10.863523852,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.863579854,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.312823363,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.312856295,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.312866317,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.312869399,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.00853204,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.008560688,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.008564131,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.008567068,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":55.590659828,"data":"loaded meta: 331185 windows, ts: 19871100 timestep-rows\n"}
+,{"stream_name":"stdout","time":58.615995452,"data":"dropping 34555 windows (34555 with NaN features, 0 with != 60 timesteps); of which M-positive: 11, X-positive: 1\n"}
+,{"stream_name":"stdout","time":66.907490199,"data":"X shape: (296630, 60, 17)\n"}
+,{"stream_name":"stdout","time":66.907537997,"data":"positive rate: 0.00025 (75 / 296630)\n"}
+,{"stream_name":"stdout","time":66.907544079,"data":"regions: 3075\n"}
+,{"stream_name":"stdout","time":66.907548316,"data":"partitions: [1, 2, 3, 4, 5]\n"}
+,{"stream_name":"stdout","time":66.907558,"data":"PHASE 3 CELL_1 (load + reshape): DONE\n"}
+,{"stream_name":"stdout","time":81.500141211,"data":"training on: cuda\n"}
+,{"stream_name":"stdout","time":81.500181348,"data":"PHASE 3 CELL_2 (helper functions defined): DONE\n"}
+,{"stream_name":"stdout","time":81.701884608,"data":"\n"}
+,{"stream_name":"stdout","time":81.701958869,"data":"=== fold 1 seed 0: test = partition 1 ===\n"}
+,{"stream_name":"stderr","time":83.870108049,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:197: RuntimeWarning: overflow encountered in multiply\n"}
+,{"stream_name":"stderr","time":83.87014379,"data":"  x = um.multiply(x, x, out=x)\n"}
+,{"stream_name":"stderr","time":83.87014981,"data":"\n"}
+,{"stream_name":"stderr","time":83.870154733,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:197: RuntimeWarning: overflow encountered in multiply\n"}
+,{"stream_name":"stderr","time":83.870160296,"data":"  x = um.multiply(x, x, out=x)\n"}
+,{"stream_name":"stdout","time":85.885762644,"data":"  train: 157641 windows / 1673 regions, pos=54; val: 33887 windows, pos=3; cal: 35913 windows, pos=2; test: 69189 windows, pos=16\n"}
+,{"stream_name":"stdout","time":102.221603525,"data":"    epoch 00  train_loss=0.0922  val_loss=0.0609\n"}
+,{"stream_name":"stdout","time":107.884356187,"data":"    epoch 01  train_loss=0.0295  val_loss=0.0270\n"}
+,{"stream_name":"stdout","time":113.547269629,"data":"    epoch 02  train_loss=0.0194  val_loss=0.0360\n"}
+,{"stream_name":"stdout","time":119.2141322,"data":"    epoch 03  train_loss=0.0150  val_loss=0.0468\n"}
+,{"stream_name":"stdout","time":124.995597452,"data":"    epoch 04  train_loss=0.0123  val_loss=0.0341\n"}
+,{"stream_name":"stdout","time":130.708447268,"data":"    epoch 05  train_loss=0.0107  val_loss=0.0433\n"}
+,{"stream_name":"stdout","time":136.381595121,"data":"    epoch 06  train_loss=0.0091  val_loss=0.0258\n"}
+,{"stream_name":"stdout","time":142.035721959,"data":"    epoch 07  train_loss=0.0088  val_loss=0.0267\n"}
+,{"stream_name":"stdout","time":147.746396657,"data":"    epoch 08  train_loss=0.0077  val_loss=0.0228\n"}
+,{"stream_name":"stdout","time":153.387166821,"data":"    epoch 09  train_loss=0.0065  val_loss=0.0240\n"}
+,{"stream_name":"stdout","time":159.126745036,"data":"    epoch 10  train_loss=0.0055  val_loss=0.0189\n"}
+,{"stream_name":"stdout","time":164.814168305,"data":"    epoch 11  train_loss=0.0064  val_loss=0.0229\n"}
+,{"stream_name":"stdout","time":170.449385991,"data":"    epoch 12  train_loss=0.0055  val_loss=0.0336\n"}
+,{"stream_name":"stdout","time":176.176864103,"data":"    epoch 13  train_loss=0.0048  val_loss=0.0163\n"}
+,{"stream_name":"stdout","time":181.802444793,"data":"    epoch 14  train_loss=0.0035  val_loss=0.0175\n"}
+,{"stream_name":"stdout","time":187.44687534,"data":"    epoch 15  train_loss=0.0047  val_loss=0.0233\n"}
+,{"stream_name":"stdout","time":193.12096352,"data":"    epoch 16  train_loss=0.0049  val_loss=0.0224\n"}
+,{"stream_name":"stdout","time":198.749266199,"data":"    epoch 17  train_loss=0.0034  val_loss=0.0225\n"}
+,{"stream_name":"stdout","time":204.559641885,"data":"    epoch 18  train_loss=0.0034  val_loss=0.0114\n"}
+,{"stream_name":"stdout","time":210.52552098,"data":"    epoch 19  train_loss=0.0029  val_loss=0.0162\n"}
+,{"stream_name":"stdout","time":216.544811223,"data":"    epoch 20  train_loss=0.0030  val_loss=0.0169\n"}
+,{"stream_name":"stdout","time":222.547231084,"data":"    epoch 21  train_loss=0.0030  val_loss=0.0168\n"}
+,{"stream_name":"stdout","time":228.55155047,"data":"    epoch 22  train_loss=0.0033  val_loss=0.0148\n"}
+,{"stream_name":"stdout","time":234.571825793,"data":"    epoch 23  train_loss=0.0031  val_loss=0.0120\n"}
+,{"stream_name":"stdout","time":234.571867327,"data":"    early stopping at epoch 23\n"}
+,{"stream_name":"stdout","time":234.571875159,"data":"  wall clock: 141.5s, best val loss: 0.0114\n"}
+,{"stream_name":"stderr","time":235.17056172,"data":"/tmp/ipykernel_23/107002851.py:132: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":235.17059853,"data":"  return 1.0 / (1.0 + np.exp(-z))\n"}
+,{"stream_name":"stderr","time":235.170605198,"data":"\n"}
+,{"stream_name":"stderr","time":235.170610847,"data":"/tmp/ipykernel_23/107002851.py:132: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":235.170616153,"data":"  return 1.0 / (1.0 + np.exp(-z))\n"}
+,{"stream_name":"stdout","time":236.350116149,"data":"[progress] fold-seed 1/25 done, elapsed 2.6m, est. remaining ~61.9m\n"}
+,{"stream_name":"stdout","time":236.350169794,"data":"\n"}
+,{"stream_name":"stdout","time":236.350176194,"data":"=== fold 1 seed 1: test = partition 1 ===\n"}
+,{"stream_name":"stderr","time":238.597813066,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:197: RuntimeWarning: overflow encountered in multiply\n"}
+,{"stream_name":"stderr","time":238.597849043,"data":"  x = um.multiply(x, x, out=x)\n"}
+,{"stream_name":"stderr","time":238.597856383,"data":"\n"}
+,{"stream_name":"stderr","time":238.597862321,"data":"/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:197: RuntimeWarning: overflow encountered in multiply\n"}
+,{"stream_name":"stderr","time":238.597883709,"data":"  x = um.multiply(x, x, out=x)\n"}
+,{"stream_name":"stdout","time":240.669095495,"data":"  train: 159323 windows / 1673 regions, pos=34; val: 32795 windows, pos=14; cal: 35323 windows, pos=11; test: 69189 windows, pos=16\n"}
+,{"stream_name":"stdout","time":246.945155911,"data":"    epoch 00  train_loss=0.0714  val_loss=0.0566\n"}
+,{"stream_name":"stdout","time":252.938851144,"data":"    epoch 01  train_loss=0.0210  val_loss=0.0259\n"}
+,{"stream_name":"stdout","time":258.776484353,"data":"    epoch 02  train_loss=0.0110  val_loss=0.0312\n"}
+,{"stream_name":"stdout","time":264.572466511,"data":"    epoch 03  train_loss=0.0082  val_loss=0.0304\n"}
+,{"stream_name":"stdout","time":270.319944927,"data":"    epoch 04  train_loss=0.0077  val_loss=0.0310\n"}
+,{"stream_name":"stdout","time":276.234329751,"data":"    epoch 05  train_loss=0.0054  val_loss=0.0305\n"}
+,{"stream_name":"stdout","time":282.364561889,"data":"    epoch 06  train_loss=0.0051  val_loss=0.0281\n"}
+,{"stream_name":"stdout","time":282.364596178,"data":"    early stopping at epoch 6\n"}
+,{"stream_name":"stdout","time":282.364603281,"data":"  wall clock: 41.5s, best val loss: 0.0259\n"}
+,{"stream_name":"stdout","time":292.52093485,"data":"[progress] fold-seed 2/25 done, elapsed 3.5m, est. remaining ~40.4m\n"}
+,{"stream_name":"stdout","time":292.52098083,"data":"\n"}
+,{"stream_name":"stdout","time":292.520985275,"data":"=== fold 1 seed 2: test = partition 1 ===\n"}
+,{"stream_name":"stdout","time":296.896726632,"data":"  train: 161562 windows / 1673 regions, pos=38; val: 33042 windows, pos=10; cal: 32837 windows, pos=11; test: 69189 windows, pos=16\n"}
+,{"stream_name":"stdout","time":303.340252776,"data":"    epoch 00  train_loss=0.0858  val_loss=0.1142\n"}
+,{"stream_name":"stdout","time":309.593384662,"data":"    epoch 01  train_loss=0.0295  val_loss=0.0514\n"}
+,{"stream_name":"stdout","time":315.860838494,"data":"    epoch 02  train_loss=0.0178  val_loss=0.0277\n"}
+,{"stream_name":"stdout","time":322.071297164,"data":"    epoch 03  train_loss=0.0126  val_loss=0.0338\n"}
+,{"stream_name":"stdout","time":328.194698994,"data":"    epoch 04  train_loss=0.0107  val_loss=0.0312\n"}
+,{"stream_name":"stdout","time":334.130983962,"data":"    epoch 05  train_loss=0.0093  val_loss=0.0318\n"}
+,{"stream_name":"stdout","time":340.066359041,"data":"    epoch 06  train_loss=0.0081  val_loss=0.0257\n"}
+,{"stream_name":"stdout","time":346.047622836,"data":"    epoch 07  train_loss=0.0090  val_loss=0.0360\n"}
+,{"stream_name":"stdout","time":351.986436854,"data":"    epoch 08  train_loss=0.0084  val_loss=0.0302\n"}
+,{"stream_name":"stdout","time":358.006768842,"data":"    epoch 09  train_loss=0.0061  val_loss=0.0265\n"}
+,{"stream_name":"stdout","time":364.091789334,"data":"    epoch 10  train_loss=0.0058  val_loss=0.0362\n"}
+,{"stream_name":"stdout","time":370.090496293,"data":"    epoch 11  train_loss=0.0063  val_loss=0.0317\n"}
+,{"stream_name":"stdout","time":370.090540569,"data":"    early stopping at epoch 11\n"}
+,{"stream_name":"stdout","time":370.090546902,"data":"  wall clock: 73.0s, best val loss: 0.0257\n"}
+,{"stream_name":"stderr","time":370.69715082,"data":"/tmp/ipykernel_23/107002851.py:144: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":370.697218784,"data":"  p = 1.0 / (1.0 + np.exp(-(a * z + b)))\n"}
+,{"stream_name":"stderr","time":370.697228055,"data":"/tmp/ipykernel_23/107002851.py:161: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":370.697235414,"data":"  return 1.0 / (1.0 + np.exp(-(self.a * z + self.b)))\n"}
+,{"stream_name":"stderr","time":370.697255446,"data":"\n"}
+,{"stream_name":"stderr","time":370.697259952,"data":"/tmp/ipykernel_23/107002851.py:144: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":370.69726437,"data":"  p = 1.0 / (1.0 + np.exp(-(a * z + b)))\n"}
+,{"stream_name":"stderr","time":370.697268536,"data":"/tmp/ipykernel_23/107002851.py:161: RuntimeWarning: overflow encountered in exp\n"}
+,{"stream_name":"stderr","time":370.697272971,"data":"  return 1.0 / (1.0 + np.exp(-(self.a * z + self.b)))\n"}
+,{"stream_name":"stdout","time":371.623669673,"data":"[progress] fold-seed 3/25 done, elapsed 4.8m, est. remaining ~35.4m\n"}
+,{"stream_name":"stdout","time":371.623738542,"data":"\n"}
+,{"stream_name":"stdout","time":371.623748152,"data":"=== fold 1 seed 3: test = partition 1 ===\n"}
+,{"stream_name":"stdout","time":376.045928599,"data":"  train: 162673 windows / 1673 regions, pos=42; val: 34499 windows, pos=9; cal: 30269 windows, pos=8; test: 69189 windows, pos=16\n"}
+,{"stream_name":"stdout","time":382.405516946,"data":"    epoch 00  train_loss=0.0919  val_loss=0.0457\n"}
+,{"stream_name":"stdout","time":388.429186732,"data":"    epoch 01  train_loss=0.0195  val_loss=0.0390\n"}
+,{"stream_name":"stdout","time":394.417734462,"data":"    epoch 02  train_loss=0.0131  val_loss=0.0358\n"}
+,{"stream_name":"stdout","time":400.336191462,"data":"    epoch 03  train_loss=0.0092  val_loss=0.0379\n"}
+,{"stream_name":"stdout","time":406.364322743,"data":"    epoch 04  train_loss=0.0086  val_loss=0.0420\n"}
+,{"stream_name":"stdout","time":412.366914247,"data":"    epoch 05  train_loss=0.0070  val_loss=0.0470\n"}
+,{"stream_name":"stdout","time":418.54059124,"data":"    epoch 06  train_loss=0.0063  val_loss=0.0445\n"}
+,{"stream_name":"stdout","time":424.807221276,"data":"    epoch 07  train_loss=0.0053  val_loss=0.0219\n"}
+,{"stream_name":"stdout","time":431.043226725,"data":"    epoch 08  train_loss=0.0055  val_loss=0.0265\n"}
+,{"stream_name":"stdout","time":437.316505113,"data":"    epoch 09  train_loss=0.0047  val_loss=0.0193\n"}
+,{"stream_name":"stdout","time":443.604640923,"data":"    epoch 10  train_loss=0.0052  val_loss=0.0297\n"}
+,{"stream_name":"stdout","time":449.926900658,"data":"    epoch 11  train_loss=0.0044  val_loss=0.0221\n"}
+,{"stream_name":"stdout","time":456.186567272,"data":"    epoch 12  train_loss=0.0040  val_loss=0.0351\n"}
+,{"stream_name":"stdout","time":462.417183707,"data":"    epoch 13  train_loss=0.0034  val_loss=0.0261\n"}
+,{"stream_name":"stdout","time":468.533925935,"data":"    epoch 14  train_loss=0.0034  val_loss=0.0252\n"}
+,{"stream_name":"stdout","time":468.533971999,"data":"    early stopping at epoch 14\n"}
+,{"stream_name":"stdout","time":468.533978201,"data":"  wall clock: 92.3s, best val loss: 0.0193\n"}
+,{"stream_name":"stdout","time":470.72604932,"data":"[progress] fold-seed 4/25 done, elapsed 6.5m, est. remaining ~34.0m\n"}
+,{"stream_name":"stdout","time":470.726090817,"data":"\n"}
+,{"stream_name":"stdout","time":470.726099335,"data":"=== fold 1 seed 4: test = partition 1 ===\n"}
+,{"stream_name":"stdout","time":475.091951927,"data":"  train: 161693 windows / 1673 regions, pos=53; val: 34031 windows, pos=2; cal: 31717 windows, pos=4; test: 69189 windows, pos=16\n"}
+,{"stream_name":"stdout","time":481.540618576,"data":"    epoch 00  train_loss=0.0956  val_loss=0.0389\n"}
+,{"stream_name":"stdout","time":487.73205798,"data":"    epoch 01  train_loss=0.0369  val_loss=0.0302\n"}
+,{"stream_name":"stdout","time":493.964181019,"data":"    epoch 02  train_loss=0.0214  val_loss=0.0323\n"}
+,{"stream_name":"stdout","time":500.22342419,"data":"    epoch 03  train_loss=0.0182  val_loss=0.0209\n"}
+,{"stream_name":"stdout","time":506.504317231,"data":"    epoch 04  train_loss=0.0156  val_loss=0.0187\n"}
+,{"stream_name":"stdout","time":512.639852565,"data":"    epoch 05  train_loss=0.0135  val_loss=0.0150\n"}
+,{"stream_name":"stdout","time":518.622363664,"data":"    epoch 06  train_loss=0.0115  val_loss=0.0101\n"}
+,{"stream_name":"stdout","time":524.740646709,"data":"    epoch 07  train_loss=0.0119  val_loss=0.0134\n"}
+,{"stream_name":"stdout","time":531.02187718,"data":"    epoch 08  train_loss=0.0107  val_loss=0.0154\n"}
+,{"stream_name":"stdout","time":537.117367398,"data":"    epoch 09  train_loss=0.0094  val_loss=0.0136\n"}
+,{"stream_name":"stdout","time":543.117804834,"data":"    epoch 10  train_loss=0.0087  val_loss=0.0148\n"}
+,{"stream_name":"stdout","time":549.117128896,"data":"    epoch 11  train_loss=0.0075  val_loss=0.0164\n"}
+,{"stream_name":"stdout","time":549.117168511,"data":"    early stopping at epoch 11\n"}
+,{"stream_name":"stdout","time":549.11718033,"data":"  wall clock: 73.8s, best val loss: 0.0101\n"}
+,{"stream_name":"stdout","time":551.284593107,"data":"[progress] fold-seed 5/25 done, elapsed 7.8m, est. remaining ~31.3m\n"}
+,{"stream_name":"stdout","time":551.284639386,"data":"\n"}
+,{"stream_name":"stdout","time":551.284647776,"data":"=== fold 2 seed 0: test = partition 2 ===\n"}
+,{"stream_name":"stdout","time":555.467758476,"data":"  train: 152542 windows / 1562 regions, pos=45; val: 31588 windows, pos=7; cal: 32959 windows, pos=5; test: 79541 windows, pos=18\n"}
+,{"stream_name":"stdout","time":561.312836966,"data":"    epoch 00  train_loss=0.0927  val_loss=0.0523\n"}
+,{"stream_name":"stdout","time":567.081830364,"data":"    epoch 01  train_loss=0.0336  val_loss=0.0354\n"}
+,{"stream_name":"stdout","time":572.926500837,"data":"    epoch 02  train_loss=0.0243  val_loss=0.0298\n"}
+,{"stream_name":"stdout","time":578.517629568,"data":"    epoch 03  train_loss=0.0184  val_loss=0.0254\n"}
+,{"stream_name":"stdout","time":584.173929043,"data":"    epoch 04  train_loss=0.0153  val_loss=0.0191\n"}
+,{"stream_name":"stdout","time":589.742530621,"data":"    epoch 05  train_loss=0.0109  val_loss=0.0194\n"}
+,{"stream_name":"stdout","time":595.303840209,"data":"    epoch 06  train_loss=0.0115  val_loss=0.0263\n"}
+,{"stream_name":"stdout","time":600.882815748,"data":"    epoch 07  train_loss=0.0085  val_loss=0.0151\n"}
+,{"stream_name":"stdout","time":606.631699095,"data":"    epoch 08  train_loss=0.0076  val_loss=0.0165\n"}
+,{"stream_name":"stdout","time":612.551935011,"data":"    epoch 09  train_loss=0.0063  val_loss=0.0146\n"}
+,{"stream_name":"stdout","time":618.524237904,"data":"    epoch 10  train_loss=0.0060  val_loss=0.0232\n"}
+,{"stream_name":"stdout","time":624.434673984,"data":"    epoch 11  train_loss=0.0051  val_loss=0.0164\n"}
+,{"stream_name":"stdout","time":630.24878934,"data":"    epoch 12  train_loss=0.0046  val_loss=0.0132\n"}
+,{"stream_name":"stdout","time":636.06829614,"data":"    epoch 13  train_loss=0.0046  val_loss=0.0158\n"}
+,{"stream_name":"stdout","time":641.800680103,"data":"    epoch 14  train_loss=0.0046  val_loss=0.0194\n"}
+,{"stream_name":"stdout","time":647.672879865,"data":"    epoch 15  train_loss=0.0036  val_loss=0.0215\n"}
+,{"stream_name":"stdout","time":653.496095313,"data":"    epoch 16  train_loss=0.0043  val_loss=0.0202\n"}
+,{"stream_name":"stdout","time":659.321644134,"data":"    epoch 17  train_loss=0.0030  val_loss=0.0216\n"}
+,{"stream_name":"stdout","time":659.321724536,"data":"    early stopping at epoch 17\n"}
+,{"stream_name":"stdout","time":659.321734443,"data":"  wall clock: 103.7s, best val loss: 0.0132\n"}
+,{"stream_name":"stdout","time":661.384914971,"data":"[progress] fold-seed 6/25 done, elapsed 9.7m, est. remaining ~30.6m\n"}
+,{"stream_name":"stdout","time":661.384974448,"data":"\n"}
+,{"stream_name":"stdout","time":661.384979171,"data":"=== fold 2 seed 1: test = partition 2 ===\n"}
+,{"stream_name":"stdout","time":665.59566715,"data":"  train: 151845 windows / 1562 regions, pos=36; val: 33606 windows, pos=15; cal: 31638 windows, pos=6; test: 79541 windows, pos=18\n"}
+,{"stream_name":"stdout","time":671.63947548,"data":"    epoch 00  train_loss=0.1071  val_loss=0.0592\n"}
+,{"stream_name":"stdout","time":677.415005286,"data":"    epoch 01  train_loss=0.0208  val_loss=0.0400\n"}
+,{"stream_name":"stdout","time":683.237864439,"data":"    epoch 02  train_loss=0.0120  val_loss=0.0366\n"}
+,{"stream_name":"stdout","time":689.035524167,"data":"    epoch 03  train_loss=0.0094  val_loss=0.0548\n"}
+,{"stream_name":"stdout","time":694.836110539,"data":"    epoch 04  train_loss=0.0078  val_loss=0.0380\n"}
+,{"stream_name":"stdout","time":700.527798412,"data":"    epoch 05  train_loss=0.0059  val_loss=0.0448\n"}
+,{"stream_name":"stdout","time":706.451286286,"data":"    epoch 06  train_loss=0.0053  val_loss=0.0376\n"}
+,{"stream_name":"stdout","time":712.337894271,"data":"    epoch 07  train_loss=0.0057  val_loss=0.0280\n"}
+,{"stream_name":"stdout","time":718.133741599,"data":"    epoch 08  train_loss=0.0046  val_loss=0.0373\n"}
+,{"stream_name":"stdout","time":723.906620262,"data":"    epoch 09  train_loss=0.0038  val_loss=0.0374\n"}
+,{"stream_name":"stdout","time":729.538760406,"data":"    epoch 10  train_loss=0.0037  val_loss=0.0364\n"}
+,{"stream_name":"stdout","time":735.264821994,"data":"    epoch 11  train_loss=0.0040  val_loss=0.0401\n"}
+,{"stream_name":"stdout","time":741.068171635,"data":"    epoch 12  train_loss=0.0032  val_loss=0.0384\n"}
+,{"stream_name":"stdout","time":741.06821579,"data":"    early stopping at epoch 12\n"}
+,{"stream_name":"stdout","time":741.068223895,"data":"  wall clock: 75.3s, best val loss: 0.0280\n"}
+,{"stream_name":"stdout","time":742.411389501,"data":"[progress] fold-seed 7/25 done, elapsed 11.0m, est. remaining ~28.3m\n"}
+,{"stream_name":"stdout","time":742.411444105,"data":"\n"}
+,{"stream_name":"stdout","time":742.411449063,"data":"=== fold 2 seed 2: test = partition 2 ===\n"}
+,{"stream_name":"stdout","time":746.644460763,"data":"  train: 153073 windows / 1562 regions, pos=48; val: 31654 windows, pos=2; cal: 32362 windows, pos=7; test: 79541 windows, pos=18\n"}
+,{"stream_name":"stdout","time":752.744268509,"data":"    epoch 00  train_loss=0.0855  val_loss=0.0454\n"}
+,{"stream_name":"stdout","time":758.571701745,"data":"    epoch 01  train_loss=0.0263  val_loss=0.0248\n"}
+,{"stream_name":"stdout","time":764.372782685,"data":"    epoch 02  train_loss=0.0182  val_loss=0.0243\n"}
+,{"stream_name":"stdout","time":770.173860748,"data":"    epoch 03  train_loss=0.0163  val_loss=0.0451\n"}
+,{"stream_name":"stdout","time":775.919786345,"data":"    epoch 04  train_loss=0.0124  val_loss=0.0336\n"}
+,{"stream_name":"stdout","time":781.815095683,"data":"    epoch 05  train_loss=0.0119  val_loss=0.0194\n"}
+,{"stream_name":"stdout","time":787.550218821,"data":"    epoch 06  train_loss=0.0096  val_loss=0.0164\n"}
+,{"stream_name":"stdout","time":793.466269047,"data":"    epoch 07  train_loss=0.0086  val_loss=0.0119\n"}
+,{"stream_name":"stdout","time":799.31319012,"data":"    epoch 08  train_loss=0.0071  val_loss=0.0075\n"}
+,{"stream_name":"stdout","time":805.325890508,"data":"    epoch 09  train_loss=0.0068  val_loss=0.0125\n"}
+,{"stream_name":"stdout","time":811.217107255,"data":"    epoch 10  train_loss=0.0060  val_loss=0.0129\n"}
+,{"stream_name":"stdout","time":817.142683575,"data":"    epoch 11  train_loss=0.0051  val_loss=0.0092\n"}
+,{"stream_name":"stdout","time":823.083264625,"data":"    epoch 12  train_loss=0.0046  val_loss=0.0175\n"}
+,{"stream_name":"stdout","time":828.933068561,"data":"    epoch 13  train_loss=0.0038  val_loss=0.0073\n"}
+,{"stream_name":"stdout","time":834.930640941,"data":"    epoch 14  train_loss=0.0032  val_loss=0.0081\n"}
+,{"stream_name":"stdout","time":840.830649179,"data":"    epoch 15  train_loss=0.0042  val_loss=0.0203\n"}
+,{"stream_name":"stdout","time":846.848978444,"data":"    epoch 16  train_loss=0.0031  val_loss=0.0119\n"}
+,{"stream_name":"stdout","time":852.713077781,"data":"    epoch 17  train_loss=0.0036  val_loss=0.0140\n"}
+,{"stream_name":"stdout","time":858.654626232,"data":"    epoch 18  train_loss=0.0036  val_loss=0.0055\n"}
+,{"stream_name":"stdout","time":864.526536059,"data":"    epoch 19  train_loss=0.0029  val_loss=0.0174\n"}
+,{"stream_name":"stdout","time":870.378860744,"data":"    epoch 20  train_loss=0.0032  val_loss=0.0077\n"}
+,{"stream_name":"stdout","time":876.248548889,"data":"    epoch 21  train_loss=0.0024  val_loss=0.0143\n"}
+,{"stream_name":"stdout","time":882.035427199,"data":"    epoch 22  train_loss=0.0027  val_loss=0.0139\n"}
+,{"stream_name":"stdout","time":887.954310153,"data":"    epoch 23  train_loss=0.0025  val_loss=0.0170\n"}
+,{"stream_name":"stdout","time":887.954353285,"data":"    early stopping at epoch 23\n"}
+,{"stream_name":"stdout","time":887.954360276,"data":"  wall clock: 141.1s, best val loss: 0.0055\n"}
+,{"stream_name":"stdout","time":889.763739144,"data":"[progress] fold-seed 8/25 done, elapsed 13.5m, est. remaining ~28.6m\n"}
+,{"stream_name":"stdout","time":889.763771997,"data":"\n"}
+,{"stream_name":"stdout","time":889.763778346,"data":"=== fold 2 seed 3: test = partition 2 ===\n"}
+,{"stream_name":"stdout","time":894.007045982,"data":"  train: 152000 windows / 1562 regions, pos=37; val: 32451 windows, pos=9; cal: 32638 windows, pos=11; test: 79541 windows, pos=18\n"}
+,{"stream_name":"stdout","time":900.049532204,"data":"    epoch 00  train_loss=0.0777  val_loss=0.1140\n"}
+,{"stream_name":"stdout","time":905.943335551,"data":"    epoch 01  train_loss=0.0179  val_loss=0.0760\n"}
+,{"stream_name":"stdout","time":911.852828975,"data":"    epoch 02  train_loss=0.0113  val_loss=0.0562\n"}
+,{"stream_name":"stdout","time":917.775543907,"data":"    epoch 03  train_loss=0.0104  val_loss=0.0512\n"}
+,{"stream_name":"stdout","time":923.710531263,"data":"    epoch 04  train_loss=0.0079  val_loss=0.0620\n"}
+,{"stream_name":"stdout","time":929.400257683,"data":"    epoch 05  train_loss=0.0080  val_loss=0.0508\n"}
+,{"stream_name":"stdout","time":935.259194539,"data":"    epoch 06  train_loss=0.0071  val_loss=0.0773\n"}
+,{"stream_name":"stdout","time":941.184219564,"data":"    epoch 07  train_loss=0.0064  val_loss=0.0526\n"}
+,{"stream_name":"stdout","time":947.033787535,"data":"    epoch 08  train_loss=0.0058  val_loss=0.0380\n"}
+,{"stream_name":"stdout","time":952.838856939,"data":"    epoch 09  train_loss=0.0045  val_loss=0.0581\n"}
+,{"stream_name":"stdout","time":958.664047218,"data":"    epoch 10  train_loss=0.0039  val_loss=0.0669\n"}
+,{"stream_name":"stdout","time":964.611628136,"data":"    epoch 11  train_loss=0.0042  val_loss=0.0434\n"}
+,{"stream_name":"stdout","time":970.471837638,"data":"    epoch 12  train_loss=0.0030  val_loss=0.0423\n"}
+,{"stream_name":"stdout","time":976.174181059,"data":"    epoch 13  train_loss=0.0025  val_loss=0.0522\n"}
+,{"stream_name":"stdout","time":976.174256435,"data":"    early stopping at epoch 13\n"}
+,{"stream_name":"stdout","time":976.176543758,"data":"  wall clock: 82.0s, best val loss: 0.0380\n"}
+,{"stream_name":"stdout","time":977.898503687,"data":"[progress] fold-seed 9/25 done, elapsed 14.9m, est. remaining ~26.6m\n"}
+,{"stream_name":"stdout","time":977.898549293,"data":"\n"}
+,{"stream_name":"stdout","time":977.898556297,"data":"=== fold 2 seed 4: test = partition 2 ===\n"}
+,{"stream_name":"stdout","time":982.131269184,"data":"  train: 151105 windows / 1562 regions, pos=37; val: 32856 windows, pos=9; cal: 33128 windows, pos=11; test: 79541 windows, pos=18\n"}
+,{"stream_name":"stdout","time":988.099461566,"data":"    epoch 00  train_loss=0.0987  val_loss=0.0356\n"}
+,{"stream_name":"stdout","time":993.880643714,"data":"    epoch 01  train_loss=0.0240  val_loss=0.0194\n"}
+,{"stream_name":"stdout","time":999.524216752,"data":"    epoch 02  train_loss=0.0157  val_loss=0.0109\n"}
+,{"stream_name":"stdout","time":1005.367898321,"data":"    epoch 03  train_loss=0.0119  val_loss=0.0119\n"}
+,{"stream_name":"stdout","time":1011.126845859,"data":"    epoch 04  train_loss=0.0104  val_loss=0.0114\n"}
+,{"stream_name":"stdout","time":1016.925151236,"data":"    epoch 05  train_loss=0.0090  val_loss=0.0150\n"}
+,{"stream_name":"stdout","time":1022.615018293,"data":"    epoch 06  train_loss=0.0078  val_loss=0.0105\n"}
+,{"stream_name":"stdout","time":1028.168486737,"data":"    epoch 07  train_loss=0.0079  val_loss=0.0074\n"}
+,{"stream_name":"stdout","time":1033.858271517,"data":"    epoch 08  train_loss=0.0058  val_loss=0.0123\n"}
+,{"stream_name":"stdout","time":1039.439782084,"data":"    epoch 09  train_loss=0.0063  val_loss=0.0111\n"}
+,{"stream_name":"stdout","time":1045.024997686,"data":"    epoch 10  train_loss=0.0067  val_loss=0.0113\n"}
+,{"stream_name":"stdout","time":1050.649291771,"data":"    epoch 11  train_loss=0.0058  val_loss=0.0097\n"}
+,{"stream_name":"stdout","time":1056.239753786,"data":"    epoch 12  train_loss=0.0052  val_loss=0.0161\n"}
+,{"stream_name":"stdout","time":1056.239804523,"data":"    early stopping at epoch 12\n"}
+,{"stream_name":"stdout","time":1056.239817458,"data":"  wall clock: 73.9s, best val loss: 0.0074\n"}
+,{"stream_name":"stdout","time":1058.793331295,"data":"[progress] fold-seed 10/25 done, elapsed 16.3m, est. remaining ~24.4m\n"}
+,{"stream_name":"stdout","time":1058.793363783,"data":"\n"}
+,{"stream_name":"stdout","time":1058.793369813,"data":"=== fold 3 seed 0: test = partition 3 ===\n"}
+,{"stream_name":"stdout","time":1063.394144349,"data":"  train: 185348 windows / 1893 regions, pos=44; val: 34384 windows, pos=4; cal: 39086 windows, pos=14; test: 37812 windows, pos=13\n"}
+,{"stream_name":"stdout","time":1070.343589461,"data":"    epoch 00  train_loss=0.0835  val_loss=0.0456\n"}
+,{"stream_name":"stdout","time":1077.131676653,"data":"    epoch 01  train_loss=0.0306  val_loss=0.0202\n"}
+,{"stream_name":"stdout","time":1084.059094409,"data":"    epoch 02  train_loss=0.0204  val_loss=0.0302\n"}
+,{"stream_name":"stdout","time":1090.905251015,"data":"    epoch 03  train_loss=0.0133  val_loss=0.0262\n"}
+,{"stream_name":"stdout","time":1097.757770864,"data":"    epoch 04  train_loss=0.0110  val_loss=0.0236\n"}
+,{"stream_name":"stdout","time":1104.546796712,"data":"    epoch 05  train_loss=0.0083  val_loss=0.0203\n"}
+,{"stream_name":"stdout","time":1111.250379643,"data":"    epoch 06  train_loss=0.0073  val_loss=0.0191\n"}
+,{"stream_name":"stdout","time":1117.992807136,"data":"    epoch 07  train_loss=0.0069  val_loss=0.0199\n"}
+,{"stream_name":"stdout","time":1124.779639257,"data":"    epoch 08  train_loss=0.0061  val_loss=0.0208\n"}
+,{"stream_name":"stdout","time":1131.522377964,"data":"    epoch 09  train_loss=0.0055  val_loss=0.0276\n"}
+,{"stream_name":"stdout","time":1138.302907943,"data":"    epoch 10  train_loss=0.0054  val_loss=0.0185\n"}
+,{"stream_name":"stdout","time":1145.129368346,"data":"    epoch 11  train_loss=0.0046  val_loss=0.0194\n"}
+,{"stream_name":"stdout","time":1151.977098779,"data":"    epoch 12  train_loss=0.0043  val_loss=0.0218\n"}
+,{"stream_name":"stdout","time":1158.799415091,"data":"    epoch 13  train_loss=0.0044  val_loss=0.0208\n"}
+,{"stream_name":"stdout","time":1165.676442488,"data":"    epoch 14  train_loss=0.0045  val_loss=0.0192\n"}
+,{"stream_name":"stdout","time":1172.415514586,"data":"    epoch 15  train_loss=0.0040  val_loss=0.0183\n"}
+,{"stream_name":"stdout","time":1179.110395896,"data":"    epoch 16  train_loss=0.0028  val_loss=0.0157\n"}
+,{"stream_name":"stdout","time":1185.854563729,"data":"    epoch 17  train_loss=0.0037  val_loss=0.0129\n"}
+,{"stream_name":"stdout","time":1192.617528232,"data":"    epoch 18  train_loss=0.0029  val_loss=0.0159\n"}
+,{"stream_name":"stdout","time":1199.568261657,"data":"    epoch 19  train_loss=0.0028  val_loss=0.0168\n"}
+,{"stream_name":"stdout","time":1206.62944777,"data":"    epoch 20  train_loss=0.0023  val_loss=0.0241\n"}
+,{"stream_name":"stdout","time":1213.634170687,"data":"    epoch 21  train_loss=0.0031  val_loss=0.0141\n"}
+,{"stream_name":"stdout","time":1220.577258907,"data":"    epoch 22  train_loss=0.0027  val_loss=0.0151\n"}
+,{"stream_name":"stdout","time":1220.577328993,"data":"    early stopping at epoch 22\n"}
+,{"stream_name":"stdout","time":1220.577337071,"data":"  wall clock: 157.0s, best val loss: 0.0129\n"}
+,{"stream_name":"stdout","time":1221.976600199,"data":"[progress] fold-seed 11/25 done, elapsed 19.0m, est. remaining ~24.2m\n"}
+,{"stream_name":"stdout","time":1221.976674225,"data":"\n"}
+,{"stream_name":"stdout","time":1221.976681485,"data":"=== fold 3 seed 1: test = partition 3 ===\n"}
+,{"stream_name":"stdout","time":1226.484264531,"data":"  train: 180385 windows / 1893 regions, pos=50; val: 36960 windows, pos=3; cal: 41473 windows, pos=9; test: 37812 windows, pos=13\n"}
+,{"stream_name":"stdout","time":1233.428294141,"data":"    epoch 00  train_loss=0.0770  val_loss=0.0423\n"}
+,{"stream_name":"stdout","time":1240.349557741,"data":"    epoch 01  train_loss=0.0283  val_loss=0.0265\n"}
+,{"stream_name":"stdout","time":1247.106757438,"data":"    epoch 02  train_loss=0.0204  val_loss=0.0139\n"}
+,{"stream_name":"stdout","time":1253.751700057,"data":"    epoch 03  train_loss=0.0152  val_loss=0.0118\n"}
+,{"stream_name":"stdout","time":1260.370830438,"data":"    epoch 04  train_loss=0.0099  val_loss=0.0095\n"}
+,{"stream_name":"stdout","time":1267.055853532,"data":"    epoch 05  train_loss=0.0096  val_loss=0.0129\n"}
+,{"stream_name":"stdout","time":1273.69552167,"data":"    epoch 06  train_loss=0.0082  val_loss=0.0145\n"}
+,{"stream_name":"stdout","time":1280.382118654,"data":"    epoch 07  train_loss=0.0069  val_loss=0.0100\n"}
+,{"stream_name":"stdout","time":1286.998576751,"data":"    epoch 08  train_loss=0.0061  val_loss=0.0139\n"}
+,{"stream_name":"stdout","time":1293.792488111,"data":"    epoch 09  train_loss=0.0061  val_loss=0.0083\n"}
+,{"stream_name":"stdout","time":1300.410590128,"data":"    epoch 10  train_loss=0.0050  val_loss=0.0111\n"}
+,{"stream_name":"stdout","time":1307.087113578,"data":"    epoch 11  train_loss=0.0051  val_loss=0.0083\n"}
+,{"stream_name":"stdout","time":1313.758366399,"data":"    epoch 12  train_loss=0.0046  val_loss=0.0092\n"}
+,{"stream_name":"stdout","time":1320.411597667,"data":"    epoch 13  train_loss=0.0043  val_loss=0.0077\n"}
+,{"stream_name":"stdout","time":1327.101296635,"data":"    epoch 14  train_loss=0.0040  val_loss=0.0104\n"}
+,{"stream_name":"stdout","time":1333.898787129,"data":"    epoch 15  train_loss=0.0038  val_loss=0.0135\n"}
+,{"stream_name":"stdout","time":1340.508296322,"data":"    epoch 16  train_loss=0.0037  val_loss=0.0078\n"}
+,{"stream_name":"stdout","time":1347.18355468,"data":"    epoch 17  train_loss=0.0039  val_loss=0.0108\n"}
+,{"stream_name":"stdout","time":1353.832331625,"data":"    epoch 18  train_loss=0.0028  val_loss=0.0115\n"}
+,{"stream_name":"stdout","time":1353.832387092,"data":"    early stopping at epoch 18\n"}
+,{"stream_name":"stdout","time":1353.832393832,"data":"  wall clock: 127.2s, best val loss: 0.0077\n"}
+,{"stream_name":"stdout","time":1355.386763937,"data":"[progress] fold-seed 12/25 done, elapsed 21.2m, est. remaining ~23.0m\n"}
+,{"stream_name":"stdout","time":1355.386807291,"data":"\n"}
+,{"stream_name":"stdout","time":1355.386812555,"data":"=== fold 3 seed 2: test = partition 3 ===\n"}
+,{"stream_name":"stdout","time":1359.907264082,"data":"  train: 180590 windows / 1893 regions, pos=40; val: 37924 windows, pos=5; cal: 40304 windows, pos=17; test: 37812 windows, pos=13\n"}
+,{"stream_name":"stdout","time":1366.731577715,"data":"    epoch 00  train_loss=0.0799  val_loss=0.0293\n"}
+,{"stream_name":"stdout","time":1373.572180166,"data":"    epoch 01  train_loss=0.0242  val_loss=0.0119\n"}
+,{"stream_name":"stdout","time":1380.216271675,"data":"    epoch 02  train_loss=0.0157  val_loss=0.0082\n"}
+,{"stream_name":"stdout","time":1386.960781217,"data":"    epoch 03  train_loss=0.0110  val_loss=0.0066\n"}
+,{"stream_name":"stdout","time":1393.705165878,"data":"    epoch 04  train_loss=0.0101  val_loss=0.0071\n"}
+,{"stream_name":"stdout","time":1400.271151755,"data":"    epoch 05  train_loss=0.0075  val_loss=0.0116\n"}
+,{"stream_name":"stdout","time":1407.05373725,"data":"    epoch 06  train_loss=0.0066  val_loss=0.0081\n"}
+,{"stream_name":"stdout","time":1413.845428093,"data":"    epoch 07  train_loss=0.0055  val_loss=0.0106\n"}
+,{"stream_name":"stdout","time":1420.512914784,"data":"    epoch 08  train_loss=0.0058  val_loss=0.0094\n"}
+,{"stream_name":"stdout","time":1420.512977862,"data":"    early stopping at epoch 8\n"}
+,{"stream_name":"stdout","time":1420.512984204,"data":"  wall clock: 60.4s, best val loss: 0.0066\n"}
+,{"stream_name":"stdout","time":1422.507943724,"data":"[progress] fold-seed 13/25 done, elapsed 22.3m, est. remaining ~20.6m\n"}
+,{"stream_name":"stdout","time":1422.508006764,"data":"\n"}
+,{"stream_name":"stdout","time":1422.508013249,"data":"=== fold 3 seed 3: test = partition 3 ===\n"}
+,{"stream_name":"stdout","time":1426.987666167,"data":"  train: 177534 windows / 1893 regions, pos=42; val: 40798 windows, pos=10; cal: 40486 windows, pos=10; test: 37812 windows, pos=13\n"}
+,{"stream_name":"stdout","time":1433.630733191,"data":"    epoch 00  train_loss=0.0685  val_loss=0.0547\n"}
+,{"stream_name":"stdout","time":1440.280841235,"data":"    epoch 01  train_loss=0.0211  val_loss=0.0372\n"}
+,{"stream_name":"stdout","time":1447.040205114,"data":"    epoch 02  train_loss=0.0156  val_loss=0.0361\n"}
+,{"stream_name":"stdout","time":1453.716841993,"data":"    epoch 03  train_loss=0.0129  val_loss=0.0390\n"}
+,{"stream_name":"stdout","time":1460.280710427,"data":"    epoch 04  train_loss=0.0102  val_loss=0.0343\n"}
+,{"stream_name":"stdout","time":1466.850723542,"data":"    epoch 05  train_loss=0.0103  val_loss=0.0264\n"}
+,{"stream_name":"stdout","time":1473.415199731,"data":"    epoch 06  train_loss=0.0082  val_loss=0.0273\n"}
+,{"stream_name":"stdout","time":1480.074734028,"data":"    epoch 07  train_loss=0.0067  val_loss=0.0392\n"}
+,{"stream_name":"stdout","time":1486.870547297,"data":"    epoch 08  train_loss=0.0069  val_loss=0.0317\n"}
+,{"stream_name":"stdout","time":1493.694468351,"data":"    epoch 09  train_loss=0.0056  val_loss=0.0313\n"}
+,{"stream_name":"stdout","time":1500.318377669,"data":"    epoch 10  train_loss=0.0045  val_loss=0.0381\n"}
+,{"stream_name":"stdout","time":1500.31841793,"data":"    early stopping at epoch 10\n"}
+,{"stream_name":"stdout","time":1500.318423439,"data":"  wall clock: 73.1s, best val loss: 0.0264\n"}
+,{"stream_name":"stdout","time":1506.930249767,"data":"[progress] fold-seed 14/25 done, elapsed 23.8m, est. remaining ~18.7m\n"}
+,{"stream_name":"stdout","time":1506.930306691,"data":"\n"}
+,{"stream_name":"stdout","time":1506.930311538,"data":"=== fold 3 seed 4: test = partition 3 ===\n"}
+,{"stream_name":"stdout","time":1511.519149532,"data":"  train: 183614 windows / 1893 regions, pos=39; val: 37307 windows, pos=10; cal: 37897 windows, pos=13; test: 37812 windows, pos=13\n"}
+,{"stream_name":"stdout","time":1518.624091736,"data":"    epoch 00  train_loss=0.0780  val_loss=0.0867\n"}
+,{"stream_name":"stdout","time":1525.442452975,"data":"    epoch 01  train_loss=0.0195  val_loss=0.0574\n"}
+,{"stream_name":"stdout","time":1532.461216914,"data":"    epoch 02  train_loss=0.0116  val_loss=0.0488\n"}
+,{"stream_name":"stdout","time":1539.328213947,"data":"    epoch 03  train_loss=0.0082  val_loss=0.0184\n"}
+,{"stream_name":"stdout","time":1546.414257712,"data":"    epoch 04  train_loss=0.0068  val_loss=0.0184\n"}
+,{"stream_name":"stdout","time":1553.37348698,"data":"    epoch 05  train_loss=0.0067  val_loss=0.0161\n"}
+,{"stream_name":"stdout","time":1560.260128002,"data":"    epoch 06  train_loss=0.0052  val_loss=0.0100\n"}
+,{"stream_name":"stdout","time":1567.09645044,"data":"    epoch 07  train_loss=0.0045  val_loss=0.0115\n"}
+,{"stream_name":"stdout","time":1574.170690985,"data":"    epoch 08  train_loss=0.0038  val_loss=0.0132\n"}
+,{"stream_name":"stdout","time":1581.299020627,"data":"    epoch 09  train_loss=0.0043  val_loss=0.0183\n"}
+,{"stream_name":"stdout","time":1588.245218682,"data":"    epoch 10  train_loss=0.0031  val_loss=0.0143\n"}
+,{"stream_name":"stdout","time":1595.282477849,"data":"    epoch 11  train_loss=0.0025  val_loss=0.0220\n"}
+,{"stream_name":"stdout","time":1595.282521813,"data":"    early stopping at epoch 11\n"}
+,{"stream_name":"stdout","time":1595.282529119,"data":"  wall clock: 83.6s, best val loss: 0.0100\n"}
+,{"stream_name":"stdout","time":1598.084858925,"data":"[progress] fold-seed 15/25 done, elapsed 25.3m, est. remaining ~16.8m\n"}
+,{"stream_name":"stdout","time":1598.084897875,"data":"\n"}
+,{"stream_name":"stdout","time":1598.084904352,"data":"=== fold 4 seed 0: test = partition 4 ===\n"}
+,{"stream_name":"stdout","time":1602.726433572,"data":"  train: 181573 windows / 1836 regions, pos=48; val: 33547 windows, pos=7; cal: 37925 windows, pos=5; test: 43585 windows, pos=15\n"}
+,{"stream_name":"stdout","time":1609.696851811,"data":"    epoch 00  train_loss=0.0915  val_loss=0.0285\n"}
+,{"stream_name":"stdout","time":1616.468019372,"data":"    epoch 01  train_loss=0.0303  val_loss=0.0272\n"}
+,{"stream_name":"stdout","time":1623.413674993,"data":"    epoch 02  train_loss=0.0188  val_loss=0.0188\n"}
+,{"stream_name":"stdout","time":1630.26694172,"data":"    epoch 03  train_loss=0.0139  val_loss=0.0167\n"}
+,{"stream_name":"stdout","time":1637.020087057,"data":"    epoch 04  train_loss=0.0112  val_loss=0.0155\n"}
+,{"stream_name":"stdout","time":1644.131186091,"data":"    epoch 05  train_loss=0.0083  val_loss=0.0190\n"}
+,{"stream_name":"stdout","time":1651.119833766,"data":"    epoch 06  train_loss=0.0075  val_loss=0.0185\n"}
+,{"stream_name":"stdout","time":1658.07104613,"data":"    epoch 07  train_loss=0.0070  val_loss=0.0191\n"}
+,{"stream_name":"stdout","time":1665.100220674,"data":"    epoch 08  train_loss=0.0048  val_loss=0.0210\n"}
+,{"stream_name":"stdout","time":1671.989953543,"data":"    epoch 09  train_loss=0.0056  val_loss=0.0214\n"}
+,{"stream_name":"stdout","time":1671.99001734,"data":"    early stopping at epoch 9\n"}
+,{"stream_name":"stdout","time":1671.99002328,"data":"  wall clock: 69.1s, best val loss: 0.0155\n"}
+,{"stream_name":"stdout","time":1673.378427636,"data":"[progress] fold-seed 16/25 done, elapsed 26.5m, est. remaining ~14.9m\n"}
+,{"stream_name":"stdout","time":1673.378497784,"data":"\n"}
+,{"stream_name":"stdout","time":1673.378505162,"data":"=== fold 4 seed 1: test = partition 4 ===\n"}
+,{"stream_name":"stdout","time":1677.987521464,"data":"  train: 178972 windows / 1836 regions, pos=41; val: 35053 windows, pos=10; cal: 39020 windows, pos=9; test: 43585 windows, pos=15\n"}
+,{"stream_name":"stdout","time":1684.771052997,"data":"    epoch 00  train_loss=0.0776  val_loss=0.0539\n"}
+,{"stream_name":"stdout","time":1691.659139878,"data":"    epoch 01  train_loss=0.0261  val_loss=0.0427\n"}
+,{"stream_name":"stdout","time":1698.444773181,"data":"    epoch 02  train_loss=0.0172  val_loss=0.0295\n"}
+,{"stream_name":"stdout","time":1705.459837546,"data":"    epoch 03  train_loss=0.0120  val_loss=0.0326\n"}
+,{"stream_name":"stdout","time":1712.400613934,"data":"    epoch 04  train_loss=0.0097  val_loss=0.0288\n"}
+,{"stream_name":"stdout","time":1719.242222281,"data":"    epoch 05  train_loss=0.0082  val_loss=0.0269\n"}
+,{"stream_name":"stdout","time":1726.133986829,"data":"    epoch 06  train_loss=0.0062  val_loss=0.0287\n"}
+,{"stream_name":"stdout","time":1733.016461663,"data":"    epoch 07  train_loss=0.0064  val_loss=0.0296\n"}
+,{"stream_name":"stdout","time":1739.600202057,"data":"    epoch 08  train_loss=0.0058  val_loss=0.0251\n"}
+,{"stream_name":"stdout","time":1746.225808977,"data":"    epoch 09  train_loss=0.0053  val_loss=0.0320\n"}
+,{"stream_name":"stdout","time":1752.784433394,"data":"    epoch 10  train_loss=0.0054  val_loss=0.0244\n"}
+,{"stream_name":"stdout","time":1759.353371921,"data":"    epoch 11  train_loss=0.0047  val_loss=0.0253\n"}
+,{"stream_name":"stdout","time":1765.975675909,"data":"    epoch 12  train_loss=0.0038  val_loss=0.0267\n"}
+,{"stream_name":"stdout","time":1772.542781156,"data":"    epoch 13  train_loss=0.0041  val_loss=0.0234\n"}
+,{"stream_name":"stdout","time":1779.130407068,"data":"    epoch 14  train_loss=0.0031  val_loss=0.0259\n"}
+,{"stream_name":"stdout","time":1785.883396488,"data":"    epoch 15  train_loss=0.0044  val_loss=0.0201\n"}
+,{"stream_name":"stdout","time":1792.518177217,"data":"    epoch 16  train_loss=0.0028  val_loss=0.0241\n"}
+,{"stream_name":"stdout","time":1799.094893702,"data":"    epoch 17  train_loss=0.0034  val_loss=0.0215\n"}
+,{"stream_name":"stdout","time":1805.679400813,"data":"    epoch 18  train_loss=0.0031  val_loss=0.0257\n"}
+,{"stream_name":"stdout","time":1812.295905119,"data":"    epoch 19  train_loss=0.0035  val_loss=0.0266\n"}
+,{"stream_name":"stdout","time":1818.925400886,"data":"    epoch 20  train_loss=0.0033  val_loss=0.0202\n"}
+,{"stream_name":"stdout","time":1818.925478967,"data":"    early stopping at epoch 20\n"}
+,{"stream_name":"stdout","time":1818.925487031,"data":"  wall clock: 140.7s, best val loss: 0.0201\n"}
+,{"stream_name":"stdout","time":1820.391121129,"data":"[progress] fold-seed 17/25 done, elapsed 29.0m, est. remaining ~13.6m\n"}
+,{"stream_name":"stdout","time":1820.391164557,"data":"\n"}
+,{"stream_name":"stdout","time":1820.391177647,"data":"=== fold 4 seed 2: test = partition 4 ===\n"}
+,{"stream_name":"stdout","time":1824.983588931,"data":"  train: 175580 windows / 1836 regions, pos=52; val: 38487 windows, pos=1; cal: 38978 windows, pos=7; test: 43585 windows, pos=15\n"}
+,{"stream_name":"stdout","time":1831.907173677,"data":"    epoch 00  train_loss=0.0872  val_loss=0.0572\n"}
+,{"stream_name":"stdout","time":1838.297335069,"data":"    epoch 01  train_loss=0.0291  val_loss=0.0400\n"}
+,{"stream_name":"stdout","time":1844.979045965,"data":"    epoch 02  train_loss=0.0199  val_loss=0.0322\n"}
+,{"stream_name":"stdout","time":1851.616425597,"data":"    epoch 03  train_loss=0.0158  val_loss=0.0378\n"}
+,{"stream_name":"stdout","time":1858.254795699,"data":"    epoch 04  train_loss=0.0128  val_loss=0.0185\n"}
+,{"stream_name":"stdout","time":1865.084514117,"data":"    epoch 05  train_loss=0.0098  val_loss=0.0174\n"}
+,{"stream_name":"stdout","time":1871.617024152,"data":"    epoch 06  train_loss=0.0096  val_loss=0.0211\n"}
+,{"stream_name":"stdout","time":1878.208015072,"data":"    epoch 07  train_loss=0.0094  val_loss=0.0140\n"}
+,{"stream_name":"stdout","time":1884.728914967,"data":"    epoch 08  train_loss=0.0075  val_loss=0.0198\n"}
+,{"stream_name":"stdout","time":1891.402658263,"data":"    epoch 09  train_loss=0.0075  val_loss=0.0137\n"}
+,{"stream_name":"stdout","time":1897.961763787,"data":"    epoch 10  train_loss=0.0068  val_loss=0.0167\n"}
+,{"stream_name":"stdout","time":1904.572211679,"data":"    epoch 11  train_loss=0.0067  val_loss=0.0123\n"}
+,{"stream_name":"stdout","time":1911.414035679,"data":"    epoch 12  train_loss=0.0063  val_loss=0.0162\n"}
+,{"stream_name":"stdout","time":1918.217861237,"data":"    epoch 13  train_loss=0.0056  val_loss=0.0105\n"}
+,{"stream_name":"stdout","time":1925.09854035,"data":"    epoch 14  train_loss=0.0049  val_loss=0.0129\n"}
+,{"stream_name":"stdout","time":1931.954387686,"data":"    epoch 15  train_loss=0.0045  val_loss=0.0092\n"}
+,{"stream_name":"stdout","time":1938.642186551,"data":"    epoch 16  train_loss=0.0044  val_loss=0.0138\n"}
+,{"stream_name":"stdout","time":1945.545082724,"data":"    epoch 17  train_loss=0.0041  val_loss=0.0090\n"}
+,{"stream_name":"stdout","time":1952.183694235,"data":"    epoch 18  train_loss=0.0038  val_loss=0.0110\n"}
+,{"stream_name":"stdout","time":1958.891701731,"data":"    epoch 19  train_loss=0.0042  val_loss=0.0147\n"}
+,{"stream_name":"stdout","time":1965.719114697,"data":"    epoch 20  train_loss=0.0031  val_loss=0.0123\n"}
+,{"stream_name":"stdout","time":1972.477360925,"data":"    epoch 21  train_loss=0.0031  val_loss=0.0100\n"}
+,{"stream_name":"stdout","time":1979.127551454,"data":"    epoch 22  train_loss=0.0024  val_loss=0.0166\n"}
+,{"stream_name":"stdout","time":1979.127602128,"data":"    early stopping at epoch 22\n"}
+,{"stream_name":"stdout","time":1979.127610421,"data":"  wall clock: 153.9s, best val loss: 0.0090\n"}
+,{"stream_name":"stdout","time":1982.421805025,"data":"[progress] fold-seed 18/25 done, elapsed 31.7m, est. remaining ~12.3m\n"}
+,{"stream_name":"stdout","time":1982.421865341,"data":"\n"}
+,{"stream_name":"stdout","time":1982.421871397,"data":"=== fold 4 seed 3: test = partition 4 ===\n"}
+,{"stream_name":"stdout","time":1986.838877032,"data":"  train: 174901 windows / 1836 regions, pos=35; val: 39864 windows, pos=14; cal: 38280 windows, pos=11; test: 43585 windows, pos=15\n"}
+,{"stream_name":"stdout","time":1993.616862888,"data":"    epoch 00  train_loss=0.0731  val_loss=0.1096\n"}
+,{"stream_name":"stdout","time":2000.14429358,"data":"    epoch 01  train_loss=0.0168  val_loss=0.0925\n"}
+,{"stream_name":"stdout","time":2006.676909434,"data":"    epoch 02  train_loss=0.0112  val_loss=0.0427\n"}
+,{"stream_name":"stdout","time":2013.319959159,"data":"    epoch 03  train_loss=0.0077  val_loss=0.0363\n"}
+,{"stream_name":"stdout","time":2019.936607069,"data":"    epoch 04  train_loss=0.0060  val_loss=0.0252\n"}
+,{"stream_name":"stdout","time":2026.50290097,"data":"    epoch 05  train_loss=0.0047  val_loss=0.0483\n"}
+,{"stream_name":"stdout","time":2033.030445336,"data":"    epoch 06  train_loss=0.0047  val_loss=0.0328\n"}
+,{"stream_name":"stdout","time":2039.566000381,"data":"    epoch 07  train_loss=0.0037  val_loss=0.0356\n"}
+,{"stream_name":"stdout","time":2046.281868575,"data":"    epoch 08  train_loss=0.0032  val_loss=0.0326\n"}
+,{"stream_name":"stdout","time":2053.12753709,"data":"    epoch 09  train_loss=0.0036  val_loss=0.0364\n"}
+,{"stream_name":"stdout","time":2053.127588838,"data":"    early stopping at epoch 9\n"}
+,{"stream_name":"stdout","time":2053.127596518,"data":"  wall clock: 66.1s, best val loss: 0.0252\n"}
+,{"stream_name":"stdout","time":2058.770639021,"data":"[progress] fold-seed 19/25 done, elapsed 33.0m, est. remaining ~10.4m\n"}
+,{"stream_name":"stdout","time":2058.770684454,"data":"\n"}
+,{"stream_name":"stdout","time":2058.770691731,"data":"=== fold 4 seed 4: test = partition 4 ===\n"}
+,{"stream_name":"stdout","time":2063.41192531,"data":"  train: 176858 windows / 1836 regions, pos=47; val: 39525 windows, pos=4; cal: 36662 windows, pos=9; test: 43585 windows, pos=15\n"}
+,{"stream_name":"stdout","time":2070.249291322,"data":"    epoch 00  train_loss=0.0792  val_loss=0.0477\n"}
+,{"stream_name":"stdout","time":2077.204241548,"data":"    epoch 01  train_loss=0.0222  val_loss=0.0227\n"}
+,{"stream_name":"stdout","time":2084.172676782,"data":"    epoch 02  train_loss=0.0147  val_loss=0.0171\n"}
+,{"stream_name":"stdout","time":2091.025807977,"data":"    epoch 03  train_loss=0.0112  val_loss=0.0139\n"}
+,{"stream_name":"stdout","time":2097.913002284,"data":"    epoch 04  train_loss=0.0093  val_loss=0.0150\n"}
+,{"stream_name":"stdout","time":2104.697137481,"data":"    epoch 05  train_loss=0.0090  val_loss=0.0164\n"}
+,{"stream_name":"stdout","time":2111.458926569,"data":"    epoch 06  train_loss=0.0076  val_loss=0.0136\n"}
+,{"stream_name":"stdout","time":2118.337767841,"data":"    epoch 07  train_loss=0.0073  val_loss=0.0167\n"}
+,{"stream_name":"stdout","time":2125.096798194,"data":"    epoch 08  train_loss=0.0068  val_loss=0.0170\n"}
+,{"stream_name":"stdout","time":2131.870586367,"data":"    epoch 09  train_loss=0.0060  val_loss=0.0164\n"}
+,{"stream_name":"stdout","time":2138.612525657,"data":"    epoch 10  train_loss=0.0056  val_loss=0.0133\n"}
+,{"stream_name":"stdout","time":2145.376786455,"data":"    epoch 11  train_loss=0.0057  val_loss=0.0175\n"}
+,{"stream_name":"stdout","time":2151.978093052,"data":"    epoch 12  train_loss=0.0046  val_loss=0.0148\n"}
+,{"stream_name":"stdout","time":2158.485517032,"data":"    epoch 13  train_loss=0.0046  val_loss=0.0225\n"}
+,{"stream_name":"stdout","time":2165.110847376,"data":"    epoch 14  train_loss=0.0048  val_loss=0.0131\n"}
+,{"stream_name":"stdout","time":2171.956018319,"data":"    epoch 15  train_loss=0.0038  val_loss=0.0125\n"}
+,{"stream_name":"stdout","time":2178.823926028,"data":"    epoch 16  train_loss=0.0043  val_loss=0.0088\n"}
+,{"stream_name":"stdout","time":2185.46050505,"data":"    epoch 17  train_loss=0.0035  val_loss=0.0095\n"}
+,{"stream_name":"stdout","time":2192.030147884,"data":"    epoch 18  train_loss=0.0039  val_loss=0.0095\n"}
+,{"stream_name":"stdout","time":2198.606613399,"data":"    epoch 19  train_loss=0.0022  val_loss=0.0102\n"}
+,{"stream_name":"stdout","time":2205.256698287,"data":"    epoch 20  train_loss=0.0030  val_loss=0.0118\n"}
+,{"stream_name":"stdout","time":2211.800456969,"data":"    epoch 21  train_loss=0.0030  val_loss=0.0131\n"}
+,{"stream_name":"stdout","time":2211.800501881,"data":"    early stopping at epoch 21\n"}
+,{"stream_name":"stdout","time":2211.800520875,"data":"  wall clock: 148.2s, best val loss: 0.0088\n"}
+,{"stream_name":"stdout","time":2213.929794651,"data":"[progress] fold-seed 20/25 done, elapsed 35.5m, est. remaining ~8.9m\n"}
+,{"stream_name":"stdout","time":2213.929836069,"data":"\n"}
+,{"stream_name":"stdout","time":2213.929857117,"data":"=== fold 5 seed 0: test = partition 5 ===\n"}
+,{"stream_name":"stdout","time":2218.242666249,"data":"  train: 163919 windows / 1646 regions, pos=38; val: 31755 windows, pos=16; cal: 34453 windows, pos=8; test: 66503 windows, pos=13\n"}
+,{"stream_name":"stdout","time":2224.575571752,"data":"    epoch 00  train_loss=0.0930  val_loss=0.0496\n"}
+,{"stream_name":"stdout","time":2230.84183625,"data":"    epoch 01  train_loss=0.0232  val_loss=0.0343\n"}
+,{"stream_name":"stdout","time":2236.879456293,"data":"    epoch 02  train_loss=0.0140  val_loss=0.0322\n"}
+,{"stream_name":"stdout","time":2243.003396207,"data":"    epoch 03  train_loss=0.0090  val_loss=0.0367\n"}
+,{"stream_name":"stdout","time":2249.017621415,"data":"    epoch 04  train_loss=0.0082  val_loss=0.0254\n"}
+,{"stream_name":"stdout","time":2255.25031053,"data":"    epoch 05  train_loss=0.0068  val_loss=0.0303\n"}
+,{"stream_name":"stdout","time":2261.690968468,"data":"    epoch 06  train_loss=0.0055  val_loss=0.0353\n"}
+,{"stream_name":"stdout","time":2267.996922221,"data":"    epoch 07  train_loss=0.0050  val_loss=0.0248\n"}
+,{"stream_name":"stdout","time":2274.224244042,"data":"    epoch 08  train_loss=0.0047  val_loss=0.0264\n"}
+,{"stream_name":"stdout","time":2280.496806482,"data":"    epoch 09  train_loss=0.0036  val_loss=0.0281\n"}
+,{"stream_name":"stdout","time":2286.666213502,"data":"    epoch 10  train_loss=0.0035  val_loss=0.0298\n"}
+,{"stream_name":"stdout","time":2292.862188625,"data":"    epoch 11  train_loss=0.0051  val_loss=0.0293\n"}
+,{"stream_name":"stdout","time":2299.222830284,"data":"    epoch 12  train_loss=0.0027  val_loss=0.0304\n"}
+,{"stream_name":"stdout","time":2299.222896452,"data":"    early stopping at epoch 12\n"}
+,{"stream_name":"stdout","time":2299.222903952,"data":"  wall clock: 80.8s, best val loss: 0.0248\n"}
+,{"stream_name":"stdout","time":2300.851059311,"data":"[progress] fold-seed 21/25 done, elapsed 37.0m, est. remaining ~7.0m\n"}
+,{"stream_name":"stdout","time":2300.851107247,"data":"\n"}
+,{"stream_name":"stdout","time":2300.85111409,"data":"=== fold 5 seed 1: test = partition 5 ===\n"}
+,{"stream_name":"stdout","time":2305.297273519,"data":"  train: 162883 windows / 1646 regions, pos=52; val: 32737 windows, pos=5; cal: 34507 windows, pos=5; test: 66503 windows, pos=13\n"}
+,{"stream_name":"stdout","time":2311.763837087,"data":"    epoch 00  train_loss=0.0973  val_loss=0.0499\n"}
+,{"stream_name":"stdout","time":2318.022625023,"data":"    epoch 01  train_loss=0.0281  val_loss=0.0205\n"}
+,{"stream_name":"stdout","time":2324.299536267,"data":"    epoch 02  train_loss=0.0190  val_loss=0.0239\n"}
+,{"stream_name":"stdout","time":2330.495643595,"data":"    epoch 03  train_loss=0.0132  val_loss=0.0175\n"}
+,{"stream_name":"stdout","time":2336.69794169,"data":"    epoch 04  train_loss=0.0107  val_loss=0.0190\n"}
+,{"stream_name":"stdout","time":2342.958503683,"data":"    epoch 05  train_loss=0.0096  val_loss=0.0175\n"}
+,{"stream_name":"stdout","time":2349.038213346,"data":"    epoch 06  train_loss=0.0087  val_loss=0.0197\n"}
+,{"stream_name":"stdout","time":2355.214514153,"data":"    epoch 07  train_loss=0.0068  val_loss=0.0202\n"}
+,{"stream_name":"stdout","time":2361.33027268,"data":"    epoch 08  train_loss=0.0060  val_loss=0.0209\n"}
+,{"stream_name":"stdout","time":2361.330324368,"data":"    early stopping at epoch 8\n"}
+,{"stream_name":"stdout","time":2361.330347459,"data":"  wall clock: 55.9s, best val loss: 0.0175\n"}
+,{"stream_name":"stdout","time":2362.932668076,"data":"[progress] fold-seed 22/25 done, elapsed 38.0m, est. remaining ~5.2m\n"}
+,{"stream_name":"stdout","time":2362.932727539,"data":"\n"}
+,{"stream_name":"stdout","time":2362.932735624,"data":"=== fold 5 seed 2: test = partition 5 ===\n"}
+,{"stream_name":"stdout","time":2367.197491627,"data":"  train: 159671 windows / 1646 regions, pos=44; val: 34483 windows, pos=8; cal: 35973 windows, pos=10; test: 66503 windows, pos=13\n"}
+,{"stream_name":"stdout","time":2373.363843029,"data":"    epoch 00  train_loss=0.0885  val_loss=0.0560\n"}
+,{"stream_name":"stdout","time":2379.268804654,"data":"    epoch 01  train_loss=0.0286  val_loss=0.0367\n"}
+,{"stream_name":"stdout","time":2385.259561652,"data":"    epoch 02  train_loss=0.0163  val_loss=0.0250\n"}
+,{"stream_name":"stdout","time":2391.231856606,"data":"    epoch 03  train_loss=0.0121  val_loss=0.0166\n"}
+,{"stream_name":"stdout","time":2397.160828262,"data":"    epoch 04  train_loss=0.0098  val_loss=0.0214\n"}
+,{"stream_name":"stdout","time":2403.132093602,"data":"    epoch 05  train_loss=0.0079  val_loss=0.0187\n"}
+,{"stream_name":"stdout","time":2409.088295878,"data":"    epoch 06  train_loss=0.0074  val_loss=0.0218\n"}
+,{"stream_name":"stdout","time":2415.397637777,"data":"    epoch 07  train_loss=0.0061  val_loss=0.0186\n"}
+,{"stream_name":"stdout","time":2421.491476915,"data":"    epoch 08  train_loss=0.0048  val_loss=0.0140\n"}
+,{"stream_name":"stdout","time":2427.500715185,"data":"    epoch 09  train_loss=0.0054  val_loss=0.0194\n"}
+,{"stream_name":"stdout","time":2433.412826114,"data":"    epoch 10  train_loss=0.0048  val_loss=0.0141\n"}
+,{"stream_name":"stdout","time":2439.283366897,"data":"    epoch 11  train_loss=0.0042  val_loss=0.0156\n"}
+,{"stream_name":"stdout","time":2445.256643291,"data":"    epoch 12  train_loss=0.0036  val_loss=0.0178\n"}
+,{"stream_name":"stdout","time":2451.428449085,"data":"    epoch 13  train_loss=0.0034  val_loss=0.0165\n"}
+,{"stream_name":"stdout","time":2451.428481522,"data":"    early stopping at epoch 13\n"}
+,{"stream_name":"stdout","time":2451.428488307,"data":"  wall clock: 84.0s, best val loss: 0.0140\n"}
+,{"stream_name":"stdout","time":2454.172704195,"data":"[progress] fold-seed 23/25 done, elapsed 39.5m, est. remaining ~3.4m\n"}
+,{"stream_name":"stdout","time":2454.172763076,"data":"\n"}
+,{"stream_name":"stdout","time":2454.172769605,"data":"=== fold 5 seed 3: test = partition 5 ===\n"}
+,{"stream_name":"stdout","time":2458.510550906,"data":"  train: 161260 windows / 1646 regions, pos=47; val: 36026 windows, pos=5; cal: 32841 windows, pos=10; test: 66503 windows, pos=13\n"}
+,{"stream_name":"stdout","time":2464.957750065,"data":"    epoch 00  train_loss=0.0945  val_loss=0.0819\n"}
+,{"stream_name":"stdout","time":2471.022967888,"data":"    epoch 01  train_loss=0.0304  val_loss=0.0476\n"}
+,{"stream_name":"stdout","time":2477.035363906,"data":"    epoch 02  train_loss=0.0167  val_loss=0.0648\n"}
+,{"stream_name":"stdout","time":2483.16540621,"data":"    epoch 03  train_loss=0.0118  val_loss=0.0305\n"}
+,{"stream_name":"stdout","time":2489.19688291,"data":"    epoch 04  train_loss=0.0105  val_loss=0.0329\n"}
+,{"stream_name":"stdout","time":2495.24300538,"data":"    epoch 05  train_loss=0.0090  val_loss=0.0425\n"}
+,{"stream_name":"stdout","time":2501.232354424,"data":"    epoch 06  train_loss=0.0081  val_loss=0.0193\n"}
+,{"stream_name":"stdout","time":2507.127174795,"data":"    epoch 07  train_loss=0.0078  val_loss=0.0256\n"}
+,{"stream_name":"stdout","time":2513.09936865,"data":"    epoch 08  train_loss=0.0061  val_loss=0.0267\n"}
+,{"stream_name":"stdout","time":2519.135579469,"data":"    epoch 09  train_loss=0.0056  val_loss=0.0228\n"}
+,{"stream_name":"stdout","time":2525.10493559,"data":"    epoch 10  train_loss=0.0060  val_loss=0.0178\n"}
+,{"stream_name":"stdout","time":2531.094057432,"data":"    epoch 11  train_loss=0.0048  val_loss=0.0210\n"}
+,{"stream_name":"stdout","time":2537.060822766,"data":"    epoch 12  train_loss=0.0049  val_loss=0.0191\n"}
+,{"stream_name":"stdout","time":2543.028089647,"data":"    epoch 13  train_loss=0.0036  val_loss=0.0172\n"}
+,{"stream_name":"stdout","time":2549.282889344,"data":"    epoch 14  train_loss=0.0042  val_loss=0.0205\n"}
+,{"stream_name":"stdout","time":2555.385962094,"data":"    epoch 15  train_loss=0.0028  val_loss=0.0151\n"}
+,{"stream_name":"stdout","time":2561.486168019,"data":"    epoch 16  train_loss=0.0037  val_loss=0.0186\n"}
+,{"stream_name":"stdout","time":2567.393267001,"data":"    epoch 17  train_loss=0.0028  val_loss=0.0470\n"}
+,{"stream_name":"stdout","time":2573.41638796,"data":"    epoch 18  train_loss=0.0028  val_loss=0.0187\n"}
+,{"stream_name":"stdout","time":2579.377319855,"data":"    epoch 19  train_loss=0.0025  val_loss=0.0218\n"}
+,{"stream_name":"stdout","time":2585.2930133,"data":"    epoch 20  train_loss=0.0020  val_loss=0.0172\n"}
+,{"stream_name":"stdout","time":2585.293214894,"data":"    early stopping at epoch 20\n"}
+,{"stream_name":"stdout","time":2585.293227436,"data":"  wall clock: 126.6s, best val loss: 0.0151\n"}
+,{"stream_name":"stdout","time":2587.717052352,"data":"[progress] fold-seed 24/25 done, elapsed 41.8m, est. remaining ~1.7m\n"}
+,{"stream_name":"stdout","time":2587.71711016,"data":"\n"}
+,{"stream_name":"stdout","time":2587.717118079,"data":"=== fold 5 seed 4: test = partition 5 ===\n"}
+,{"stream_name":"stdout","time":2592.11219071,"data":"  train: 159972 windows / 1646 regions, pos=39; val: 35691 windows, pos=8; cal: 34464 windows, pos=15; test: 66503 windows, pos=13\n"}
+,{"stream_name":"stdout","time":2598.41610891,"data":"    epoch 00  train_loss=0.0835  val_loss=0.1249\n"}
+,{"stream_name":"stdout","time":2604.540598045,"data":"    epoch 01  train_loss=0.0235  val_loss=0.0624\n"}
+,{"stream_name":"stdout","time":2610.480285082,"data":"    epoch 02  train_loss=0.0156  val_loss=0.0716\n"}
+,{"stream_name":"stdout","time":2616.457295485,"data":"    epoch 03  train_loss=0.0139  val_loss=0.1020\n"}
+,{"stream_name":"stdout","time":2622.495464839,"data":"    epoch 04  train_loss=0.0112  val_loss=0.0883\n"}
+,{"stream_name":"stdout","time":2628.555418612,"data":"    epoch 05  train_loss=0.0100  val_loss=0.0757\n"}
+,{"stream_name":"stdout","time":2634.532863741,"data":"    epoch 06  train_loss=0.0094  val_loss=0.0838\n"}
+,{"stream_name":"stdout","time":2634.532931295,"data":"    early stopping at epoch 6\n"}
+,{"stream_name":"stdout","time":2634.532939467,"data":"  wall clock: 42.2s, best val loss: 0.0624\n"}
+,{"stream_name":"stdout","time":2640.511247335,"data":"[progress] fold-seed 25/25 done, elapsed 42.6m, est. remaining ~0.0m\n"}
+,{"stream_name":"stdout","time":2640.511295892,"data":"\n"}
+,{"stream_name":"stdout","time":2640.511303293,"data":"PHASE 3 CELL_3 (5-fold x multi-seed CV training + calibration + conformal): DONE\n"}
+,{"stream_name":"stdout","time":2640.699985072,"data":"fold 1 seed 0: classification={'tss': 0.41924143090512195, 'hss': 0.010434488622396041, 'brier': 0.0012230622785407805, 'bss': -4.290126844550267, 'ece': 0.0013440562900272237} coverage={'coverage_overall': 0.9037130179652835, 'mean_set_size': 0.9037563774588446, 'empty_set_frac': 0.09624362254115539, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9039220505110376} coverage_mondrian={'coverage_overall': 0.903886455939528, 'mean_set_size': 0.9419994507797482, 'empty_set_frac': 0.058000549220251774, 'coverage_flare': 0.75, 'coverage_no_flare': 0.9039220505110376} n_cal_pos=2\n"}
+,{"stream_name":"stdout","time":2640.700046487,"data":"fold 1 seed 1: classification={'tss': 0.6183491029737036, 'hss': 0.0014705207163539609, 'brier': 0.005180832604393155, 'bss': -21.408721222537206, 'ece': 0.005743996562231745} coverage={'coverage_overall': 0.0, 'mean_set_size': 0.0, 'empty_set_frac': 1.0, 'coverage_flare': 0.0, 'coverage_no_flare': 0.0} coverage_mondrian={'coverage_overall': 0.00023125063232594777, 'mean_set_size': 1.0, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.0} n_cal_pos=11\n"}
+,{"stream_name":"stdout","time":2640.700054235,"data":"fold 1 seed 2: classification={'tss': 0.6266381030170731, 'hss': 0.004733779450221949, 'brier': 0.001776142247703344, 'bss': -6.682370676598394, 'ece': 0.001915722216456885} coverage={'coverage_overall': 0.0002023443032852043, 'mean_set_size': 0.0002023443032852043, 'empty_set_frac': 0.9997976556967147, 'coverage_flare': 0.0, 'coverage_no_flare': 0.0002023911063565264} coverage_mondrian={'coverage_overall': 0.00043359493561115207, 'mean_set_size': 1.0002023443032853, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.0002023911063565264} n_cal_pos=11\n"}
+,{"stream_name":"stdout","time":2640.700062597,"data":"fold 1 seed 3: classification={'tss': 0.6294715785060645, 'hss': 0.004985823770778682, 'brier': 0.0017480185387350193, 'bss': -6.560726840146207, 'ece': 0.0020305288454605564} coverage={'coverage_overall': 0.8852996863663299, 'mean_set_size': 0.885343045859891, 'empty_set_frac': 0.11465695414010897, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8855044598325936} coverage_mondrian={'coverage_overall': 0.8850973420630447, 'mean_set_size': 0.9356256052262643, 'empty_set_frac': 0.06437439477373572, 'coverage_flare': 0.625, 'coverage_no_flare': 0.8851575036502681} n_cal_pos=8\n"}
+,{"stream_name":"stdout","time":2640.700068659,"data":"fold 1 seed 4: classification={'tss': 0.393956999118153, 'hss': 0.00415469846834084, 'brier': 0.0022307567891585904, 'bss': -8.648720740590758, 'ece': 0.00241400769928114} coverage={'coverage_overall': 0.8976137825376866, 'mean_set_size': 0.8977149546893293, 'empty_set_frac': 0.10228504531067077, 'coverage_flare': 0.0, 'coverage_no_flare': 0.897821404305148} coverage_mondrian={'coverage_overall': 0.8976426888667274, 'mean_set_size': 1.3697264015956294, 'empty_set_frac': 0.0, 'coverage_flare': 0.9375, 'coverage_no_flare': 0.8976334697063884} n_cal_pos=4\n"}
+,{"stream_name":"stdout","time":2640.700074507,"data":"fold 2 seed 0: classification={'tss': 0.6146181328392764, 'hss': 0.0025769959456375187, 'brier': 0.001149652972396528, 'bss': -4.08140252860658, 'ece': 0.0012563088330765232} coverage={'coverage_overall': 0.8679297469229705, 'mean_set_size': 0.867980035453414, 'empty_set_frac': 0.13201996454658604, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8681262024823008} coverage_mondrian={'coverage_overall': 0.867980035453414, 'mean_set_size': 1.1614890433864296, 'empty_set_frac': 0.0, 'coverage_flare': 0.9444444444444444, 'coverage_no_flare': 0.8679627277642946} n_cal_pos=5\n"}
+,{"stream_name":"stdout","time":2640.700080646,"data":"fold 2 seed 1: classification={'tss': 0.3648832552986068, 'hss': 0.006793544868741973, 'brier': 0.0009770325892773232, 'bss': -3.3184299861684217, 'ece': 0.0011132573065678409} coverage={'coverage_overall': 0.8976376962824204, 'mean_set_size': 0.897675412680253, 'empty_set_frac': 0.10232458731974704, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8978408762244885} coverage_mondrian={'coverage_overall': 0.8977257012106964, 'mean_set_size': 1.0592398888623478, 'empty_set_frac': 0.0, 'coverage_flare': 0.9444444444444444, 'coverage_no_flare': 0.8977151264414069} n_cal_pos=6\n"}
+,{"stream_name":"stdout","time":2640.70008697,"data":"fold 2 seed 2: classification={'tss': 0.15516056151469804, 'hss': 0.005969013023412257, 'brier': 0.001188968424694473, 'bss': -4.255174652470739, 'ece': 0.0012955748906539868} coverage={'coverage_overall': 0.9117939176022428, 'mean_set_size': 0.9118442061326862, 'empty_set_frac': 0.08815579386731372, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9120003017994794} coverage_mondrian={'coverage_overall': 0.9118442061326862, 'mean_set_size': 1.5389044643642902, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.9118242521031651} n_cal_pos=7\n"}
+,{"stream_name":"stdout","time":2640.784154247,"data":"fold 2 seed 3: classification={'tss': 0.7306593340570932, 'hss': 0.006962062574909509, 'brier': 0.0018611348566836452, 'bss': -7.226113091427935, 'ece': 0.0022128867331712115} coverage={'coverage_overall': 0.9233477074716184, 'mean_set_size': 0.9233979960020618, 'empty_set_frac': 0.07660200399793816, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9235567068646806} coverage_mondrian={'coverage_overall': 0.9232345582781207, 'mean_set_size': 1.518298739015099, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.9232171824503602} n_cal_pos=11\n"}
+,{"stream_name":"stdout","time":2640.78419906,"data":"fold 2 seed 4: classification={'tss': 0.6343489724146892, 'hss': 0.008785254469506891, 'brier': 0.0022494958075844965, 'bss': -8.942647006706665, 'ece': 0.0024974110900419485} coverage={'coverage_overall': 0.906325039916521, 'mean_set_size': 0.9063879005795753, 'empty_set_frac': 0.09361209942042469, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9065301862354287} coverage_mondrian={'coverage_overall': 0.9058850152751411, 'mean_set_size': 1.134798405853585, 'empty_set_frac': 0.0, 'coverage_flare': 0.8888888888888888, 'coverage_no_flare': 0.9058888623417125} n_cal_pos=11\n"}
+,{"stream_name":"stdout","time":2640.784207583,"data":"fold 3 seed 0: classification={'tss': 0.2824270890357295, 'hss': 0.007557163639075568, 'brier': 0.00471081765189522, 'bss': -12.706669134237393, 'ece': 0.004998703759648083} coverage={'coverage_overall': 0.87006770337459, 'mean_set_size': 0.8702263831587855, 'empty_set_frac': 0.12977361684121444, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8703669409243631} coverage_mondrian={'coverage_overall': 0.8702792764201841, 'mean_set_size': 1.1997778483021264, 'empty_set_frac': 0.0, 'coverage_flare': 0.9230769230769231, 'coverage_no_flare': 0.8702611180189952} n_cal_pos=14\n"}
+,{"stream_name":"stdout","time":2640.784215811,"data":"fold 3 seed 1: classification={'tss': 0.31807923286533835, 'hss': 0.0032660387263168883, 'brier': 0.0048969857136295526, 'bss': -13.24834665481138, 'ece': 0.005648408817905955} coverage={'coverage_overall': 0.8751190098381466, 'mean_set_size': 0.8752776896223421, 'empty_set_frac': 0.12472231037765788, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8754199846556787} coverage_mondrian={'coverage_overall': 0.8751719030995451, 'mean_set_size': 1.6807891674600657, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.8751289716659171} n_cal_pos=9\n"}
+,{"stream_name":"stdout","time":2640.784222568,"data":"fold 3 seed 2: classification={'tss': 0.5682038800375264, 'hss': 0.003135657856881645, 'brier': 0.009244325120866445, 'bss': -25.897433771408853, 'ece': 0.010709746848376089} coverage={'coverage_overall': 0.8776843330159738, 'mean_set_size': 0.8777901195387707, 'empty_set_frac': 0.12220988046122924, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8779861901108494} coverage_mondrian={'coverage_overall': 0.877499206601079, 'mean_set_size': 1.2596265735745267, 'empty_set_frac': 0.0, 'coverage_flare': 0.9230769230769231, 'coverage_no_flare': 0.8774835313103522} n_cal_pos=17\n"}
+,{"stream_name":"stdout","time":2640.784228648,"data":"fold 3 seed 3: classification={'tss': 0.49532852924477044, 'hss': 0.002825827429735412, 'brier': 0.006757367605007069, 'bss': -18.661343067054073, 'ece': 0.007997147265900105} coverage={'coverage_overall': 0.8541732783243415, 'mean_set_size': 0.8542526182164393, 'empty_set_frac': 0.14574738178356078, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8544670493928411} coverage_mondrian={'coverage_overall': 0.85422617158574, 'mean_set_size': 1.4452290278218556, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.8541760364030795} n_cal_pos=10\n"}
+,{"stream_name":"stdout","time":2640.784250059,"data":"fold 3 seed 4: classification={'tss': 0.6207083215469681, 'hss': 0.002863924613715697, 'brier': 0.002968511562898884, 'bss': -7.637227933762938, 'ece': 0.003341810918658187} coverage={'coverage_overall': 0.8751719030995451, 'mean_set_size': 0.8752776896223421, 'empty_set_frac': 0.12472231037765788, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8754728961083627} coverage_mondrian={'coverage_overall': 0.8750661165767482, 'mean_set_size': 1.0040992277583836, 'empty_set_frac': 0.0, 'coverage_flare': 0.7692307692307693, 'coverage_no_flare': 0.8751025159395751} n_cal_pos=13\n"}
+,{"stream_name":"stdout","time":2640.784257015,"data":"fold 4 seed 0: classification={'tss': 0.4386657486037794, 'hss': 0.010599351963999795, 'brier': 0.003359861932060926, 'bss': -8.765999839235466, 'ece': 0.003973133834863079} coverage={'coverage_overall': 0.8758058965240335, 'mean_set_size': 0.8758288401973156, 'empty_set_frac': 0.12417115980268441, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8761074133578151} coverage_mondrian={'coverage_overall': 0.8758976712171619, 'mean_set_size': 1.3036136285419295, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.8758549460638053} n_cal_pos=5\n"}
+,{"stream_name":"stdout","time":2640.7842629,"data":"fold 4 seed 1: classification={'tss': 0.70706908423227, 'hss': 0.005205918550506088, 'brier': 0.001371222696938106, 'bss': -2.9856877778425135, 'ece': 0.0015321441045541859} coverage={'coverage_overall': 0.8658024549730412, 'mean_set_size': 0.8658483423196054, 'empty_set_frac': 0.13415165768039464, 'coverage_flare': 0.0, 'coverage_no_flare': 0.8661005278861602} coverage_mondrian={'coverage_overall': 0.865986004359298, 'mean_set_size': 1.0839967878857406, 'empty_set_frac': 0.0, 'coverage_flare': 0.8666666666666667, 'coverage_no_flare': 0.8659857700252467} n_cal_pos=9\n"}
+,{"stream_name":"stdout","time":2640.903097206,"data":"fold 4 seed 2: classification={'tss': 0.0, 'hss': 0.0, 'brier': 0.0023485563013895356, 'bss': -5.8264711245848115, 'ece': 0.002683730433006122} coverage={'coverage_overall': 0.9073305036136285, 'mean_set_size': 0.9073305036136285, 'empty_set_frac': 0.09266949638637145, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9076428735368373} coverage_mondrian={'coverage_overall': 0.9072846162670644, 'mean_set_size': 1.7520936101869908, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.9072526968097314} n_cal_pos=7\n"}
+,{"stream_name":"stdout","time":2640.903148557,"data":"fold 4 seed 3: classification={'tss': 0.683926248948053, 'hss': 0.0025688144046248584, 'brier': 0.0027091418604133196, 'bss': -6.874573273620693, 'ece': 0.0029165680667116185} coverage={'coverage_overall': 0.9031318114030056, 'mean_set_size': 0.9031776987495698, 'empty_set_frac': 0.09682230125043019, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9034427358274042} coverage_mondrian={'coverage_overall': 0.9033153607892623, 'mean_set_size': 1.8461167832970058, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.9032820748221253} n_cal_pos=11\n"}
+,{"stream_name":"stdout","time":2640.903158777,"data":"fold 4 seed 4: classification={'tss': 0.7373116058450004, 'hss': 0.003906589961725386, 'brier': 0.0019005163446742667, 'bss': -4.524168162817442, 'ece': 0.0020704097532200276} coverage={'coverage_overall': 0.9041872203739819, 'mean_set_size': 0.9042331077205461, 'empty_set_frac': 0.09576689227945394, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9044985081478081} coverage_mondrian={'coverage_overall': 0.9044166571068027, 'mean_set_size': 1.8555007456693817, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.9043837502868947} n_cal_pos=9\n"}
+,{"stream_name":"stdout","time":2640.903167358,"data":"fold 5 seed 0: classification={'tss': 0.33525457847912354, 'hss': 0.002641912181216951, 'brier': 0.001499400183377642, 'bss': -6.671854339125078, 'ece': 0.0016771835076983305} coverage={'coverage_overall': 0.9062899418071365, 'mean_set_size': 0.906350089469648, 'empty_set_frac': 0.09364991053035202, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9064671379154761} coverage_mondrian={'coverage_overall': 0.906350089469648, 'mean_set_size': 1.7948212862577628, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.9063317792149196} n_cal_pos=8\n"}
+,{"stream_name":"stdout","time":2640.903188278,"data":"fold 5 seed 1: classification={'tss': 0.7005437486261671, 'hss': 0.003968993284195766, 'brier': 0.001303017559620372, 'bss': -5.667039946741134, 'ece': 0.0014339732380950578} coverage={'coverage_overall': 0.9295069395365623, 'mean_set_size': 0.9295520502834459, 'empty_set_frac': 0.07044794971655415, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9296886749887201} coverage_mondrian={'coverage_overall': 0.9295520502834459, 'mean_set_size': 1.7897237718599162, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.9295382764325463} n_cal_pos=5\n"}
+,{"stream_name":"stdout","time":2640.903194441,"data":"fold 5 seed 2: classification={'tss': 0.7664877309485522, 'hss': 0.003746017503934825, 'brier': 0.001088705313947062, 'bss': -4.570486571515677, 'ece': 0.0011891990718582248} coverage={'coverage_overall': 0.9353412628001744, 'mean_set_size': 0.9353713366314301, 'empty_set_frac': 0.06462866336856984, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9355241389682659} coverage_mondrian={'coverage_overall': 0.9353713366314301, 'mean_set_size': 1.14948197825662, 'empty_set_frac': 0.0, 'coverage_flare': 0.9230769230769231, 'coverage_no_flare': 0.9353737404120921} n_cal_pos=10\n"}
+,{"stream_name":"stdout","time":2640.903201429,"data":"fold 5 seed 3: classification={'tss': 0.6036778231544362, 'hss': 0.0026540455260459558, 'brier': 0.0008788823671180899, 'bss': -3.496903212701034, 'ece': 0.0009830783747822138} coverage={'coverage_overall': 0.9166654135903644, 'mean_set_size': 0.9167255612528759, 'empty_set_frac': 0.08327443874712419, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9168446382914724} coverage_mondrian={'coverage_overall': 0.9167255612528759, 'mean_set_size': 1.5858382328616754, 'empty_set_frac': 0.0, 'coverage_flare': 0.9230769230769231, 'coverage_no_flare': 0.9167243194465333} n_cal_pos=10\n"}
+,{"stream_name":"stdout","time":2640.903207704,"data":"fold 5 seed 4: classification={'tss': 0.0735992688316346, 'hss': 0.008144314013062133, 'brier': 0.003023859931634346, 'bss': -14.47192883834173, 'ece': 0.0035831878761443405} coverage={'coverage_overall': 0.9388599010570952, 'mean_set_size': 0.9389050118039788, 'empty_set_frac': 0.06109498819602123, 'coverage_flare': 0.0, 'coverage_no_flare': 0.9390434651827343} coverage_mondrian={'coverage_overall': 0.938769679563328, 'mean_set_size': 1.5539449348149708, 'empty_set_frac': 0.0, 'coverage_flare': 1.0, 'coverage_no_flare': 0.9387577079260039} n_cal_pos=15\n"}
+,{"stream_name":"stdout","time":2640.954299791,"data":"\n"}
+,{"stream_name":"stdout","time":2640.954338958,"data":"{\n"}
+,{"stream_name":"stdout","time":2640.954345469,"data":"  \"protocol\": \"5-fold partition cross-validation (SWAN-SF's own partitions), multi-seed\",\n"}
+,{"stream_name":"stdout","time":2640.954350425,"data":"  \"model\": \"TinyFlareTransformer (d_model=32, n_heads=2, n_layers=1, weight_decay=1e-3)\",\n"}
+,{"stream_name":"stdout","time":2640.954355843,"data":"  \"seeds\": [\n"}
+,{"stream_name":"stdout","time":2640.954359949,"data":"    0,\n"}
+,{"stream_name":"stdout","time":2640.954363764,"data":"    1,\n"}
+,{"stream_name":"stdout","time":2640.954367502,"data":"    2,\n"}
+,{"stream_name":"stdout","time":2640.954371115,"data":"    3,\n"}
+,{"stream_name":"stdout","time":2640.954374812,"data":"    4\n"}
+,{"stream_name":"stdout","time":2640.954390996,"data":"  ],\n"}
+,{"stream_name":"stdout","time":2640.954394623,"data":"  \"n_total_windows\": 296630,\n"}
+,{"stream_name":"stdout","time":2640.954413221,"data":"  \"conformal_alpha\": 0.1,\n"}
+,{"stream_name":"stdout","time":2640.954418202,"data":"  \"per_fold_seed\": [\n"}
+,{"stream_name":"stdout","time":2640.954422438,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.954427072,"data":"      \"fold\": 1,\n"}
+,{"stream_name":"stdout","time":2640.954431351,"data":"      \"seed\": 0,\n"}
+,{"stream_name":"stdout","time":2640.954435812,"data":"      \"n_test\": 69189,\n"}
+,{"stream_name":"stdout","time":2640.954439531,"data":"      \"n_test_pos\": 16,\n"}
+,{"stream_name":"stdout","time":2640.954443188,"data":"      \"n_cal_pos\": 2,\n"}
+,{"stream_name":"stdout","time":2640.954447184,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.954450818,"data":"        \"tss\": 0.41924143090512195,\n"}
+,{"stream_name":"stdout","time":2640.954454304,"data":"        \"hss\": 0.010434488622396041,\n"}
+,{"stream_name":"stdout","time":2640.954458408,"data":"        \"brier\": 0.0012230622785407805,\n"}
+,{"stream_name":"stdout","time":2640.954462683,"data":"        \"bss\": -4.290126844550267,\n"}
+,{"stream_name":"stdout","time":2640.954467201,"data":"        \"ece\": 0.0013440562900272237\n"}
+,{"stream_name":"stdout","time":2640.954470737,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954474238,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.954477671,"data":"        \"brier\": 0.0012230622785407805,\n"}
+,{"stream_name":"stdout","time":2640.954481624,"data":"        \"bss\": -4.290126844550267,\n"}
+,{"stream_name":"stdout","time":2640.954484886,"data":"        \"ece\": 0.0013440562900272237\n"}
+,{"stream_name":"stdout","time":2640.954488537,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954492021,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.954495711,"data":"        \"brier\": 0.00023127794143035913,\n"}
+,{"stream_name":"stdout","time":2640.954499277,"data":"        \"bss\": -0.00034942453854136524,\n"}
+,{"stream_name":"stdout","time":2640.954503298,"data":"        \"ece\": 4.893392791985478e-05\n"}
+,{"stream_name":"stdout","time":2640.954506949,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954510861,"data":"      \"qhat\": 0.00017952156742684355,\n"}
+,{"stream_name":"stdout","time":2640.954514847,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.954518733,"data":"        \"coverage_overall\": 0.9037130179652835,\n"}
+,{"stream_name":"stdout","time":2640.954522729,"data":"        \"mean_set_size\": 0.9037563774588446,\n"}
+,{"stream_name":"stdout","time":2640.954526466,"data":"        \"empty_set_frac\": 0.09624362254115539,\n"}
+,{"stream_name":"stdout","time":2640.954530618,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954534295,"data":"        \"coverage_no_flare\": 0.9039220505110376\n"}
+,{"stream_name":"stdout","time":2640.954538351,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954542082,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.954546305,"data":"        \"0\": 0.00017940065875121647,\n"}
+,{"stream_name":"stdout","time":2640.95455033,"data":"        \"1\": 0.9992499171123397\n"}
+,{"stream_name":"stdout","time":2640.954554273,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954558036,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.954561944,"data":"        \"coverage_overall\": 0.903886455939528,\n"}
+,{"stream_name":"stdout","time":2640.954565963,"data":"        \"mean_set_size\": 0.9419994507797482,\n"}
+,{"stream_name":"stdout","time":2640.954575445,"data":"        \"empty_set_frac\": 0.058000549220251774,\n"}
+,{"stream_name":"stdout","time":2640.954579533,"data":"        \"coverage_flare\": 0.75,\n"}
+,{"stream_name":"stdout","time":2640.954583379,"data":"        \"coverage_no_flare\": 0.9039220505110376\n"}
+,{"stream_name":"stdout","time":2640.954587938,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.954591556,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.954595358,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.954599078,"data":"      \"fold\": 1,\n"}
+,{"stream_name":"stdout","time":2640.954610976,"data":"      \"seed\": 1,\n"}
+,{"stream_name":"stdout","time":2640.954614882,"data":"      \"n_test\": 69189,\n"}
+,{"stream_name":"stdout","time":2640.954618752,"data":"      \"n_test_pos\": 16,\n"}
+,{"stream_name":"stdout","time":2640.954622863,"data":"      \"n_cal_pos\": 11,\n"}
+,{"stream_name":"stdout","time":2640.954626713,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.954630502,"data":"        \"tss\": 0.6183491029737036,\n"}
+,{"stream_name":"stdout","time":2640.954634478,"data":"        \"hss\": 0.0014705207163539609,\n"}
+,{"stream_name":"stdout","time":2640.954638747,"data":"        \"brier\": 0.005180832604393155,\n"}
+,{"stream_name":"stdout","time":2640.954642928,"data":"        \"bss\": -21.408721222537206,\n"}
+,{"stream_name":"stdout","time":2640.954646807,"data":"        \"ece\": 0.005743996562231745\n"}
+,{"stream_name":"stdout","time":2640.954650775,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.9546546,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.954658493,"data":"        \"brier\": 0.005180832604393155,\n"}
+,{"stream_name":"stdout","time":2640.954662526,"data":"        \"bss\": -21.408721222537206,\n"}
+,{"stream_name":"stdout","time":2640.954670053,"data":"        \"ece\": 0.005743996562231745\n"}
+,{"stream_name":"stdout","time":2640.954674086,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954677828,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.954681828,"data":"        \"brier\": 0.0002596151662767975,\n"}
+,{"stream_name":"stdout","time":2640.954685746,"data":"        \"bss\": -0.12291678393666872,\n"}
+,{"stream_name":"stdout","time":2640.954689614,"data":"        \"ece\": 0.0002589911825427082\n"}
+,{"stream_name":"stdout","time":2640.954693535,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954697215,"data":"      \"qhat\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954701085,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.954721539,"data":"        \"coverage_overall\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954730158,"data":"        \"mean_set_size\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954734206,"data":"        \"empty_set_frac\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.954738131,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954742166,"data":"        \"coverage_no_flare\": 0.0\n"}
+,{"stream_name":"stdout","time":2640.954746081,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954749776,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.954753676,"data":"        \"0\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954757668,"data":"        \"1\": 1.0\n"}
+,{"stream_name":"stdout","time":2640.954761708,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954765865,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.954769949,"data":"        \"coverage_overall\": 0.00023125063232594777,\n"}
+,{"stream_name":"stdout","time":2640.954778611,"data":"        \"mean_set_size\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.954782822,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954786778,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.954790653,"data":"        \"coverage_no_flare\": 0.0\n"}
+,{"stream_name":"stdout","time":2640.954794613,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.954798751,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.954820582,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.954824423,"data":"      \"fold\": 1,\n"}
+,{"stream_name":"stdout","time":2640.954828408,"data":"      \"seed\": 2,\n"}
+,{"stream_name":"stdout","time":2640.954832179,"data":"      \"n_test\": 69189,\n"}
+,{"stream_name":"stdout","time":2640.954836309,"data":"      \"n_test_pos\": 16,\n"}
+,{"stream_name":"stdout","time":2640.954840249,"data":"      \"n_cal_pos\": 11,\n"}
+,{"stream_name":"stdout","time":2640.954844203,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.954848261,"data":"        \"tss\": 0.6266381030170731,\n"}
+,{"stream_name":"stdout","time":2640.954852398,"data":"        \"hss\": 0.004733779450221949,\n"}
+,{"stream_name":"stdout","time":2640.954856196,"data":"        \"brier\": 0.001776142247703344,\n"}
+,{"stream_name":"stdout","time":2640.954860272,"data":"        \"bss\": -6.682370676598394,\n"}
+,{"stream_name":"stdout","time":2640.954864286,"data":"        \"ece\": 0.001915722216456885\n"}
+,{"stream_name":"stdout","time":2640.954868245,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954872507,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.954876641,"data":"        \"brier\": 0.001776142247703344,\n"}
+,{"stream_name":"stdout","time":2640.954880755,"data":"        \"bss\": -6.682370676598394,\n"}
+,{"stream_name":"stdout","time":2640.954884838,"data":"        \"ece\": 0.001915722216456885\n"}
+,{"stream_name":"stdout","time":2640.954889009,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954892855,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.954897212,"data":"        \"brier\": 0.0002728235500699594,\n"}
+,{"stream_name":"stdout","time":2640.954901435,"data":"        \"bss\": -0.18004717451718322,\n"}
+,{"stream_name":"stdout","time":2640.954905468,"data":"        \"ece\": 0.0002736760199326942\n"}
+,{"stream_name":"stdout","time":2640.954909613,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954913531,"data":"      \"qhat\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954917606,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.95492172,"data":"        \"coverage_overall\": 0.0002023443032852043,\n"}
+,{"stream_name":"stdout","time":2640.95492586,"data":"        \"mean_set_size\": 0.0002023443032852043,\n"}
+,{"stream_name":"stdout","time":2640.954929892,"data":"        \"empty_set_frac\": 0.9997976556967147,\n"}
+,{"stream_name":"stdout","time":2640.95493394,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954937935,"data":"        \"coverage_no_flare\": 0.0002023911063565264\n"}
+,{"stream_name":"stdout","time":2640.954942251,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954946079,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.954950105,"data":"        \"0\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954954078,"data":"        \"1\": 1.0\n"}
+,{"stream_name":"stdout","time":2640.954958391,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.954980592,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.954984807,"data":"        \"coverage_overall\": 0.00043359493561115207,\n"}
+,{"stream_name":"stdout","time":2640.95498906,"data":"        \"mean_set_size\": 1.0002023443032853,\n"}
+,{"stream_name":"stdout","time":2640.954993323,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.954997405,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.955001512,"data":"        \"coverage_no_flare\": 0.0002023911063565264\n"}
+,{"stream_name":"stdout","time":2640.955005654,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.955009551,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.955013506,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.955017316,"data":"      \"fold\": 1,\n"}
+,{"stream_name":"stdout","time":2640.955021292,"data":"      \"seed\": 3,\n"}
+,{"stream_name":"stdout","time":2640.955025349,"data":"      \"n_test\": 69189,\n"}
+,{"stream_name":"stdout","time":2640.955029349,"data":"      \"n_test_pos\": 16,\n"}
+,{"stream_name":"stdout","time":2640.955033598,"data":"      \"n_cal_pos\": 8,\n"}
+,{"stream_name":"stdout","time":2640.955038629,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.955042666,"data":"        \"tss\": 0.6294715785060645,\n"}
+,{"stream_name":"stdout","time":2640.95504681,"data":"        \"hss\": 0.004985823770778682,\n"}
+,{"stream_name":"stdout","time":2640.955050892,"data":"        \"brier\": 0.0017480185387350193,\n"}
+,{"stream_name":"stdout","time":2640.95505499,"data":"        \"bss\": -6.560726840146207,\n"}
+,{"stream_name":"stdout","time":2640.955059128,"data":"        \"ece\": 0.0020305288454605564\n"}
+,{"stream_name":"stdout","time":2640.955064555,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.95506892,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.955072925,"data":"        \"brier\": 0.0017480185387350193,\n"}
+,{"stream_name":"stdout","time":2640.955076979,"data":"        \"bss\": -6.560726840146207,\n"}
+,{"stream_name":"stdout","time":2640.955081066,"data":"        \"ece\": 0.0020305288454605564\n"}
+,{"stream_name":"stdout","time":2640.955085177,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955089057,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.955093235,"data":"        \"brier\": 0.00023616571831864042,\n"}
+,{"stream_name":"stdout","time":2640.955097285,"data":"        \"bss\": -0.02149058814119864,\n"}
+,{"stream_name":"stdout","time":2640.955101296,"data":"        \"ece\": 0.0002222951487458785\n"}
+,{"stream_name":"stdout","time":2640.955105417,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955109523,"data":"      \"qhat\": 0.00028359041842584976,\n"}
+,{"stream_name":"stdout","time":2640.955113594,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.955117598,"data":"        \"coverage_overall\": 0.8852996863663299,\n"}
+,{"stream_name":"stdout","time":2640.955121711,"data":"        \"mean_set_size\": 0.885343045859891,\n"}
+,{"stream_name":"stdout","time":2640.955125814,"data":"        \"empty_set_frac\": 0.11465695414010897,\n"}
+,{"stream_name":"stdout","time":2640.955129871,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.955133946,"data":"        \"coverage_no_flare\": 0.8855044598325936\n"}
+,{"stream_name":"stdout","time":2640.955139495,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955143432,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.955147505,"data":"        \"0\": 0.00028206760521831686,\n"}
+,{"stream_name":"stdout","time":2640.955156438,"data":"        \"1\": 0.9987710576017303\n"}
+,{"stream_name":"stdout","time":2640.955160638,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955164388,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.955168441,"data":"        \"coverage_overall\": 0.8850973420630447,\n"}
+,{"stream_name":"stdout","time":2640.955172524,"data":"        \"mean_set_size\": 0.9356256052262643,\n"}
+,{"stream_name":"stdout","time":2640.955176708,"data":"        \"empty_set_frac\": 0.06437439477373572,\n"}
+,{"stream_name":"stdout","time":2640.955180893,"data":"        \"coverage_flare\": 0.625,\n"}
+,{"stream_name":"stdout","time":2640.955184914,"data":"        \"coverage_no_flare\": 0.8851575036502681\n"}
+,{"stream_name":"stdout","time":2640.95518894,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.955192783,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.95519662,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.955200427,"data":"      \"fold\": 1,\n"}
+,{"stream_name":"stdout","time":2640.95520436,"data":"      \"seed\": 4,\n"}
+,{"stream_name":"stdout","time":2640.955208335,"data":"      \"n_test\": 69189,\n"}
+,{"stream_name":"stdout","time":2640.955212296,"data":"      \"n_test_pos\": 16,\n"}
+,{"stream_name":"stdout","time":2640.955216529,"data":"      \"n_cal_pos\": 4,\n"}
+,{"stream_name":"stdout","time":2640.955220487,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.955224458,"data":"        \"tss\": 0.393956999118153,\n"}
+,{"stream_name":"stdout","time":2640.955228501,"data":"        \"hss\": 0.00415469846834084,\n"}
+,{"stream_name":"stdout","time":2640.95523257,"data":"        \"brier\": 0.0022307567891585904,\n"}
+,{"stream_name":"stdout","time":2640.955236895,"data":"        \"bss\": -8.648720740590758,\n"}
+,{"stream_name":"stdout","time":2640.955240994,"data":"        \"ece\": 0.00241400769928114\n"}
+,{"stream_name":"stdout","time":2640.955244992,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955248775,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.955252452,"data":"        \"brier\": 0.0022307567891585904,\n"}
+,{"stream_name":"stdout","time":2640.955256537,"data":"        \"bss\": -8.648720740590758,\n"}
+,{"stream_name":"stdout","time":2640.955260583,"data":"        \"ece\": 0.00241400769928114\n"}
+,{"stream_name":"stdout","time":2640.955264628,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955268641,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.955272721,"data":"        \"brier\": 0.00023082857781371702,\n"}
+,{"stream_name":"stdout","time":2640.95527676,"data":"        \"bss\": 0.0015942136335055368,\n"}
+,{"stream_name":"stdout","time":2640.955280792,"data":"        \"ece\": 3.3863969574975073e-05\n"}
+,{"stream_name":"stdout","time":2640.955284824,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955288639,"data":"      \"qhat\": 0.0003084323542240641,\n"}
+,{"stream_name":"stdout","time":2640.955292448,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.955296416,"data":"        \"coverage_overall\": 0.8976137825376866,\n"}
+,{"stream_name":"stdout","time":2640.955307217,"data":"        \"mean_set_size\": 0.8977149546893293,\n"}
+,{"stream_name":"stdout","time":2640.955311335,"data":"        \"empty_set_frac\": 0.10228504531067077,\n"}
+,{"stream_name":"stdout","time":2640.955315456,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.955320449,"data":"        \"coverage_no_flare\": 0.897821404305148\n"}
+,{"stream_name":"stdout","time":2640.955328618,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955332726,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.955336877,"data":"        \"0\": 0.0003077323789379971,\n"}
+,{"stream_name":"stdout","time":2640.955340858,"data":"        \"1\": 0.9999874851146603\n"}
+,{"stream_name":"stdout","time":2640.955344927,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955348858,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.955352906,"data":"        \"coverage_overall\": 0.8976426888667274,\n"}
+,{"stream_name":"stdout","time":2640.955357024,"data":"        \"mean_set_size\": 1.3697264015956294,\n"}
+,{"stream_name":"stdout","time":2640.955361061,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.955365199,"data":"        \"coverage_flare\": 0.9375,\n"}
+,{"stream_name":"stdout","time":2640.955369335,"data":"        \"coverage_no_flare\": 0.8976334697063884\n"}
+,{"stream_name":"stdout","time":2640.9553735,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.955377298,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.95538137,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.955385234,"data":"      \"fold\": 2,\n"}
+,{"stream_name":"stdout","time":2640.955389383,"data":"      \"seed\": 0,\n"}
+,{"stream_name":"stdout","time":2640.955393127,"data":"      \"n_test\": 79541,\n"}
+,{"stream_name":"stdout","time":2640.955397109,"data":"      \"n_test_pos\": 18,\n"}
+,{"stream_name":"stdout","time":2640.955401149,"data":"      \"n_cal_pos\": 5,\n"}
+,{"stream_name":"stdout","time":2640.955405364,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.955409706,"data":"        \"tss\": 0.6146181328392764,\n"}
+,{"stream_name":"stdout","time":2640.955413922,"data":"        \"hss\": 0.0025769959456375187,\n"}
+,{"stream_name":"stdout","time":2640.955417975,"data":"        \"brier\": 0.001149652972396528,\n"}
+,{"stream_name":"stdout","time":2640.955422333,"data":"        \"bss\": -4.08140252860658,\n"}
+,{"stream_name":"stdout","time":2640.955426402,"data":"        \"ece\": 0.0012563088330765232\n"}
+,{"stream_name":"stdout","time":2640.955430492,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955434307,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.955438174,"data":"        \"brier\": 0.001149652972396528,\n"}
+,{"stream_name":"stdout","time":2640.955441821,"data":"        \"bss\": -4.08140252860658,\n"}
+,{"stream_name":"stdout","time":2640.955445876,"data":"        \"ece\": 0.0012563088330765232\n"}
+,{"stream_name":"stdout","time":2640.955449927,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955454143,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.955458249,"data":"        \"brier\": 0.00022936674354183452,\n"}
+,{"stream_name":"stdout","time":2640.955462335,"data":"        \"bss\": -0.01378831577511841,\n"}
+,{"stream_name":"stdout","time":2640.955466496,"data":"        \"ece\": 8.446137838201211e-05\n"}
+,{"stream_name":"stdout","time":2640.955470642,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955474536,"data":"      \"qhat\": 1.69224936741319e-05,\n"}
+,{"stream_name":"stdout","time":2640.955478502,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.955482583,"data":"        \"coverage_overall\": 0.8679297469229705,\n"}
+,{"stream_name":"stdout","time":2640.955486743,"data":"        \"mean_set_size\": 0.867980035453414,\n"}
+,{"stream_name":"stdout","time":2640.955490775,"data":"        \"empty_set_frac\": 0.13201996454658604,\n"}
+,{"stream_name":"stdout","time":2640.955498494,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.955502706,"data":"        \"coverage_no_flare\": 0.8681262024823008\n"}
+,{"stream_name":"stdout","time":2640.955506809,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955510437,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.955514531,"data":"        \"0\": 1.6825030994760404e-05,\n"}
+,{"stream_name":"stdout","time":2640.955518581,"data":"        \"1\": 0.9999999003508295\n"}
+,{"stream_name":"stdout","time":2640.955522622,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955526486,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.95553055,"data":"        \"coverage_overall\": 0.867980035453414,\n"}
+,{"stream_name":"stdout","time":2640.955534041,"data":"        \"mean_set_size\": 1.1614890433864296,\n"}
+,{"stream_name":"stdout","time":2640.955537683,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.955541474,"data":"        \"coverage_flare\": 0.9444444444444444,\n"}
+,{"stream_name":"stdout","time":2640.955546322,"data":"        \"coverage_no_flare\": 0.8679627277642946\n"}
+,{"stream_name":"stdout","time":2640.955550163,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.955554455,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.955558836,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.955563624,"data":"      \"fold\": 2,\n"}
+,{"stream_name":"stdout","time":2640.955567841,"data":"      \"seed\": 1,\n"}
+,{"stream_name":"stdout","time":2640.955572069,"data":"      \"n_test\": 79541,\n"}
+,{"stream_name":"stdout","time":2640.955575952,"data":"      \"n_test_pos\": 18,\n"}
+,{"stream_name":"stdout","time":2640.955580052,"data":"      \"n_cal_pos\": 6,\n"}
+,{"stream_name":"stdout","time":2640.955583992,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.955587926,"data":"        \"tss\": 0.3648832552986068,\n"}
+,{"stream_name":"stdout","time":2640.955592094,"data":"        \"hss\": 0.006793544868741973,\n"}
+,{"stream_name":"stdout","time":2640.955596004,"data":"        \"brier\": 0.0009770325892773232,\n"}
+,{"stream_name":"stdout","time":2640.955600051,"data":"        \"bss\": -3.3184299861684217,\n"}
+,{"stream_name":"stdout","time":2640.95561679,"data":"        \"ece\": 0.0011132573065678409\n"}
+,{"stream_name":"stdout","time":2640.955621728,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955626186,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.95563108,"data":"        \"brier\": 0.0009770325892773232,\n"}
+,{"stream_name":"stdout","time":2640.955635023,"data":"        \"bss\": -3.3184299861684217,\n"}
+,{"stream_name":"stdout","time":2640.95563902,"data":"        \"ece\": 0.0011132573065678409\n"}
+,{"stream_name":"stdout","time":2640.955642963,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955646744,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.955650921,"data":"        \"brier\": 0.00022778524069224884,\n"}
+,{"stream_name":"stdout","time":2640.955654661,"data":"        \"bss\": -0.006798160683246568,\n"}
+,{"stream_name":"stdout","time":2640.955658965,"data":"        \"ece\": 4.131532783162764e-05\n"}
+,{"stream_name":"stdout","time":2640.955662898,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955666824,"data":"      \"qhat\": 9.724266296640138e-07,\n"}
+,{"stream_name":"stdout","time":2640.955670943,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.955679986,"data":"        \"coverage_overall\": 0.8976376962824204,\n"}
+,{"stream_name":"stdout","time":2640.955685107,"data":"        \"mean_set_size\": 0.897675412680253,\n"}
+,{"stream_name":"stdout","time":2640.955689558,"data":"        \"empty_set_frac\": 0.10232458731974704,\n"}
+,{"stream_name":"stdout","time":2640.955694263,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.955698437,"data":"        \"coverage_no_flare\": 0.8978408762244885\n"}
+,{"stream_name":"stdout","time":2640.955702802,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955722931,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.955728363,"data":"        \"0\": 9.616263793033042e-07,\n"}
+,{"stream_name":"stdout","time":2640.955732647,"data":"        \"1\": 0.9999999409154343\n"}
+,{"stream_name":"stdout","time":2640.955737001,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955740786,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.955744796,"data":"        \"coverage_overall\": 0.8977257012106964,\n"}
+,{"stream_name":"stdout","time":2640.955748777,"data":"        \"mean_set_size\": 1.0592398888623478,\n"}
+,{"stream_name":"stdout","time":2640.955752829,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.955756923,"data":"        \"coverage_flare\": 0.9444444444444444,\n"}
+,{"stream_name":"stdout","time":2640.955760909,"data":"        \"coverage_no_flare\": 0.8977151264414069\n"}
+,{"stream_name":"stdout","time":2640.955765044,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.955768928,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.955772822,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.95577695,"data":"      \"fold\": 2,\n"}
+,{"stream_name":"stdout","time":2640.955781172,"data":"      \"seed\": 2,\n"}
+,{"stream_name":"stdout","time":2640.955785703,"data":"      \"n_test\": 79541,\n"}
+,{"stream_name":"stdout","time":2640.95579,"data":"      \"n_test_pos\": 18,\n"}
+,{"stream_name":"stdout","time":2640.955793621,"data":"      \"n_cal_pos\": 7,\n"}
+,{"stream_name":"stdout","time":2640.955797835,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.955801754,"data":"        \"tss\": 0.15516056151469804,\n"}
+,{"stream_name":"stdout","time":2640.95580576,"data":"        \"hss\": 0.005969013023412257,\n"}
+,{"stream_name":"stdout","time":2640.955809092,"data":"        \"brier\": 0.001188968424694473,\n"}
+,{"stream_name":"stdout","time":2640.955812532,"data":"        \"bss\": -4.255174652470739,\n"}
+,{"stream_name":"stdout","time":2640.955816311,"data":"        \"ece\": 0.0012955748906539868\n"}
+,{"stream_name":"stdout","time":2640.955820265,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955824332,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.955828313,"data":"        \"brier\": 0.001188968424694473,\n"}
+,{"stream_name":"stdout","time":2640.955832657,"data":"        \"bss\": -4.255174652470739,\n"}
+,{"stream_name":"stdout","time":2640.955836752,"data":"        \"ece\": 0.0012955748906539868\n"}
+,{"stream_name":"stdout","time":2640.955841346,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955845428,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.955849866,"data":"        \"brier\": 0.00022595381170973478,\n"}
+,{"stream_name":"stdout","time":2640.955854333,"data":"        \"bss\": 0.0012966540879543187,\n"}
+,{"stream_name":"stdout","time":2640.955858223,"data":"        \"ece\": 8.200474735959185e-07\n"}
+,{"stream_name":"stdout","time":2640.955867388,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955871921,"data":"      \"qhat\": 0.0003923576327784506,\n"}
+,{"stream_name":"stdout","time":2640.955876532,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.955881135,"data":"        \"coverage_overall\": 0.9117939176022428,\n"}
+,{"stream_name":"stdout","time":2640.955885601,"data":"        \"mean_set_size\": 0.9118442061326862,\n"}
+,{"stream_name":"stdout","time":2640.955890001,"data":"        \"empty_set_frac\": 0.08815579386731372,\n"}
+,{"stream_name":"stdout","time":2640.955894497,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.955898516,"data":"        \"coverage_no_flare\": 0.9120003017994794\n"}
+,{"stream_name":"stdout","time":2640.955902936,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955907242,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.955911802,"data":"        \"0\": 0.00039176192707057744,\n"}
+,{"stream_name":"stdout","time":2640.955916023,"data":"        \"1\": 0.9999659012895274\n"}
+,{"stream_name":"stdout","time":2640.955920702,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.955924828,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.95593076,"data":"        \"coverage_overall\": 0.9118442061326862,\n"}
+,{"stream_name":"stdout","time":2640.955935648,"data":"        \"mean_set_size\": 1.5389044643642902,\n"}
+,{"stream_name":"stdout","time":2640.955939855,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.955944192,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.955948727,"data":"        \"coverage_no_flare\": 0.9118242521031651\n"}
+,{"stream_name":"stdout","time":2640.955952772,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.955956997,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.955961144,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.955965341,"data":"      \"fold\": 2,\n"}
+,{"stream_name":"stdout","time":2640.955969755,"data":"      \"seed\": 3,\n"}
+,{"stream_name":"stdout","time":2640.955974006,"data":"      \"n_test\": 79541,\n"}
+,{"stream_name":"stdout","time":2640.955977995,"data":"      \"n_test_pos\": 18,\n"}
+,{"stream_name":"stdout","time":2640.955982515,"data":"      \"n_cal_pos\": 11,\n"}
+,{"stream_name":"stdout","time":2640.955986867,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.955991069,"data":"        \"tss\": 0.7306593340570932,\n"}
+,{"stream_name":"stdout","time":2640.955995664,"data":"        \"hss\": 0.006962062574909509,\n"}
+,{"stream_name":"stdout","time":2640.956000119,"data":"        \"brier\": 0.0018611348566836452,\n"}
+,{"stream_name":"stdout","time":2640.9560047,"data":"        \"bss\": -7.226113091427935,\n"}
+,{"stream_name":"stdout","time":2640.956008989,"data":"        \"ece\": 0.0022128867331712115\n"}
+,{"stream_name":"stdout","time":2640.956013277,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956017575,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.956021625,"data":"        \"brier\": 0.0018611348566836452,\n"}
+,{"stream_name":"stdout","time":2640.956026082,"data":"        \"bss\": -7.226113091427935,\n"}
+,{"stream_name":"stdout","time":2640.956030309,"data":"        \"ece\": 0.0022128867331712115\n"}
+,{"stream_name":"stdout","time":2640.956034752,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956039163,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.956043326,"data":"        \"brier\": 0.00022608568353516077,\n"}
+,{"stream_name":"stdout","time":2640.956052607,"data":"        \"bss\": 0.0007137879159347937,\n"}
+,{"stream_name":"stdout","time":2640.956057732,"data":"        \"ece\": 0.00011857488902289266\n"}
+,{"stream_name":"stdout","time":2640.95606241,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956066392,"data":"      \"qhat\": 0.00047370731733820115,\n"}
+,{"stream_name":"stdout","time":2640.956069934,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.956074537,"data":"        \"coverage_overall\": 0.9233477074716184,\n"}
+,{"stream_name":"stdout","time":2640.956079083,"data":"        \"mean_set_size\": 0.9233979960020618,\n"}
+,{"stream_name":"stdout","time":2640.956083538,"data":"        \"empty_set_frac\": 0.07660200399793816,\n"}
+,{"stream_name":"stdout","time":2640.956087598,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956092143,"data":"        \"coverage_no_flare\": 0.9235567068646806\n"}
+,{"stream_name":"stdout","time":2640.956096423,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956100923,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956104755,"data":"        \"0\": 0.000471011648053854,\n"}
+,{"stream_name":"stdout","time":2640.956109014,"data":"        \"1\": 0.9999679787326701\n"}
+,{"stream_name":"stdout","time":2640.956114811,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956119144,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956123506,"data":"        \"coverage_overall\": 0.9232345582781207,\n"}
+,{"stream_name":"stdout","time":2640.956128323,"data":"        \"mean_set_size\": 1.518298739015099,\n"}
+,{"stream_name":"stdout","time":2640.956132872,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956136864,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.956141612,"data":"        \"coverage_no_flare\": 0.9232171824503602\n"}
+,{"stream_name":"stdout","time":2640.956146222,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.956150466,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.956154952,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.956158893,"data":"      \"fold\": 2,\n"}
+,{"stream_name":"stdout","time":2640.956163361,"data":"      \"seed\": 4,\n"}
+,{"stream_name":"stdout","time":2640.956168705,"data":"      \"n_test\": 79541,\n"}
+,{"stream_name":"stdout","time":2640.956173091,"data":"      \"n_test_pos\": 18,\n"}
+,{"stream_name":"stdout","time":2640.956177047,"data":"      \"n_cal_pos\": 11,\n"}
+,{"stream_name":"stdout","time":2640.956181301,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.956185641,"data":"        \"tss\": 0.6343489724146892,\n"}
+,{"stream_name":"stdout","time":2640.956190315,"data":"        \"hss\": 0.008785254469506891,\n"}
+,{"stream_name":"stdout","time":2640.9561949,"data":"        \"brier\": 0.0022494958075844965,\n"}
+,{"stream_name":"stdout","time":2640.956199158,"data":"        \"bss\": -8.942647006706665,\n"}
+,{"stream_name":"stdout","time":2640.956203868,"data":"        \"ece\": 0.0024974110900419485\n"}
+,{"stream_name":"stdout","time":2640.956208227,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956212644,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.956216995,"data":"        \"brier\": 0.0022494958075844965,\n"}
+,{"stream_name":"stdout","time":2640.95622114,"data":"        \"bss\": -8.942647006706665,\n"}
+,{"stream_name":"stdout","time":2640.956225609,"data":"        \"ece\": 0.0024974110900419485\n"}
+,{"stream_name":"stdout","time":2640.956230183,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956237912,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.956242572,"data":"        \"brier\": 0.00022564322519466297,\n"}
+,{"stream_name":"stdout","time":2640.956247438,"data":"        \"bss\": 0.002669429300066417,\n"}
+,{"stream_name":"stdout","time":2640.956252403,"data":"        \"ece\": 7.614671439467018e-05\n"}
+,{"stream_name":"stdout","time":2640.956256795,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956260664,"data":"      \"qhat\": 0.0005811296596556215,\n"}
+,{"stream_name":"stdout","time":2640.956265127,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.956269316,"data":"        \"coverage_overall\": 0.906325039916521,\n"}
+,{"stream_name":"stdout","time":2640.956273804,"data":"        \"mean_set_size\": 0.9063879005795753,\n"}
+,{"stream_name":"stdout","time":2640.956278068,"data":"        \"empty_set_frac\": 0.09361209942042469,\n"}
+,{"stream_name":"stdout","time":2640.956282923,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956287278,"data":"        \"coverage_no_flare\": 0.9065301862354287\n"}
+,{"stream_name":"stdout","time":2640.956291419,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956295328,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956299822,"data":"        \"0\": 0.00057540787605459,\n"}
+,{"stream_name":"stdout","time":2640.95630447,"data":"        \"1\": 0.9998802554140629\n"}
+,{"stream_name":"stdout","time":2640.956308981,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956313038,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956317432,"data":"        \"coverage_overall\": 0.9058850152751411,\n"}
+,{"stream_name":"stdout","time":2640.956321882,"data":"        \"mean_set_size\": 1.134798405853585,\n"}
+,{"stream_name":"stdout","time":2640.956326679,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956331233,"data":"        \"coverage_flare\": 0.8888888888888888,\n"}
+,{"stream_name":"stdout","time":2640.956335441,"data":"        \"coverage_no_flare\": 0.9058888623417125\n"}
+,{"stream_name":"stdout","time":2640.956339889,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.956343903,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.956348215,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.956352595,"data":"      \"fold\": 3,\n"}
+,{"stream_name":"stdout","time":2640.956356683,"data":"      \"seed\": 0,\n"}
+,{"stream_name":"stdout","time":2640.956360987,"data":"      \"n_test\": 37812,\n"}
+,{"stream_name":"stdout","time":2640.956365281,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.956369537,"data":"      \"n_cal_pos\": 14,\n"}
+,{"stream_name":"stdout","time":2640.956373942,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.956377918,"data":"        \"tss\": 0.2824270890357295,\n"}
+,{"stream_name":"stdout","time":2640.956382589,"data":"        \"hss\": 0.007557163639075568,\n"}
+,{"stream_name":"stdout","time":2640.956386982,"data":"        \"brier\": 0.00471081765189522,\n"}
+,{"stream_name":"stdout","time":2640.956391408,"data":"        \"bss\": -12.706669134237393,\n"}
+,{"stream_name":"stdout","time":2640.956395747,"data":"        \"ece\": 0.004998703759648083\n"}
+,{"stream_name":"stdout","time":2640.956400314,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956404501,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.956409109,"data":"        \"brier\": 0.00471081765189522,\n"}
+,{"stream_name":"stdout","time":2640.956417292,"data":"        \"bss\": -12.706669134237393,\n"}
+,{"stream_name":"stdout","time":2640.956421901,"data":"        \"ece\": 0.004998703759648083\n"}
+,{"stream_name":"stdout","time":2640.956426271,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956430778,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.956435565,"data":"        \"brier\": 0.00036828852990456644,\n"}
+,{"stream_name":"stdout","time":2640.956440163,"data":"        \"bss\": -0.07157809925113723,\n"}
+,{"stream_name":"stdout","time":2640.956444485,"data":"        \"ece\": 0.0004534233253172802\n"}
+,{"stream_name":"stdout","time":2640.956448525,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956452698,"data":"      \"qhat\": 7.642105626393114e-05,\n"}
+,{"stream_name":"stdout","time":2640.956457098,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.956461466,"data":"        \"coverage_overall\": 0.87006770337459,\n"}
+,{"stream_name":"stdout","time":2640.95646599,"data":"        \"mean_set_size\": 0.8702263831587855,\n"}
+,{"stream_name":"stdout","time":2640.956470608,"data":"        \"empty_set_frac\": 0.12977361684121444,\n"}
+,{"stream_name":"stdout","time":2640.956475067,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956478919,"data":"        \"coverage_no_flare\": 0.8703669409243631\n"}
+,{"stream_name":"stdout","time":2640.956482829,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956486563,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956491609,"data":"        \"0\": 7.57897987422318e-05,\n"}
+,{"stream_name":"stdout","time":2640.956496358,"data":"        \"1\": 0.9999987226483336\n"}
+,{"stream_name":"stdout","time":2640.956500512,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956504921,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956509471,"data":"        \"coverage_overall\": 0.8702792764201841,\n"}
+,{"stream_name":"stdout","time":2640.956513443,"data":"        \"mean_set_size\": 1.1997778483021264,\n"}
+,{"stream_name":"stdout","time":2640.956518085,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956522797,"data":"        \"coverage_flare\": 0.9230769230769231,\n"}
+,{"stream_name":"stdout","time":2640.956526919,"data":"        \"coverage_no_flare\": 0.8702611180189952\n"}
+,{"stream_name":"stdout","time":2640.956531703,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.956535463,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.956539229,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.956542841,"data":"      \"fold\": 3,\n"}
+,{"stream_name":"stdout","time":2640.956546701,"data":"      \"seed\": 1,\n"}
+,{"stream_name":"stdout","time":2640.956550458,"data":"      \"n_test\": 37812,\n"}
+,{"stream_name":"stdout","time":2640.956554287,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.956558816,"data":"      \"n_cal_pos\": 9,\n"}
+,{"stream_name":"stdout","time":2640.956566512,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.956571465,"data":"        \"tss\": 0.31807923286533835,\n"}
+,{"stream_name":"stdout","time":2640.956575912,"data":"        \"hss\": 0.0032660387263168883,\n"}
+,{"stream_name":"stdout","time":2640.956580683,"data":"        \"brier\": 0.0048969857136295526,\n"}
+,{"stream_name":"stdout","time":2640.956585724,"data":"        \"bss\": -13.24834665481138,\n"}
+,{"stream_name":"stdout","time":2640.956590283,"data":"        \"ece\": 0.005648408817905955\n"}
+,{"stream_name":"stdout","time":2640.956599048,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956610515,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.956615311,"data":"        \"brier\": 0.0048969857136295526,\n"}
+,{"stream_name":"stdout","time":2640.956619858,"data":"        \"bss\": -13.24834665481138,\n"}
+,{"stream_name":"stdout","time":2640.956623745,"data":"        \"ece\": 0.005648408817905955\n"}
+,{"stream_name":"stdout","time":2640.956627702,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956631886,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.956636237,"data":"        \"brier\": 0.00034704635526683364,\n"}
+,{"stream_name":"stdout","time":2640.956640534,"data":"        \"bss\": -0.009771533816800071,\n"}
+,{"stream_name":"stdout","time":2640.956645096,"data":"        \"ece\": 9.620532397340141e-06\n"}
+,{"stream_name":"stdout","time":2640.956648749,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956652478,"data":"      \"qhat\": 6.102591621592879e-05,\n"}
+,{"stream_name":"stdout","time":2640.956656873,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.956661589,"data":"        \"coverage_overall\": 0.8751190098381466,\n"}
+,{"stream_name":"stdout","time":2640.956666474,"data":"        \"mean_set_size\": 0.8752776896223421,\n"}
+,{"stream_name":"stdout","time":2640.956671155,"data":"        \"empty_set_frac\": 0.12472231037765788,\n"}
+,{"stream_name":"stdout","time":2640.956675653,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956679952,"data":"        \"coverage_no_flare\": 0.8754199846556787\n"}
+,{"stream_name":"stdout","time":2640.956684882,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956689367,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956693433,"data":"        \"0\": 6.085964558111279e-05,\n"}
+,{"stream_name":"stdout","time":2640.956698098,"data":"        \"1\": 0.9999999736580371\n"}
+,{"stream_name":"stdout","time":2640.956701863,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956719205,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956730381,"data":"        \"coverage_overall\": 0.8751719030995451,\n"}
+,{"stream_name":"stdout","time":2640.956734654,"data":"        \"mean_set_size\": 1.6807891674600657,\n"}
+,{"stream_name":"stdout","time":2640.956739062,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956742715,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.956746919,"data":"        \"coverage_no_flare\": 0.8751289716659171\n"}
+,{"stream_name":"stdout","time":2640.956751558,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.956755676,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.956759701,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.956764311,"data":"      \"fold\": 3,\n"}
+,{"stream_name":"stdout","time":2640.956768136,"data":"      \"seed\": 2,\n"}
+,{"stream_name":"stdout","time":2640.956772601,"data":"      \"n_test\": 37812,\n"}
+,{"stream_name":"stdout","time":2640.956776917,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.956781236,"data":"      \"n_cal_pos\": 17,\n"}
+,{"stream_name":"stdout","time":2640.956785812,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.95679052,"data":"        \"tss\": 0.5682038800375264,\n"}
+,{"stream_name":"stdout","time":2640.956795043,"data":"        \"hss\": 0.003135657856881645,\n"}
+,{"stream_name":"stdout","time":2640.956799554,"data":"        \"brier\": 0.009244325120866445,\n"}
+,{"stream_name":"stdout","time":2640.956809815,"data":"        \"bss\": -25.897433771408853,\n"}
+,{"stream_name":"stdout","time":2640.956814777,"data":"        \"ece\": 0.010709746848376089\n"}
+,{"stream_name":"stdout","time":2640.956818201,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956821426,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.956824858,"data":"        \"brier\": 0.009244325120866445,\n"}
+,{"stream_name":"stdout","time":2640.956828836,"data":"        \"bss\": -25.897433771408853,\n"}
+,{"stream_name":"stdout","time":2640.956833275,"data":"        \"ece\": 0.010709746848376089\n"}
+,{"stream_name":"stdout","time":2640.95683723,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956841389,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.956845627,"data":"        \"brier\": 0.00035567493100306153,\n"}
+,{"stream_name":"stdout","time":2640.956850307,"data":"        \"bss\": -0.034877373493825914,\n"}
+,{"stream_name":"stdout","time":2640.956854329,"data":"        \"ece\": 0.0004606786724924837\n"}
+,{"stream_name":"stdout","time":2640.956858764,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956862885,"data":"      \"qhat\": 0.00014502666248417118,\n"}
+,{"stream_name":"stdout","time":2640.956867259,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.956871818,"data":"        \"coverage_overall\": 0.8776843330159738,\n"}
+,{"stream_name":"stdout","time":2640.956875118,"data":"        \"mean_set_size\": 0.8777901195387707,\n"}
+,{"stream_name":"stdout","time":2640.956878826,"data":"        \"empty_set_frac\": 0.12220988046122924,\n"}
+,{"stream_name":"stdout","time":2640.95688311,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956888418,"data":"        \"coverage_no_flare\": 0.8779861901108494\n"}
+,{"stream_name":"stdout","time":2640.95689289,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956897136,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956901606,"data":"        \"0\": 0.00014358924563206976,\n"}
+,{"stream_name":"stdout","time":2640.956905791,"data":"        \"1\": 0.9999938362360217\n"}
+,{"stream_name":"stdout","time":2640.956910633,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.956914081,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.956918471,"data":"        \"coverage_overall\": 0.877499206601079,\n"}
+,{"stream_name":"stdout","time":2640.956923308,"data":"        \"mean_set_size\": 1.2596265735745267,\n"}
+,{"stream_name":"stdout","time":2640.956927316,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.956931295,"data":"        \"coverage_flare\": 0.9230769230769231,\n"}
+,{"stream_name":"stdout","time":2640.956935111,"data":"        \"coverage_no_flare\": 0.8774835313103522\n"}
+,{"stream_name":"stdout","time":2640.956939077,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.956942741,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.956946481,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.956950211,"data":"      \"fold\": 3,\n"}
+,{"stream_name":"stdout","time":2640.956954022,"data":"      \"seed\": 3,\n"}
+,{"stream_name":"stdout","time":2640.956957785,"data":"      \"n_test\": 37812,\n"}
+,{"stream_name":"stdout","time":2640.956961649,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.956965458,"data":"      \"n_cal_pos\": 10,\n"}
+,{"stream_name":"stdout","time":2640.956969346,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.956973142,"data":"        \"tss\": 0.49532852924477044,\n"}
+,{"stream_name":"stdout","time":2640.956981806,"data":"        \"hss\": 0.002825827429735412,\n"}
+,{"stream_name":"stdout","time":2640.956986859,"data":"        \"brier\": 0.006757367605007069,\n"}
+,{"stream_name":"stdout","time":2640.95699181,"data":"        \"bss\": -18.661343067054073,\n"}
+,{"stream_name":"stdout","time":2640.95699647,"data":"        \"ece\": 0.007997147265900105\n"}
+,{"stream_name":"stdout","time":2640.957000999,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.95700471,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.957008511,"data":"        \"brier\": 0.006757367605007069,\n"}
+,{"stream_name":"stdout","time":2640.957012379,"data":"        \"bss\": -18.661343067054073,\n"}
+,{"stream_name":"stdout","time":2640.957016216,"data":"        \"ece\": 0.007997147265900105\n"}
+,{"stream_name":"stdout","time":2640.957020129,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957023704,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.957027567,"data":"        \"brier\": 0.00034973004185078177,\n"}
+,{"stream_name":"stdout","time":2640.957031528,"data":"        \"bss\": -0.017580030511926914,\n"}
+,{"stream_name":"stdout","time":2640.95703534,"data":"        \"ece\": 0.00034275622540989073\n"}
+,{"stream_name":"stdout","time":2640.957039158,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957042866,"data":"      \"qhat\": 0.0002578954618567275,\n"}
+,{"stream_name":"stdout","time":2640.957046732,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.957050552,"data":"        \"coverage_overall\": 0.8541732783243415,\n"}
+,{"stream_name":"stdout","time":2640.95705456,"data":"        \"mean_set_size\": 0.8542526182164393,\n"}
+,{"stream_name":"stdout","time":2640.957060263,"data":"        \"empty_set_frac\": 0.14574738178356078,\n"}
+,{"stream_name":"stdout","time":2640.957064122,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.957087538,"data":"        \"coverage_no_flare\": 0.8544670493928411\n"}
+,{"stream_name":"stdout","time":2640.957092695,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957096906,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.95710165,"data":"        \"0\": 0.00025713769767310435,\n"}
+,{"stream_name":"stdout","time":2640.957105686,"data":"        \"1\": 0.9999960198058516\n"}
+,{"stream_name":"stdout","time":2640.957110502,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.95711422,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.957118123,"data":"        \"coverage_overall\": 0.85422617158574,\n"}
+,{"stream_name":"stdout","time":2640.957122,"data":"        \"mean_set_size\": 1.4452290278218556,\n"}
+,{"stream_name":"stdout","time":2640.957125909,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.957129832,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.957133612,"data":"        \"coverage_no_flare\": 0.8541760364030795\n"}
+,{"stream_name":"stdout","time":2640.957137435,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.957141192,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.957144866,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.957148558,"data":"      \"fold\": 3,\n"}
+,{"stream_name":"stdout","time":2640.957152313,"data":"      \"seed\": 4,\n"}
+,{"stream_name":"stdout","time":2640.957156344,"data":"      \"n_test\": 37812,\n"}
+,{"stream_name":"stdout","time":2640.957160115,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.957170125,"data":"      \"n_cal_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.957174352,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.957180183,"data":"        \"tss\": 0.6207083215469681,\n"}
+,{"stream_name":"stdout","time":2640.957184672,"data":"        \"hss\": 0.002863924613715697,\n"}
+,{"stream_name":"stdout","time":2640.957191489,"data":"        \"brier\": 0.002968511562898884,\n"}
+,{"stream_name":"stdout","time":2640.957196042,"data":"        \"bss\": -7.637227933762938,\n"}
+,{"stream_name":"stdout","time":2640.957200866,"data":"        \"ece\": 0.003341810918658187\n"}
+,{"stream_name":"stdout","time":2640.957204877,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957208636,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.957213146,"data":"        \"brier\": 0.002968511562898884,\n"}
+,{"stream_name":"stdout","time":2640.957217161,"data":"        \"bss\": -7.637227933762938,\n"}
+,{"stream_name":"stdout","time":2640.957221095,"data":"        \"ece\": 0.003341810918658187\n"}
+,{"stream_name":"stdout","time":2640.957224995,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957228684,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.957232555,"data":"        \"brier\": 0.0003436539844425333,\n"}
+,{"stream_name":"stdout","time":2640.957236346,"data":"        \"bss\": 9.896169062373339e-05,\n"}
+,{"stream_name":"stdout","time":2640.957240161,"data":"        \"ece\": 0.00018098713427064855\n"}
+,{"stream_name":"stdout","time":2640.957244004,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957247689,"data":"      \"qhat\": 0.0008618552842424299,\n"}
+,{"stream_name":"stdout","time":2640.957251606,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.957255446,"data":"        \"coverage_overall\": 0.8751719030995451,\n"}
+,{"stream_name":"stdout","time":2640.95726658,"data":"        \"mean_set_size\": 0.8752776896223421,\n"}
+,{"stream_name":"stdout","time":2640.95728357,"data":"        \"empty_set_frac\": 0.12472231037765788,\n"}
+,{"stream_name":"stdout","time":2640.957288444,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.95729325,"data":"        \"coverage_no_flare\": 0.8754728961083627\n"}
+,{"stream_name":"stdout","time":2640.957297352,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957301749,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.95730622,"data":"        \"0\": 0.0008585583319842272,\n"}
+,{"stream_name":"stdout","time":2640.957310142,"data":"        \"1\": 0.9991711171519173\n"}
+,{"stream_name":"stdout","time":2640.957313999,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957317652,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.957321594,"data":"        \"coverage_overall\": 0.8750661165767482,\n"}
+,{"stream_name":"stdout","time":2640.957325445,"data":"        \"mean_set_size\": 1.0040992277583836,\n"}
+,{"stream_name":"stdout","time":2640.957329297,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.95733309,"data":"        \"coverage_flare\": 0.7692307692307693,\n"}
+,{"stream_name":"stdout","time":2640.957337038,"data":"        \"coverage_no_flare\": 0.8751025159395751\n"}
+,{"stream_name":"stdout","time":2640.957340933,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.957344583,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.957348324,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.957351942,"data":"      \"fold\": 4,\n"}
+,{"stream_name":"stdout","time":2640.957360036,"data":"      \"seed\": 0,\n"}
+,{"stream_name":"stdout","time":2640.957370583,"data":"      \"n_test\": 43585,\n"}
+,{"stream_name":"stdout","time":2640.957386952,"data":"      \"n_test_pos\": 15,\n"}
+,{"stream_name":"stdout","time":2640.957391774,"data":"      \"n_cal_pos\": 5,\n"}
+,{"stream_name":"stdout","time":2640.957395946,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.957400328,"data":"        \"tss\": 0.4386657486037794,\n"}
+,{"stream_name":"stdout","time":2640.957404469,"data":"        \"hss\": 0.010599351963999795,\n"}
+,{"stream_name":"stdout","time":2640.957409273,"data":"        \"brier\": 0.003359861932060926,\n"}
+,{"stream_name":"stdout","time":2640.957413731,"data":"        \"bss\": -8.765999839235466,\n"}
+,{"stream_name":"stdout","time":2640.957417633,"data":"        \"ece\": 0.003973133834863079\n"}
+,{"stream_name":"stdout","time":2640.957421472,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957425101,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.957428938,"data":"        \"brier\": 0.003359861932060926,\n"}
+,{"stream_name":"stdout","time":2640.957432777,"data":"        \"bss\": -8.765999839235466,\n"}
+,{"stream_name":"stdout","time":2640.957436582,"data":"        \"ece\": 0.003973133834863079\n"}
+,{"stream_name":"stdout","time":2640.957440403,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957444052,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.957447956,"data":"        \"brier\": 0.0003424659979202078,\n"}
+,{"stream_name":"stdout","time":2640.957451768,"data":"        \"bss\": 0.004565381476599573,\n"}
+,{"stream_name":"stdout","time":2640.957455666,"data":"        \"ece\": 7.932979436735645e-05\n"}
+,{"stream_name":"stdout","time":2640.957459681,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.9574634,"data":"      \"qhat\": 0.00022088456596758288,\n"}
+,{"stream_name":"stdout","time":2640.957469378,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.957477797,"data":"        \"coverage_overall\": 0.8758058965240335,\n"}
+,{"stream_name":"stdout","time":2640.957494569,"data":"        \"mean_set_size\": 0.8758288401973156,\n"}
+,{"stream_name":"stdout","time":2640.957499255,"data":"        \"empty_set_frac\": 0.12417115980268441,\n"}
+,{"stream_name":"stdout","time":2640.957503782,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.957508405,"data":"        \"coverage_no_flare\": 0.8761074133578151\n"}
+,{"stream_name":"stdout","time":2640.95751319,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957516918,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.957520772,"data":"        \"0\": 0.00022010523305582286,\n"}
+,{"stream_name":"stdout","time":2640.957539917,"data":"        \"1\": 0.999994182359506\n"}
+,{"stream_name":"stdout","time":2640.957543852,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957547526,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.957551377,"data":"        \"coverage_overall\": 0.8758976712171619,\n"}
+,{"stream_name":"stdout","time":2640.957555982,"data":"        \"mean_set_size\": 1.3036136285419295,\n"}
+,{"stream_name":"stdout","time":2640.95755994,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.957563793,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.957567788,"data":"        \"coverage_no_flare\": 0.8758549460638053\n"}
+,{"stream_name":"stdout","time":2640.957576066,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.957596443,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.957601136,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.957612036,"data":"      \"fold\": 4,\n"}
+,{"stream_name":"stdout","time":2640.957615889,"data":"      \"seed\": 1,\n"}
+,{"stream_name":"stdout","time":2640.957619591,"data":"      \"n_test\": 43585,\n"}
+,{"stream_name":"stdout","time":2640.957623406,"data":"      \"n_test_pos\": 15,\n"}
+,{"stream_name":"stdout","time":2640.957627175,"data":"      \"n_cal_pos\": 9,\n"}
+,{"stream_name":"stdout","time":2640.957631018,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.957634856,"data":"        \"tss\": 0.70706908423227,\n"}
+,{"stream_name":"stdout","time":2640.957638629,"data":"        \"hss\": 0.005205918550506088,\n"}
+,{"stream_name":"stdout","time":2640.95764244,"data":"        \"brier\": 0.001371222696938106,\n"}
+,{"stream_name":"stdout","time":2640.957646212,"data":"        \"bss\": -2.9856877778425135,\n"}
+,{"stream_name":"stdout","time":2640.957649987,"data":"        \"ece\": 0.0015321441045541859\n"}
+,{"stream_name":"stdout","time":2640.957653883,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957657638,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.957661519,"data":"        \"brier\": 0.001371222696938106,\n"}
+,{"stream_name":"stdout","time":2640.957665342,"data":"        \"bss\": -2.9856877778425135,\n"}
+,{"stream_name":"stdout","time":2640.957673704,"data":"        \"ece\": 0.0015321441045541859\n"}
+,{"stream_name":"stdout","time":2640.95768779,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957692031,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.957696617,"data":"        \"brier\": 0.000342365836604519,\n"}
+,{"stream_name":"stdout","time":2640.957700983,"data":"        \"bss\": 0.004856517068684507,\n"}
+,{"stream_name":"stdout","time":2640.957705449,"data":"        \"ece\": 2.05112410901309e-05\n"}
+,{"stream_name":"stdout","time":2640.957710155,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.95773516,"data":"      \"qhat\": 8.183259204519455e-05,\n"}
+,{"stream_name":"stdout","time":2640.957739514,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.957743829,"data":"        \"coverage_overall\": 0.8658024549730412,\n"}
+,{"stream_name":"stdout","time":2640.957748212,"data":"        \"mean_set_size\": 0.8658483423196054,\n"}
+,{"stream_name":"stdout","time":2640.957751982,"data":"        \"empty_set_frac\": 0.13415165768039464,\n"}
+,{"stream_name":"stdout","time":2640.957755726,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.957759626,"data":"        \"coverage_no_flare\": 0.8661005278861602\n"}
+,{"stream_name":"stdout","time":2640.95776398,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957767926,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.957772027,"data":"        \"0\": 8.144580377311694e-05,\n"}
+,{"stream_name":"stdout","time":2640.95777653,"data":"        \"1\": 0.9999839096534079\n"}
+,{"stream_name":"stdout","time":2640.957781249,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957785525,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.957789439,"data":"        \"coverage_overall\": 0.865986004359298,\n"}
+,{"stream_name":"stdout","time":2640.957793995,"data":"        \"mean_set_size\": 1.0839967878857406,\n"}
+,{"stream_name":"stdout","time":2640.957798601,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.957802821,"data":"        \"coverage_flare\": 0.8666666666666667,\n"}
+,{"stream_name":"stdout","time":2640.957813246,"data":"        \"coverage_no_flare\": 0.8659857700252467\n"}
+,{"stream_name":"stdout","time":2640.957818213,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.957821682,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.957825378,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.957829638,"data":"      \"fold\": 4,\n"}
+,{"stream_name":"stdout","time":2640.957833775,"data":"      \"seed\": 2,\n"}
+,{"stream_name":"stdout","time":2640.957838154,"data":"      \"n_test\": 43585,\n"}
+,{"stream_name":"stdout","time":2640.957842325,"data":"      \"n_test_pos\": 15,\n"}
+,{"stream_name":"stdout","time":2640.957846595,"data":"      \"n_cal_pos\": 7,\n"}
+,{"stream_name":"stdout","time":2640.957850578,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.95785531,"data":"        \"tss\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.957859771,"data":"        \"hss\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.957864103,"data":"        \"brier\": 0.0023485563013895356,\n"}
+,{"stream_name":"stdout","time":2640.957868367,"data":"        \"bss\": -5.8264711245848115,\n"}
+,{"stream_name":"stdout","time":2640.957872724,"data":"        \"ece\": 0.002683730433006122\n"}
+,{"stream_name":"stdout","time":2640.95787729,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.95788145,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.95788564,"data":"        \"brier\": 0.0023485563013895356,\n"}
+,{"stream_name":"stdout","time":2640.957890026,"data":"        \"bss\": -5.8264711245848115,\n"}
+,{"stream_name":"stdout","time":2640.957894149,"data":"        \"ece\": 0.002683730433006122\n"}
+,{"stream_name":"stdout","time":2640.957898831,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957903111,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.957907493,"data":"        \"brier\": 0.00034163220202386625,\n"}
+,{"stream_name":"stdout","time":2640.957911506,"data":"        \"bss\": 0.006988948502352876,\n"}
+,{"stream_name":"stdout","time":2640.957916013,"data":"        \"ece\": 7.534820738627843e-06\n"}
+,{"stream_name":"stdout","time":2640.957920421,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957925909,"data":"      \"qhat\": 0.00062870482131272,\n"}
+,{"stream_name":"stdout","time":2640.957930693,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.957934863,"data":"        \"coverage_overall\": 0.9073305036136285,\n"}
+,{"stream_name":"stdout","time":2640.957938909,"data":"        \"mean_set_size\": 0.9073305036136285,\n"}
+,{"stream_name":"stdout","time":2640.957943364,"data":"        \"empty_set_frac\": 0.09266949638637145,\n"}
+,{"stream_name":"stdout","time":2640.957947764,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.95795214,"data":"        \"coverage_no_flare\": 0.9076428735368373\n"}
+,{"stream_name":"stdout","time":2640.957956927,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957960709,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.957965305,"data":"        \"0\": 0.0006263479034229746,\n"}
+,{"stream_name":"stdout","time":2640.957969545,"data":"        \"1\": 0.9999699750925222\n"}
+,{"stream_name":"stdout","time":2640.957974178,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.957978614,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.957982701,"data":"        \"coverage_overall\": 0.9072846162670644,\n"}
+,{"stream_name":"stdout","time":2640.957991982,"data":"        \"mean_set_size\": 1.7520936101869908,\n"}
+,{"stream_name":"stdout","time":2640.957996727,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958000709,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.958004998,"data":"        \"coverage_no_flare\": 0.9072526968097314\n"}
+,{"stream_name":"stdout","time":2640.958009472,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.958013896,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.958018131,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.958022314,"data":"      \"fold\": 4,\n"}
+,{"stream_name":"stdout","time":2640.958026726,"data":"      \"seed\": 3,\n"}
+,{"stream_name":"stdout","time":2640.958030559,"data":"      \"n_test\": 43585,\n"}
+,{"stream_name":"stdout","time":2640.958035206,"data":"      \"n_test_pos\": 15,\n"}
+,{"stream_name":"stdout","time":2640.958039642,"data":"      \"n_cal_pos\": 11,\n"}
+,{"stream_name":"stdout","time":2640.958043508,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.958047908,"data":"        \"tss\": 0.683926248948053,\n"}
+,{"stream_name":"stdout","time":2640.958052265,"data":"        \"hss\": 0.0025688144046248584,\n"}
+,{"stream_name":"stdout","time":2640.958056846,"data":"        \"brier\": 0.0027091418604133196,\n"}
+,{"stream_name":"stdout","time":2640.95806133,"data":"        \"bss\": -6.874573273620693,\n"}
+,{"stream_name":"stdout","time":2640.958065643,"data":"        \"ece\": 0.0029165680667116185\n"}
+,{"stream_name":"stdout","time":2640.958070144,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958074355,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.958078614,"data":"        \"brier\": 0.0027091418604133196,\n"}
+,{"stream_name":"stdout","time":2640.958083265,"data":"        \"bss\": -6.874573273620693,\n"}
+,{"stream_name":"stdout","time":2640.958087283,"data":"        \"ece\": 0.0029165680667116185\n"}
+,{"stream_name":"stdout","time":2640.958092136,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958096366,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.958100954,"data":"        \"brier\": 0.00034177582265594727,\n"}
+,{"stream_name":"stdout","time":2640.958105101,"data":"        \"bss\": 0.006571491148992581,\n"}
+,{"stream_name":"stdout","time":2640.958109166,"data":"        \"ece\": 9.565723803466459e-05\n"}
+,{"stream_name":"stdout","time":2640.958113255,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958117484,"data":"      \"qhat\": 0.0008553788417555719,\n"}
+,{"stream_name":"stdout","time":2640.958121872,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.958126332,"data":"        \"coverage_overall\": 0.9031318114030056,\n"}
+,{"stream_name":"stdout","time":2640.958130849,"data":"        \"mean_set_size\": 0.9031776987495698,\n"}
+,{"stream_name":"stdout","time":2640.958134875,"data":"        \"empty_set_frac\": 0.09682230125043019,\n"}
+,{"stream_name":"stdout","time":2640.95813858,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958143293,"data":"        \"coverage_no_flare\": 0.9034427358274042\n"}
+,{"stream_name":"stdout","time":2640.958148017,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958152244,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958156343,"data":"        \"0\": 0.0008540192369896893,\n"}
+,{"stream_name":"stdout","time":2640.958160466,"data":"        \"1\": 0.9999442989195372\n"}
+,{"stream_name":"stdout","time":2640.958165073,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958173753,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958177984,"data":"        \"coverage_overall\": 0.9033153607892623,\n"}
+,{"stream_name":"stdout","time":2640.958182465,"data":"        \"mean_set_size\": 1.8461167832970058,\n"}
+,{"stream_name":"stdout","time":2640.958186842,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958191481,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.958195946,"data":"        \"coverage_no_flare\": 0.9032820748221253\n"}
+,{"stream_name":"stdout","time":2640.958199832,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.958204083,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.95820818,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.958212434,"data":"      \"fold\": 4,\n"}
+,{"stream_name":"stdout","time":2640.958216943,"data":"      \"seed\": 4,\n"}
+,{"stream_name":"stdout","time":2640.958220625,"data":"      \"n_test\": 43585,\n"}
+,{"stream_name":"stdout","time":2640.958224581,"data":"      \"n_test_pos\": 15,\n"}
+,{"stream_name":"stdout","time":2640.958229129,"data":"      \"n_cal_pos\": 9,\n"}
+,{"stream_name":"stdout","time":2640.958233501,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.958238455,"data":"        \"tss\": 0.7373116058450004,\n"}
+,{"stream_name":"stdout","time":2640.958242449,"data":"        \"hss\": 0.003906589961725386,\n"}
+,{"stream_name":"stdout","time":2640.95824978,"data":"        \"brier\": 0.0019005163446742667,\n"}
+,{"stream_name":"stdout","time":2640.958254265,"data":"        \"bss\": -4.524168162817442,\n"}
+,{"stream_name":"stdout","time":2640.958258343,"data":"        \"ece\": 0.0020704097532200276\n"}
+,{"stream_name":"stdout","time":2640.958262838,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.95826693,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.95827132,"data":"        \"brier\": 0.0019005163446742667,\n"}
+,{"stream_name":"stdout","time":2640.958275462,"data":"        \"bss\": -4.524168162817442,\n"}
+,{"stream_name":"stdout","time":2640.958279175,"data":"        \"ece\": 0.0020704097532200276\n"}
+,{"stream_name":"stdout","time":2640.958283752,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958287581,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.958292298,"data":"        \"brier\": 0.000344089854704458,\n"}
+,{"stream_name":"stdout","time":2640.958296969,"data":"        \"bss\": -0.00015462946867206284,\n"}
+,{"stream_name":"stdout","time":2640.958301115,"data":"        \"ece\": 0.00033343348621565384\n"}
+,{"stream_name":"stdout","time":2640.958305711,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958310052,"data":"      \"qhat\": 2.573214963330628e-07,\n"}
+,{"stream_name":"stdout","time":2640.958314336,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.958318769,"data":"        \"coverage_overall\": 0.9041872203739819,\n"}
+,{"stream_name":"stdout","time":2640.958322843,"data":"        \"mean_set_size\": 0.9042331077205461,\n"}
+,{"stream_name":"stdout","time":2640.958327432,"data":"        \"empty_set_frac\": 0.09576689227945394,\n"}
+,{"stream_name":"stdout","time":2640.958331843,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958336288,"data":"        \"coverage_no_flare\": 0.9044985081478081\n"}
+,{"stream_name":"stdout","time":2640.958340638,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958344685,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958349273,"data":"        \"0\": 2.545550684684983e-07,\n"}
+,{"stream_name":"stdout","time":2640.958358145,"data":"        \"1\": 0.9999999999999952\n"}
+,{"stream_name":"stdout","time":2640.958362673,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958366975,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958371365,"data":"        \"coverage_overall\": 0.9044166571068027,\n"}
+,{"stream_name":"stdout","time":2640.958376065,"data":"        \"mean_set_size\": 1.8555007456693817,\n"}
+,{"stream_name":"stdout","time":2640.958380542,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958384626,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.958388919,"data":"        \"coverage_no_flare\": 0.9043837502868947\n"}
+,{"stream_name":"stdout","time":2640.958393473,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.958397552,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.958402006,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.95840573,"data":"      \"fold\": 5,\n"}
+,{"stream_name":"stdout","time":2640.95840996,"data":"      \"seed\": 0,\n"}
+,{"stream_name":"stdout","time":2640.958414165,"data":"      \"n_test\": 66503,\n"}
+,{"stream_name":"stdout","time":2640.958418622,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.958423117,"data":"      \"n_cal_pos\": 8,\n"}
+,{"stream_name":"stdout","time":2640.958426999,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.958431386,"data":"        \"tss\": 0.33525457847912354,\n"}
+,{"stream_name":"stdout","time":2640.95843571,"data":"        \"hss\": 0.002641912181216951,\n"}
+,{"stream_name":"stdout","time":2640.958439997,"data":"        \"brier\": 0.001499400183377642,\n"}
+,{"stream_name":"stdout","time":2640.958444672,"data":"        \"bss\": -6.671854339125078,\n"}
+,{"stream_name":"stdout","time":2640.958448649,"data":"        \"ece\": 0.0016771835076983305\n"}
+,{"stream_name":"stdout","time":2640.958453256,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958457389,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.958461876,"data":"        \"brier\": 0.001499400183377642,\n"}
+,{"stream_name":"stdout","time":2640.958466055,"data":"        \"bss\": -6.671854339125078,\n"}
+,{"stream_name":"stdout","time":2640.958470504,"data":"        \"ece\": 0.0016771835076983305\n"}
+,{"stream_name":"stdout","time":2640.958474853,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958479428,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.958483111,"data":"        \"brier\": 0.00019551498528332285,\n"}
+,{"stream_name":"stdout","time":2640.958487647,"data":"        \"bss\": -0.00037501985022281303,\n"}
+,{"stream_name":"stdout","time":2640.958491759,"data":"        \"ece\": 7.284022230142015e-05\n"}
+,{"stream_name":"stdout","time":2640.95849627,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958500636,"data":"      \"qhat\": 0.00032860475321039306,\n"}
+,{"stream_name":"stdout","time":2640.958504939,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.958509158,"data":"        \"coverage_overall\": 0.9062899418071365,\n"}
+,{"stream_name":"stdout","time":2640.958513799,"data":"        \"mean_set_size\": 0.906350089469648,\n"}
+,{"stream_name":"stdout","time":2640.958517598,"data":"        \"empty_set_frac\": 0.09364991053035202,\n"}
+,{"stream_name":"stdout","time":2640.958521811,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958526596,"data":"        \"coverage_no_flare\": 0.9064671379154761\n"}
+,{"stream_name":"stdout","time":2640.958535221,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958539926,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958544302,"data":"        \"0\": 0.0003279897023480416,\n"}
+,{"stream_name":"stdout","time":2640.958548684,"data":"        \"1\": 0.999979102450032\n"}
+,{"stream_name":"stdout","time":2640.958553182,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958557545,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958561698,"data":"        \"coverage_overall\": 0.906350089469648,\n"}
+,{"stream_name":"stdout","time":2640.958566187,"data":"        \"mean_set_size\": 1.7948212862577628,\n"}
+,{"stream_name":"stdout","time":2640.95857066,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958574902,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.958579333,"data":"        \"coverage_no_flare\": 0.9063317792149196\n"}
+,{"stream_name":"stdout","time":2640.958583437,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.958587859,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.958591943,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.958596139,"data":"      \"fold\": 5,\n"}
+,{"stream_name":"stdout","time":2640.958600155,"data":"      \"seed\": 1,\n"}
+,{"stream_name":"stdout","time":2640.958611729,"data":"      \"n_test\": 66503,\n"}
+,{"stream_name":"stdout","time":2640.958616324,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.958620584,"data":"      \"n_cal_pos\": 5,\n"}
+,{"stream_name":"stdout","time":2640.958624616,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.958628807,"data":"        \"tss\": 0.7005437486261671,\n"}
+,{"stream_name":"stdout","time":2640.958633155,"data":"        \"hss\": 0.003968993284195766,\n"}
+,{"stream_name":"stdout","time":2640.95863779,"data":"        \"brier\": 0.001303017559620372,\n"}
+,{"stream_name":"stdout","time":2640.958642073,"data":"        \"bss\": -5.667039946741134,\n"}
+,{"stream_name":"stdout","time":2640.958646111,"data":"        \"ece\": 0.0014339732380950578\n"}
+,{"stream_name":"stdout","time":2640.958650262,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958654529,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.958658909,"data":"        \"brier\": 0.001303017559620372,\n"}
+,{"stream_name":"stdout","time":2640.958662879,"data":"        \"bss\": -5.667039946741134,\n"}
+,{"stream_name":"stdout","time":2640.958667356,"data":"        \"ece\": 0.0014339732380950578\n"}
+,{"stream_name":"stdout","time":2640.958671273,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.95867549,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.958680334,"data":"        \"brier\": 0.00019554532293218876,\n"}
+,{"stream_name":"stdout","time":2640.958684842,"data":"        \"bss\": -0.0005302459370746249,\n"}
+,{"stream_name":"stdout","time":2640.958689533,"data":"        \"ece\": 0.00014806881057076476\n"}
+,{"stream_name":"stdout","time":2640.958693705,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958697526,"data":"      \"qhat\": 2.340271262890603e-06,\n"}
+,{"stream_name":"stdout","time":2640.958701895,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.958723416,"data":"        \"coverage_overall\": 0.9295069395365623,\n"}
+,{"stream_name":"stdout","time":2640.958728656,"data":"        \"mean_set_size\": 0.9295520502834459,\n"}
+,{"stream_name":"stdout","time":2640.958732338,"data":"        \"empty_set_frac\": 0.07044794971655415,\n"}
+,{"stream_name":"stdout","time":2640.958742044,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958746523,"data":"        \"coverage_no_flare\": 0.9296886749887201\n"}
+,{"stream_name":"stdout","time":2640.958751222,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958755271,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958759253,"data":"        \"0\": 2.324221088700895e-06,\n"}
+,{"stream_name":"stdout","time":2640.958763055,"data":"        \"1\": 0.9999999963256251\n"}
+,{"stream_name":"stdout","time":2640.958767656,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958771683,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958775964,"data":"        \"coverage_overall\": 0.9295520502834459,\n"}
+,{"stream_name":"stdout","time":2640.95878002,"data":"        \"mean_set_size\": 1.7897237718599162,\n"}
+,{"stream_name":"stdout","time":2640.95878475,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958789163,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.958793572,"data":"        \"coverage_no_flare\": 0.9295382764325463\n"}
+,{"stream_name":"stdout","time":2640.958802305,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.958806406,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.958810691,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.958814537,"data":"      \"fold\": 5,\n"}
+,{"stream_name":"stdout","time":2640.958819116,"data":"      \"seed\": 2,\n"}
+,{"stream_name":"stdout","time":2640.958823441,"data":"      \"n_test\": 66503,\n"}
+,{"stream_name":"stdout","time":2640.95882745,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.95883102,"data":"      \"n_cal_pos\": 10,\n"}
+,{"stream_name":"stdout","time":2640.958835352,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.95883981,"data":"        \"tss\": 0.7664877309485522,\n"}
+,{"stream_name":"stdout","time":2640.958844272,"data":"        \"hss\": 0.003746017503934825,\n"}
+,{"stream_name":"stdout","time":2640.958848782,"data":"        \"brier\": 0.001088705313947062,\n"}
+,{"stream_name":"stdout","time":2640.958852287,"data":"        \"bss\": -4.570486571515677,\n"}
+,{"stream_name":"stdout","time":2640.958856627,"data":"        \"ece\": 0.0011891990718582248\n"}
+,{"stream_name":"stdout","time":2640.958861334,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958865482,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.958869839,"data":"        \"brier\": 0.001088705313947062,\n"}
+,{"stream_name":"stdout","time":2640.958874182,"data":"        \"bss\": -4.570486571515677,\n"}
+,{"stream_name":"stdout","time":2640.958879301,"data":"        \"ece\": 0.0011891990718582248\n"}
+,{"stream_name":"stdout","time":2640.958883805,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958888224,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.958892736,"data":"        \"brier\": 0.00019446752275065435,\n"}
+,{"stream_name":"stdout","time":2640.958904773,"data":"        \"bss\": 0.004984443264035021,\n"}
+,{"stream_name":"stdout","time":2640.958909388,"data":"        \"ece\": 0.00012862935724626548\n"}
+,{"stream_name":"stdout","time":2640.958913452,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958917003,"data":"      \"qhat\": 0.0008248412190438037,\n"}
+,{"stream_name":"stdout","time":2640.95892083,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.958925207,"data":"        \"coverage_overall\": 0.9353412628001744,\n"}
+,{"stream_name":"stdout","time":2640.958934223,"data":"        \"mean_set_size\": 0.9353713366314301,\n"}
+,{"stream_name":"stdout","time":2640.958939093,"data":"        \"empty_set_frac\": 0.06462866336856984,\n"}
+,{"stream_name":"stdout","time":2640.95894343,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.95894799,"data":"        \"coverage_no_flare\": 0.9355241389682659\n"}
+,{"stream_name":"stdout","time":2640.958952018,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958956235,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958960487,"data":"        \"0\": 0.0008233049522279323,\n"}
+,{"stream_name":"stdout","time":2640.958964836,"data":"        \"1\": 0.9996762360709994\n"}
+,{"stream_name":"stdout","time":2640.958969091,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.958973338,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.958977324,"data":"        \"coverage_overall\": 0.9353713366314301,\n"}
+,{"stream_name":"stdout","time":2640.958981798,"data":"        \"mean_set_size\": 1.14948197825662,\n"}
+,{"stream_name":"stdout","time":2640.958986251,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.958991285,"data":"        \"coverage_flare\": 0.9230769230769231,\n"}
+,{"stream_name":"stdout","time":2640.958995682,"data":"        \"coverage_no_flare\": 0.9353737404120921\n"}
+,{"stream_name":"stdout","time":2640.95900503,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.959009364,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.959013703,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959018033,"data":"      \"fold\": 5,\n"}
+,{"stream_name":"stdout","time":2640.959022564,"data":"      \"seed\": 3,\n"}
+,{"stream_name":"stdout","time":2640.959026653,"data":"      \"n_test\": 66503,\n"}
+,{"stream_name":"stdout","time":2640.959030702,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.959035204,"data":"      \"n_cal_pos\": 10,\n"}
+,{"stream_name":"stdout","time":2640.959039524,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.959043844,"data":"        \"tss\": 0.6036778231544362,\n"}
+,{"stream_name":"stdout","time":2640.959048302,"data":"        \"hss\": 0.0026540455260459558,\n"}
+,{"stream_name":"stdout","time":2640.959052493,"data":"        \"brier\": 0.0008788823671180899,\n"}
+,{"stream_name":"stdout","time":2640.959057138,"data":"        \"bss\": -3.496903212701034,\n"}
+,{"stream_name":"stdout","time":2640.959061584,"data":"        \"ece\": 0.0009830783747822138\n"}
+,{"stream_name":"stdout","time":2640.959065919,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959069974,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.959073938,"data":"        \"brier\": 0.0008788823671180899,\n"}
+,{"stream_name":"stdout","time":2640.959078672,"data":"        \"bss\": -3.496903212701034,\n"}
+,{"stream_name":"stdout","time":2640.959083076,"data":"        \"ece\": 0.0009830783747822138\n"}
+,{"stream_name":"stdout","time":2640.959087448,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959091842,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.959096842,"data":"        \"brier\": 0.00019501060078184356,\n"}
+,{"stream_name":"stdout","time":2640.959101673,"data":"        \"bss\": 0.002205721748424039,\n"}
+,{"stream_name":"stdout","time":2640.959105736,"data":"        \"ece\": 3.979654859006203e-05\n"}
+,{"stream_name":"stdout","time":2640.959110829,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959119808,"data":"      \"qhat\": 0.00040258385523506135,\n"}
+,{"stream_name":"stdout","time":2640.959124616,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.959128642,"data":"        \"coverage_overall\": 0.9166654135903644,\n"}
+,{"stream_name":"stdout","time":2640.95913323,"data":"        \"mean_set_size\": 0.9167255612528759,\n"}
+,{"stream_name":"stdout","time":2640.959137659,"data":"        \"empty_set_frac\": 0.08327443874712419,\n"}
+,{"stream_name":"stdout","time":2640.95914221,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.9591467,"data":"        \"coverage_no_flare\": 0.9168446382914724\n"}
+,{"stream_name":"stdout","time":2640.959150849,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959155107,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.959159339,"data":"        \"0\": 0.00040201188898203455,\n"}
+,{"stream_name":"stdout","time":2640.95916381,"data":"        \"1\": 0.9999944827778305\n"}
+,{"stream_name":"stdout","time":2640.959168438,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959172398,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.959176854,"data":"        \"coverage_overall\": 0.9167255612528759,\n"}
+,{"stream_name":"stdout","time":2640.959181375,"data":"        \"mean_set_size\": 1.5858382328616754,\n"}
+,{"stream_name":"stdout","time":2640.959186002,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.959192639,"data":"        \"coverage_flare\": 0.9230769230769231,\n"}
+,{"stream_name":"stdout","time":2640.95919753,"data":"        \"coverage_no_flare\": 0.9167243194465333\n"}
+,{"stream_name":"stdout","time":2640.959202432,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.959206806,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.959211002,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959215496,"data":"      \"fold\": 5,\n"}
+,{"stream_name":"stdout","time":2640.959219964,"data":"      \"seed\": 4,\n"}
+,{"stream_name":"stdout","time":2640.959224164,"data":"      \"n_test\": 66503,\n"}
+,{"stream_name":"stdout","time":2640.959228139,"data":"      \"n_test_pos\": 13,\n"}
+,{"stream_name":"stdout","time":2640.959232827,"data":"      \"n_cal_pos\": 15,\n"}
+,{"stream_name":"stdout","time":2640.959236777,"data":"      \"classification\": {\n"}
+,{"stream_name":"stdout","time":2640.959241272,"data":"        \"tss\": 0.0735992688316346,\n"}
+,{"stream_name":"stdout","time":2640.959245627,"data":"        \"hss\": 0.008144314013062133,\n"}
+,{"stream_name":"stdout","time":2640.959249978,"data":"        \"brier\": 0.003023859931634346,\n"}
+,{"stream_name":"stdout","time":2640.959254828,"data":"        \"bss\": -14.47192883834173,\n"}
+,{"stream_name":"stdout","time":2640.959258764,"data":"        \"ece\": 0.0035831878761443405\n"}
+,{"stream_name":"stdout","time":2640.959263165,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959267266,"data":"      \"probabilistic_raw\": {\n"}
+,{"stream_name":"stdout","time":2640.959271698,"data":"        \"brier\": 0.003023859931634346,\n"}
+,{"stream_name":"stdout","time":2640.959276353,"data":"        \"bss\": -14.47192883834173,\n"}
+,{"stream_name":"stdout","time":2640.95928084,"data":"        \"ece\": 0.0035831878761443405\n"}
+,{"stream_name":"stdout","time":2640.95928572,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959289409,"data":"      \"probabilistic_calibrated\": {\n"}
+,{"stream_name":"stdout","time":2640.959294099,"data":"        \"brier\": 0.00019518569706396008,\n"}
+,{"stream_name":"stdout","time":2640.959303179,"data":"        \"bss\": 0.0013098213833232508,\n"}
+,{"stream_name":"stdout","time":2640.959307704,"data":"        \"ece\": 6.0955905679603384e-05\n"}
+,{"stream_name":"stdout","time":2640.959312573,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959316756,"data":"      \"qhat\": 0.0003245678305482391,\n"}
+,{"stream_name":"stdout","time":2640.959321559,"data":"      \"coverage\": {\n"}
+,{"stream_name":"stdout","time":2640.959325985,"data":"        \"coverage_overall\": 0.9388599010570952,\n"}
+,{"stream_name":"stdout","time":2640.95933059,"data":"        \"mean_set_size\": 0.9389050118039788,\n"}
+,{"stream_name":"stdout","time":2640.959334844,"data":"        \"empty_set_frac\": 0.06109498819602123,\n"}
+,{"stream_name":"stdout","time":2640.959339255,"data":"        \"coverage_flare\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.959342642,"data":"        \"coverage_no_flare\": 0.9390434651827343\n"}
+,{"stream_name":"stdout","time":2640.959347057,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959351499,"data":"      \"qhats_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.959355785,"data":"        \"0\": 0.0003233510531824857,\n"}
+,{"stream_name":"stdout","time":2640.959360376,"data":"        \"1\": 0.9999279223636797\n"}
+,{"stream_name":"stdout","time":2640.95936528,"data":"      },\n"}
+,{"stream_name":"stdout","time":2640.959369393,"data":"      \"coverage_mondrian\": {\n"}
+,{"stream_name":"stdout","time":2640.959374346,"data":"        \"coverage_overall\": 0.938769679563328,\n"}
+,{"stream_name":"stdout","time":2640.959379056,"data":"        \"mean_set_size\": 1.5539449348149708,\n"}
+,{"stream_name":"stdout","time":2640.959383583,"data":"        \"empty_set_frac\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.959387936,"data":"        \"coverage_flare\": 1.0,\n"}
+,{"stream_name":"stdout","time":2640.959392339,"data":"        \"coverage_no_flare\": 0.9387577079260039\n"}
+,{"stream_name":"stdout","time":2640.959397322,"data":"      }\n"}
+,{"stream_name":"stdout","time":2640.959401379,"data":"    }\n"}
+,{"stream_name":"stdout","time":2640.959405296,"data":"  ],\n"}
+,{"stream_name":"stdout","time":2640.959408729,"data":"  \"per_fold\": [\n"}
+,{"stream_name":"stdout","time":2640.959412409,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959418569,"data":"      \"fold\": 1,\n"}
+,{"stream_name":"stdout","time":2640.959422079,"data":"      \"n_seeds\": 5,\n"}
+,{"stream_name":"stdout","time":2640.95942602,"data":"      \"tss_mean\": 0.5375314429040232,\n"}
+,{"stream_name":"stdout","time":2640.9594298,"data":"      \"tss_std\": 0.10726660937802122,\n"}
+,{"stream_name":"stdout","time":2640.959433892,"data":"      \"hss_mean\": 0.005155862205618295,\n"}
+,{"stream_name":"stdout","time":2640.959437606,"data":"      \"bss_calibrated_mean\": -0.06464195150001728,\n"}
+,{"stream_name":"stdout","time":2640.959441862,"data":"      \"coverage_overall_mean\": 0.537365766234517,\n"}
+,{"stream_name":"stdout","time":2640.959445528,"data":"      \"coverage_flare_global_mean\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.959449969,"data":"      \"coverage_flare_mondrian_mean\": 0.8625,\n"}
+,{"stream_name":"stdout","time":2640.959454313,"data":"      \"coverage_flare_mondrian_std\": 0.15,\n"}
+,{"stream_name":"stdout","time":2640.959459178,"data":"      \"mean_set_size_mondrian_mean\": 1.0495107603809855\n"}
+,{"stream_name":"stdout","time":2640.959463124,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.959466567,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959470045,"data":"      \"fold\": 2,\n"}
+,{"stream_name":"stdout","time":2640.95947784,"data":"      \"n_seeds\": 5,\n"}
+,{"stream_name":"stdout","time":2640.959481579,"data":"      \"tss_mean\": 0.4999340512248727,\n"}
+,{"stream_name":"stdout","time":2640.959485442,"data":"      \"tss_std\": 0.2105048419583083,\n"}
+,{"stream_name":"stdout","time":2640.959489309,"data":"      \"hss_mean\": 0.00621737417644163,\n"}
+,{"stream_name":"stdout","time":2640.959494452,"data":"      \"bss_calibrated_mean\": -0.0031813210308818895,\n"}
+,{"stream_name":"stdout","time":2640.959498192,"data":"      \"coverage_overall_mean\": 0.9014068216391546,\n"}
+,{"stream_name":"stdout","time":2640.959502093,"data":"      \"coverage_flare_global_mean\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.959506047,"data":"      \"coverage_flare_mondrian_mean\": 0.9555555555555555,\n"}
+,{"stream_name":"stdout","time":2640.95950965,"data":"      \"coverage_flare_mondrian_std\": 0.041573970964154924,\n"}
+,{"stream_name":"stdout","time":2640.959513519,"data":"      \"mean_set_size_mondrian_mean\": 1.2825461082963503\n"}
+,{"stream_name":"stdout","time":2640.959517398,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.959521029,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959524711,"data":"      \"fold\": 3,\n"}
+,{"stream_name":"stdout","time":2640.959528196,"data":"      \"n_seeds\": 5,\n"}
+,{"stream_name":"stdout","time":2640.959531811,"data":"      \"tss_mean\": 0.4569494105460666,\n"}
+,{"stream_name":"stdout","time":2640.959535554,"data":"      \"tss_std\": 0.13446967064773457,\n"}
+,{"stream_name":"stdout","time":2640.959539295,"data":"      \"hss_mean\": 0.003929722453145042,\n"}
+,{"stream_name":"stdout","time":2640.959542802,"data":"      \"bss_calibrated_mean\": -0.026741615076613278,\n"}
+,{"stream_name":"stdout","time":2640.959546659,"data":"      \"coverage_overall_mean\": 0.8704432455305195,\n"}
+,{"stream_name":"stdout","time":2640.95955053,"data":"      \"coverage_flare_global_mean\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.959554289,"data":"      \"coverage_flare_mondrian_mean\": 0.9230769230769231,\n"}
+,{"stream_name":"stdout","time":2640.959558288,"data":"      \"coverage_flare_mondrian_std\": 0.08426500884694861,\n"}
+,{"stream_name":"stdout","time":2640.95956211,"data":"      \"mean_set_size_mondrian_mean\": 1.3179043689833916\n"}
+,{"stream_name":"stdout","time":2640.959565815,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.959569646,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959573131,"data":"      \"fold\": 4,\n"}
+,{"stream_name":"stdout","time":2640.959576835,"data":"      \"n_seeds\": 5,\n"}
+,{"stream_name":"stdout","time":2640.959580557,"data":"      \"tss_mean\": 0.5133945375258205,\n"}
+,{"stream_name":"stdout","time":2640.959584707,"data":"      \"tss_std\": 0.27780860000450186,\n"}
+,{"stream_name":"stdout","time":2640.959588099,"data":"      \"hss_mean\": 0.004456134976171225,\n"}
+,{"stream_name":"stdout","time":2640.959591435,"data":"      \"bss_calibrated_mean\": 0.004565541745591495,\n"}
+,{"stream_name":"stdout","time":2640.95959523,"data":"      \"coverage_overall_mean\": 0.891251577377538,\n"}
+,{"stream_name":"stdout","time":2640.959599123,"data":"      \"coverage_flare_global_mean\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.95961031,"data":"      \"coverage_flare_mondrian_mean\": 0.9733333333333334,\n"}
+,{"stream_name":"stdout","time":2640.959614184,"data":"      \"coverage_flare_mondrian_std\": 0.05333333333333332,\n"}
+,{"stream_name":"stdout","time":2640.959618039,"data":"      \"mean_set_size_mondrian_mean\": 1.5682643111162098\n"}
+,{"stream_name":"stdout","time":2640.959621864,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.959625645,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959633253,"data":"      \"fold\": 5,\n"}
+,{"stream_name":"stdout","time":2640.95963739,"data":"      \"n_seeds\": 5,\n"}
+,{"stream_name":"stdout","time":2640.959641136,"data":"      \"tss_mean\": 0.49591263000798264,\n"}
+,{"stream_name":"stdout","time":2640.959644649,"data":"      \"tss_std\": 0.25723829472259196,\n"}
+,{"stream_name":"stdout","time":2640.959648813,"data":"      \"hss_mean\": 0.004231056501691126,\n"}
+,{"stream_name":"stdout","time":2640.959653202,"data":"      \"bss_calibrated_mean\": 0.0015189441216969745,\n"}
+,{"stream_name":"stdout","time":2640.959657577,"data":"      \"coverage_overall_mean\": 0.9253326917582665,\n"}
+,{"stream_name":"stdout","time":2640.959662014,"data":"      \"coverage_flare_global_mean\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.959666099,"data":"      \"coverage_flare_mondrian_mean\": 0.9692307692307693,\n"}
+,{"stream_name":"stdout","time":2640.959670177,"data":"      \"coverage_flare_mondrian_std\": 0.03768445758127964,\n"}
+,{"stream_name":"stdout","time":2640.959674596,"data":"      \"mean_set_size_mondrian_mean\": 1.574762040810189\n"}
+,{"stream_name":"stdout","time":2640.959678499,"data":"    }\n"}
+,{"stream_name":"stdout","time":2640.959682716,"data":"  ],\n"}
+,{"stream_name":"stdout","time":2640.959686872,"data":"  \"per_seed_pooled\": [\n"}
+,{"stream_name":"stdout","time":2640.959690397,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959693934,"data":"      \"seed\": 0,\n"}
+,{"stream_name":"stdout","time":2640.959697774,"data":"      \"pooled_tss\": 0.4284851039436192,\n"}
+,{"stream_name":"stdout","time":2640.959701499,"data":"      \"pooled_hss\": 0.0041778571630511525,\n"}
+,{"stream_name":"stdout","time":2640.959719774,"data":"      \"pooled_bss_raw\": -7.006646173327516,\n"}
+,{"stream_name":"stdout","time":2640.959729029,"data":"      \"pooled_bss_calibrated\": -0.014928469637663033\n"}
+,{"stream_name":"stdout","time":2640.959732929,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.95973703,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959740666,"data":"      \"seed\": 1,\n"}
+,{"stream_name":"stdout","time":2640.959744003,"data":"      \"pooled_tss\": 0.5374083503341146,\n"}
+,{"stream_name":"stdout","time":2640.959749262,"data":"      \"pooled_hss\": 0.0030321724418579414,\n"}
+,{"stream_name":"stdout","time":2640.959753193,"data":"      \"pooled_bss_raw\": -9.239321153288419,\n"}
+,{"stream_name":"stdout","time":2640.959756905,"data":"      \"pooled_bss_calibrated\": -0.02865557824384779\n"}
+,{"stream_name":"stdout","time":2640.959760641,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.959764351,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.95976807,"data":"      \"seed\": 2,\n"}
+,{"stream_name":"stdout","time":2640.959771839,"data":"      \"pooled_tss\": 0.45545098435928133,\n"}
+,{"stream_name":"stdout","time":2640.959775334,"data":"      \"pooled_hss\": 0.0011620195852605245,\n"}
+,{"stream_name":"stdout","time":2640.959779161,"data":"      \"pooled_bss_raw\": -8.892790106140405,\n"}
+,{"stream_name":"stdout","time":2640.959783127,"data":"      \"pooled_bss_calibrated\": -0.041869752260558224\n"}
+,{"stream_name":"stdout","time":2640.959786735,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.959790342,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959793732,"data":"      \"seed\": 3,\n"}
+,{"stream_name":"stdout","time":2640.959797293,"data":"      \"pooled_tss\": 0.6451405866253027,\n"}
+,{"stream_name":"stdout","time":2640.959800981,"data":"      \"pooled_hss\": 0.0036826749451339493,\n"}
+,{"stream_name":"stdout","time":2640.959804714,"data":"      \"pooled_bss_raw\": -8.34924424166698,\n"}
+,{"stream_name":"stdout","time":2640.959813462,"data":"      \"pooled_bss_calibrated\": -0.005750731528810782\n"}
+,{"stream_name":"stdout","time":2640.959817502,"data":"    },\n"}
+,{"stream_name":"stdout","time":2640.959821287,"data":"    {\n"}
+,{"stream_name":"stdout","time":2640.959825131,"data":"      \"seed\": 4,\n"}
+,{"stream_name":"stdout","time":2640.959829424,"data":"      \"pooled_tss\": 0.5158296662226793,\n"}
+,{"stream_name":"stdout","time":2640.959833681,"data":"      \"pooled_hss\": 0.004507241988079071,\n"}
+,{"stream_name":"stdout","time":2640.959837947,"data":"      \"pooled_bss_raw\": -8.728407714910114,\n"}
+,{"stream_name":"stdout","time":2640.959841677,"data":"      \"pooled_bss_calibrated\": 0.001207179192242669\n"}
+,{"stream_name":"stdout","time":2640.959845324,"data":"    }\n"}
+,{"stream_name":"stdout","time":2640.959848885,"data":"  ],\n"}
+,{"stream_name":"stdout","time":2640.959853562,"data":"  \"mean_pooled_tss_across_seeds\": 0.5164629382969994,\n"}
+,{"stream_name":"stdout","time":2640.959858227,"data":"  \"std_pooled_tss_across_seeds\": 0.0754448226971688,\n"}
+,{"stream_name":"stdout","time":2640.959862396,"data":"  \"mean_pooled_hss_across_seeds\": 0.0033123932246765277,\n"}
+,{"stream_name":"stdout","time":2640.959867704,"data":"  \"mean_pooled_bss_calibrated_across_seeds\": -0.01799947049572743,\n"}
+,{"stream_name":"stdout","time":2640.959872289,"data":"  \"std_pooled_bss_calibrated_across_seeds\": 0.015567279972161228,\n"}
+,{"stream_name":"stdout","time":2640.959876695,"data":"  \"mean_coverage_flare_global_overall\": 0.0,\n"}
+,{"stream_name":"stdout","time":2640.959881235,"data":"  \"mean_coverage_flare_mondrian_overall\": 0.9367393162393164,\n"}
+,{"stream_name":"stdout","time":2640.959885066,"data":"  \"std_coverage_flare_mondrian_overall\": 0.041102322389821276\n"}
+,{"stream_name":"stdout","time":2640.959889152,"data":"}\n"}
+,{"stream_name":"stdout","time":2640.959893393,"data":"Wrote /kaggle/working/out/phase3_transformer_cv_results.json\n"}
+,{"stream_name":"stdout","time":2640.95989784,"data":"PHASE 3 CELL_4 (pooled evaluation + save): DONE\n"}
+,{"stream_name":"stderr","time":2647.399655886,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2647.399724295,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2647.672512933,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2647.672551311,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2648.713053678,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2648.8526968,"data":"[NbConvertApp] Writing 132925 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2651.712855295,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2652.424820947,"data":"[NbConvertApp] Writing 496108 bytes to __results__.html\n"}
+]

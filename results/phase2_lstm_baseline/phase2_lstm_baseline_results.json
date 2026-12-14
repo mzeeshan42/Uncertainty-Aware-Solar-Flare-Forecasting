@@ -1,0 +1,25 @@
+{
+  "n_train_windows": 163931,
+  "n_test_windows": 42369,
+  "n_test_regions": 461,
+  "test_pos_rate": 0.00023602161958035357,
+  "balanced_sampling": true,
+  "wall_clock_s": 358.69586396217346,
+  "best_val_loss": 0.004935924429446459,
+  "at_threshold_0.5": {
+    "tss": -0.002431596591043226,
+    "hss": -0.00043045471273384393,
+    "brier": 0.002420232968076992,
+    "bss": -9.256705866775643,
+    "ece": 0.002819140995473351
+  },
+  "val_selected_threshold": 0.00036813714541494846,
+  "val_tss_at_selected_threshold": 0.9073064340239912,
+  "at_val_selected_threshold": {
+    "tss": 0.49020042966075683,
+    "hss": 0.0021012028542395575,
+    "brier": 0.002420232968076992,
+    "bss": -9.256705866775643,
+    "ece": 0.002819140995473351
+  }
+}

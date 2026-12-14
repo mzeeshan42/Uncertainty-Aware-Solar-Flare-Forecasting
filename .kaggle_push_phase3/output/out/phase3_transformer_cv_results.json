@@ -1,0 +1,177 @@
+{
+  "protocol": "5-fold partition cross-validation (SWAN-SF's own partitions)",
+  "model": "TinyFlareTransformer (d_model=64, n_heads=4, n_layers=2)",
+  "n_total_windows": 296630,
+  "n_total_positive": 75,
+  "conformal_alpha": 0.1,
+  "per_fold": [
+    {
+      "fold": 1,
+      "n_test": 69189,
+      "n_test_pos": 16,
+      "classification": {
+        "tss": 0.10549546065661453,
+        "hss": 8.381659013679491e-05,
+        "brier": 0.0003344066270284118,
+        "bss": -0.4464132413184587,
+        "ece": 0.0003549424380008464
+      },
+      "probabilistic_raw": {
+        "brier": 0.0003344066270284118,
+        "bss": -0.4464132413184587,
+        "ece": 0.0003549424380008464
+      },
+      "probabilistic_calibrated": {
+        "brier": 0.0003344060704886521,
+        "bss": -0.44641083410995064,
+        "ece": 0.0003549419478521202
+      },
+      "qhat": 4.0213388174947795e-12,
+      "coverage": {
+        "coverage_overall": 0.9293673849889433,
+        "mean_set_size": 0.9295697292922286,
+        "empty_set_frac": 0.07043027070777147,
+        "coverage_flare": 0.0,
+        "coverage_no_flare": 0.9295823514955257
+      }
+    },
+    {
+      "fold": 2,
+      "n_test": 79541,
+      "n_test_pos": 18,
+      "classification": {
+        "tss": 0.5536909657164175,
+        "hss": 0.0008952171114578462,
+        "brier": 0.0005551679020034938,
+        "bss": -1.4538114098562587,
+        "ece": 0.000603552390931849
+      },
+      "probabilistic_raw": {
+        "brier": 0.0005551679020034938,
+        "bss": -1.4538114098562587,
+        "ece": 0.000603552390931849
+      },
+      "probabilistic_calibrated": {
+        "brier": 0.0005551668784648654,
+        "bss": -1.4538068858721527,
+        "ece": 0.0006035516143837481
+      },
+      "qhat": 9.814371537686384e-14,
+      "coverage": {
+        "coverage_overall": 0.8626494512264116,
+        "mean_set_size": 0.862699739756855,
+        "empty_set_frac": 0.13730026024314504,
+        "coverage_flare": 0.0,
+        "coverage_no_flare": 0.8628447115928725
+      }
+    },
+    {
+      "fold": 3,
+      "n_test": 37812,
+      "n_test_pos": 13,
+      "classification": {
+        "tss": 0.1277343519466327,
+        "hss": 0.0033155749406189663,
+        "brier": 0.0021310868655970852,
+        "bss": -5.200643863025921,
+        "ece": 0.002414460119892935
+      },
+      "probabilistic_raw": {
+        "brier": 0.0021310868655970852,
+        "bss": -5.200643863025921,
+        "ece": 0.002414460119892935
+      },
+      "probabilistic_calibrated": {
+        "brier": 0.0003523066325291172,
+        "bss": -0.025076919275620613,
+        "ece": 0.0007866354670360294
+      },
+      "qhat": 0.0012790876774233517,
+      "coverage": {
+        "coverage_overall": 0.8754363694065376,
+        "mean_set_size": 0.875595049190733,
+        "empty_set_frac": 0.1244049508092669,
+        "coverage_flare": 0.0,
+        "coverage_no_flare": 0.8757374533717823
+      }
+    },
+    {
+      "fold": 4,
+      "n_test": 43585,
+      "n_test_pos": 15,
+      "classification": {
+        "tss": 0.6108637441664754,
+        "hss": 0.0034189086725000518,
+        "brier": 0.0010343665005005706,
+        "bss": -2.0065589842267206,
+        "ece": 0.001274592492009452
+      },
+      "probabilistic_raw": {
+        "brier": 0.0010343665005005706,
+        "bss": -2.0065589842267206,
+        "ece": 0.001274592492009452
+      },
+      "probabilistic_calibrated": {
+        "brier": 0.0003441551240679066,
+        "bss": -0.0003443457742331457,
+        "ece": 0.0003440945447952898
+      },
+      "qhat": 0.0,
+      "coverage": {
+        "coverage_overall": 0.0,
+        "mean_set_size": 0.0,
+        "empty_set_frac": 1.0,
+        "coverage_flare": 0.0,
+        "coverage_no_flare": 0.0
+      }
+    },
+    {
+      "fold": 5,
+      "n_test": 66503,
+      "n_test_pos": 13,
+      "classification": {
+        "tss": 0.7190219466200817,
+        "hss": 0.00220575855127481,
+        "brier": 0.0007948373782058186,
+        "bss": -3.066877313000359,
+        "ece": 0.0009165681739362213
+      },
+      "probabilistic_raw": {
+        "brier": 0.0007948373782058186,
+        "bss": -3.066877313000359,
+        "ece": 0.0009165681739362213
+      },
+      "probabilistic_calibrated": {
+        "brier": 0.00019537253044703073,
+        "bss": 0.00035386678461490906,
+        "ece": 0.0003626240055737208
+      },
+      "qhat": 0.0007882638049027113,
+      "coverage": {
+        "coverage_overall": 0.9088161436326181,
+        "mean_set_size": 0.9088612543795017,
+        "empty_set_frac": 0.09113874562049833,
+        "coverage_flare": 0.0,
+        "coverage_no_flare": 0.9089938336591968
+      }
+    }
+  ],
+  "pooled_classification": {
+    "tss": 0.40609780085762615,
+    "hss": 0.0007872302866871809
+  },
+  "pooled_probabilistic_raw": {
+    "brier": 0.0008287039775471953,
+    "bss": -2.2784083916912423,
+    "ece": 0.0009451790999021398
+  },
+  "pooled_probabilistic_calibrated": {
+    "brier": 0.00036614647592968615,
+    "bss": -0.44849996114287527,
+    "ece": 0.00015922105319112829
+  },
+  "mean_tss_across_folds": 0.4233612938212444,
+  "std_tss_across_folds": 0.2561219203936997,
+  "mean_coverage_across_folds": 0.7152538698509021,
+  "mean_bss_calibrated_across_folds": -0.3850570236494685
+}

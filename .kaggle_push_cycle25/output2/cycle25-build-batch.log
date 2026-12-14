@@ -1,0 +1,416 @@
+[{"stream_name":"stderr","time":7.5203427529999995,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.52040859,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.682393464,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.682451522000001,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.682456725,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.682459734,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.443144288,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.4431886,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.443211597,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.4432172,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":36.911127029,"data":"2022-01-01..2022-01-31: 267 flares\n"}
+,{"stream_name":"stdout","time":36.911170936,"data":"[progress] flare catalog month 1/36, elapsed 0.3m, est. remaining ~9.3m\n"}
+,{"stream_name":"stdout","time":49.250327101,"data":"2022-02-01..2022-02-28: 210 flares\n"}
+,{"stream_name":"stdout","time":49.250372781,"data":"[progress] flare catalog month 2/36, elapsed 0.5m, est. remaining ~8.0m\n"}
+,{"stream_name":"stdout","time":64.1651853,"data":"2022-03-01..2022-03-31: 258 flares\n"}
+,{"stream_name":"stdout","time":64.16524016299999,"data":"[progress] flare catalog month 3/36, elapsed 0.7m, est. remaining ~7.9m\n"}
+,{"stream_name":"stdout","time":79.193974755,"data":"2022-04-01..2022-04-30: 247 flares\n"}
+,{"stream_name":"stdout","time":79.194019932,"data":"[progress] flare catalog month 4/36, elapsed 1.0m, est. remaining ~7.8m\n"}
+,{"stream_name":"stdout","time":96.377541835,"data":"2022-05-01..2022-05-31: 288 flares\n"}
+,{"stream_name":"stdout","time":96.377604002,"data":"[progress] flare catalog month 5/36, elapsed 1.3m, est. remaining ~7.8m\n"}
+,{"stream_name":"stdout","time":107.095459773,"data":"2022-06-01..2022-06-30: 180 flares\n"}
+,{"stream_name":"stdout","time":107.095531626,"data":"[progress] flare catalog month 6/36, elapsed 1.4m, est. remaining ~7.2m\n"}
+,{"stream_name":"stdout","time":122.522008059,"data":"2022-07-01..2022-07-31: 260 flares\n"}
+,{"stream_name":"stdout","time":122.522069451,"data":"[progress] flare catalog month 7/36, elapsed 1.7m, est. remaining ~7.0m\n"}
+,{"stream_name":"stdout","time":143.27466308,"data":"2022-08-01..2022-08-31: 354 flares\n"}
+,{"stream_name":"stdout","time":143.274703303,"data":"[progress] flare catalog month 8/36, elapsed 2.0m, est. remaining ~7.1m\n"}
+,{"stream_name":"stdout","time":163.214421056,"data":"2022-09-01..2022-09-30: 328 flares\n"}
+,{"stream_name":"stdout","time":163.214462427,"data":"[progress] flare catalog month 9/36, elapsed 2.4m, est. remaining ~7.1m\n"}
+,{"stream_name":"stdout","time":182.224244589,"data":"2022-10-01..2022-10-31: 235 flares\n"}
+,{"stream_name":"stdout","time":182.224281246,"data":"[progress] flare catalog month 10/36, elapsed 2.7m, est. remaining ~7.0m\n"}
+,{"stream_name":"stdout","time":194.580591035,"data":"2022-11-01..2022-11-30: 209 flares\n"}
+,{"stream_name":"stdout","time":194.580624353,"data":"[progress] flare catalog month 11/36, elapsed 2.9m, est. remaining ~6.6m\n"}
+,{"stream_name":"stdout","time":213.645329785,"data":"2022-12-01..2022-12-31: 331 flares\n"}
+,{"stream_name":"stdout","time":213.645381541,"data":"[progress] flare catalog month 12/36, elapsed 3.2m, est. remaining ~6.4m\n"}
+,{"stream_name":"stdout","time":230.204715572,"data":"2023-01-01..2023-01-31: 285 flares\n"}
+,{"stream_name":"stdout","time":230.204757122,"data":"[progress] flare catalog month 13/36, elapsed 3.5m, est. remaining ~6.2m\n"}
+,{"stream_name":"stdout","time":246.437999888,"data":"2023-02-01..2023-02-28: 273 flares\n"}
+,{"stream_name":"stdout","time":246.438036231,"data":"[progress] flare catalog month 14/36, elapsed 3.8m, est. remaining ~5.9m\n"}
+,{"stream_name":"stdout","time":258.871568641,"data":"2023-03-01..2023-03-31: 207 flares\n"}
+,{"stream_name":"stdout","time":258.871614098,"data":"[progress] flare catalog month 15/36, elapsed 4.0m, est. remaining ~5.6m\n"}
+,{"stream_name":"stdout","time":271.762704723,"data":"2023-04-01..2023-04-30: 218 flares\n"}
+,{"stream_name":"stdout","time":271.762819128,"data":"[progress] flare catalog month 16/36, elapsed 4.2m, est. remaining ~5.2m\n"}
+,{"stream_name":"stdout","time":291.415706445,"data":"2023-05-01..2023-05-31: 344 flares\n"}
+,{"stream_name":"stdout","time":291.415748148,"data":"[progress] flare catalog month 17/36, elapsed 4.5m, est. remaining ~5.0m\n"}
+,{"stream_name":"stdout","time":305.333990384,"data":"2023-06-01..2023-06-30: 231 flares\n"}
+,{"stream_name":"stdout","time":305.334036243,"data":"[progress] flare catalog month 18/36, elapsed 4.7m, est. remaining ~4.7m\n"}
+,{"stream_name":"stdout","time":320.934489389,"data":"2023-07-01..2023-07-31: 277 flares\n"}
+,{"stream_name":"stdout","time":320.934556912,"data":"[progress] flare catalog month 19/36, elapsed 5.0m, est. remaining ~4.5m\n"}
+,{"stream_name":"stdout","time":332.240940645,"data":"2023-08-01..2023-08-31: 200 flares\n"}
+,{"stream_name":"stdout","time":332.240974332,"data":"[progress] flare catalog month 20/36, elapsed 5.2m, est. remaining ~4.2m\n"}
+,{"stream_name":"stdout","time":347.520698399,"data":"2023-09-01..2023-09-30: 268 flares\n"}
+,{"stream_name":"stdout","time":347.520741767,"data":"[progress] flare catalog month 21/36, elapsed 5.4m, est. remaining ~3.9m\n"}
+,{"stream_name":"stdout","time":358.388250364,"data":"2023-10-01..2023-10-31: 188 flares\n"}
+,{"stream_name":"stdout","time":358.388289775,"data":"[progress] flare catalog month 22/36, elapsed 5.6m, est. remaining ~3.6m\n"}
+,{"stream_name":"stdout","time":367.075709345,"data":"2023-11-01..2023-11-30: 152 flares\n"}
+,{"stream_name":"stdout","time":367.075800244,"data":"[progress] flare catalog month 23/36, elapsed 5.8m, est. remaining ~3.3m\n"}
+,{"stream_name":"stdout","time":381.685575829,"data":"2023-12-01..2023-12-31: 239 flares\n"}
+,{"stream_name":"stdout","time":381.68562756,"data":"[progress] flare catalog month 24/36, elapsed 6.0m, est. remaining ~3.0m\n"}
+,{"stream_name":"stdout","time":412.582827504,"data":"2024-01-01..2024-01-31: 324 flares\n"}
+,{"stream_name":"stdout","time":412.582989899,"data":"[progress] flare catalog month 25/36, elapsed 6.5m, est. remaining ~2.9m\n"}
+,{"stream_name":"stdout","time":430.585198781,"data":"2024-02-01..2024-02-29: 294 flares\n"}
+,{"stream_name":"stdout","time":430.58524625,"data":"[progress] flare catalog month 26/36, elapsed 6.8m, est. remaining ~2.6m\n"}
+,{"stream_name":"stdout","time":450.204290801,"data":"2024-03-01..2024-03-31: 314 flares\n"}
+,{"stream_name":"stdout","time":450.204332743,"data":"[progress] flare catalog month 27/36, elapsed 7.2m, est. remaining ~2.4m\n"}
+,{"stream_name":"stdout","time":466.183495255,"data":"2024-04-01..2024-04-30: 258 flares\n"}
+,{"stream_name":"stdout","time":466.183553089,"data":"[progress] flare catalog month 28/36, elapsed 7.4m, est. remaining ~2.1m\n"}
+,{"stream_name":"stdout","time":490.681617693,"data":"2024-05-01..2024-05-31: 385 flares\n"}
+,{"stream_name":"stdout","time":490.68167461,"data":"[progress] flare catalog month 29/36, elapsed 7.8m, est. remaining ~1.9m\n"}
+,{"stream_name":"stdout","time":510.185872375,"data":"2024-06-01..2024-06-30: 319 flares\n"}
+,{"stream_name":"stdout","time":510.185927768,"data":"[progress] flare catalog month 30/36, elapsed 8.2m, est. remaining ~1.6m\n"}
+,{"stream_name":"stdout","time":531.501659377,"data":"2024-07-01..2024-07-31: 341 flares\n"}
+,{"stream_name":"stdout","time":531.501697169,"data":"[progress] flare catalog month 31/36, elapsed 8.5m, est. remaining ~1.4m\n"}
+,{"stream_name":"stdout","time":553.913741113,"data":"2024-08-01..2024-08-31: 354 flares\n"}
+,{"stream_name":"stdout","time":553.913788997,"data":"[progress] flare catalog month 32/36, elapsed 8.9m, est. remaining ~1.1m\n"}
+,{"stream_name":"stdout","time":569.014756152,"data":"2024-09-01..2024-09-30: 231 flares\n"}
+,{"stream_name":"stdout","time":569.014811511,"data":"[progress] flare catalog month 33/36, elapsed 9.1m, est. remaining ~0.8m\n"}
+,{"stream_name":"stdout","time":586.820275255,"data":"2024-10-01..2024-10-31: 280 flares\n"}
+,{"stream_name":"stdout","time":586.820333301,"data":"[progress] flare catalog month 34/36, elapsed 9.4m, est. remaining ~0.6m\n"}
+,{"stream_name":"stdout","time":609.643194299,"data":"2024-11-01..2024-11-30: 305 flares\n"}
+,{"stream_name":"stdout","time":609.643238132,"data":"[progress] flare catalog month 35/36, elapsed 9.8m, est. remaining ~0.3m\n"}
+,{"stream_name":"stdout","time":632.569583486,"data":"2024-12-01..2024-12-31: 384 flares\n"}
+,{"stream_name":"stdout","time":632.56962432,"data":"[progress] flare catalog month 36/36, elapsed 10.2m, est. remaining ~0.0m\n"}
+,{"stream_name":"stdout","time":632.601246159,"data":"TOTAL usable flare events (NOAA AR known): 3977\n"}
+,{"stream_name":"stdout","time":632.60128152,"data":"PHASE 1 CYCLE25 FLARE CATALOG: DONE\n"}
+,{"stream_name":"stdout","time":639.892629182,"data":"2022-01-01..2022-01-07: 3711 SHARP rows\n"}
+,{"stream_name":"stdout","time":639.892698674,"data":"[progress] SHARP week 1/157, elapsed 0.1m, est. remaining ~18.4m\n"}
+,{"stream_name":"stdout","time":651.867089675,"data":"2022-01-08..2022-01-14: 8283 SHARP rows\n"}
+,{"stream_name":"stdout","time":651.867148536,"data":"[progress] SHARP week 2/157, elapsed 0.3m, est. remaining ~24.6m\n"}
+,{"stream_name":"stdout","time":667.787221998,"data":"2022-01-15..2022-01-21: 10946 SHARP rows\n"}
+,{"stream_name":"stdout","time":667.787269118,"data":"[progress] SHARP week 3/157, elapsed 0.6m, est. remaining ~29.9m\n"}
+,{"stream_name":"stdout","time":678.368102787,"data":"2022-01-22..2022-01-28: 7528 SHARP rows\n"}
+,{"stream_name":"stdout","time":678.368156203,"data":"[progress] SHARP week 4/157, elapsed 0.8m, est. remaining ~29.0m\n"}
+,{"stream_name":"stdout","time":686.866976381,"data":"2022-01-29..2022-02-04: 5956 SHARP rows\n"}
+,{"stream_name":"stdout","time":686.867050267,"data":"[progress] SHARP week 5/157, elapsed 0.9m, est. remaining ~27.4m\n"}
+,{"stream_name":"stdout","time":701.760800613,"data":"2022-02-05..2022-02-11: 10354 SHARP rows\n"}
+,{"stream_name":"stdout","time":701.760841576,"data":"[progress] SHARP week 6/157, elapsed 1.1m, est. remaining ~28.9m\n"}
+,{"stream_name":"stdout","time":719.992003761,"data":"2022-02-12..2022-02-18: 12578 SHARP rows\n"}
+,{"stream_name":"stdout","time":719.9920973,"data":"[progress] SHARP week 7/157, elapsed 1.5m, est. remaining ~31.1m\n"}
+,{"stream_name":"stdout","time":735.676517792,"data":"2022-02-19..2022-02-25: 9306 SHARP rows\n"}
+,{"stream_name":"stdout","time":735.676556439,"data":"[progress] SHARP week 8/157, elapsed 1.7m, est. remaining ~31.9m\n"}
+,{"stream_name":"stdout","time":742.002553878,"data":"2022-02-26..2022-03-04: 4294 SHARP rows\n"}
+,{"stream_name":"stdout","time":742.002596422,"data":"[progress] SHARP week 9/157, elapsed 1.8m, est. remaining ~29.9m\n"}
+,{"stream_name":"stdout","time":755.187505343,"data":"2022-03-05..2022-03-11: 8293 SHARP rows\n"}
+,{"stream_name":"stdout","time":755.187578319,"data":"[progress] SHARP week 10/157, elapsed 2.0m, est. remaining ~30.0m\n"}
+,{"stream_name":"stdout","time":764.859415663,"data":"2022-03-12..2022-03-18: 7108 SHARP rows\n"}
+,{"stream_name":"stdout","time":764.859458455,"data":"[progress] SHARP week 11/157, elapsed 2.2m, est. remaining ~29.2m\n"}
+,{"stream_name":"stdout","time":774.375687657,"data":"2022-03-19..2022-03-25: 6924 SHARP rows\n"}
+,{"stream_name":"stdout","time":774.375729521,"data":"[progress] SHARP week 12/157, elapsed 2.4m, est. remaining ~28.5m\n"}
+,{"stream_name":"stdout","time":791.618659725,"data":"2022-03-26..2022-04-01: 11502 SHARP rows\n"}
+,{"stream_name":"stdout","time":791.618722826,"data":"[progress] SHARP week 13/157, elapsed 2.6m, est. remaining ~29.3m\n"}
+,{"stream_name":"stdout","time":802.737301335,"data":"2022-04-02..2022-04-08: 7977 SHARP rows\n"}
+,{"stream_name":"stdout","time":802.737382805,"data":"[progress] SHARP week 14/157, elapsed 2.8m, est. remaining ~28.9m\n"}
+,{"stream_name":"stdout","time":818.322788708,"data":"2022-04-09..2022-04-15: 10786 SHARP rows\n"}
+,{"stream_name":"stdout","time":818.322825657,"data":"[progress] SHARP week 15/157, elapsed 3.1m, est. remaining ~29.3m\n"}
+,{"stream_name":"stdout","time":827.734095907,"data":"2022-04-16..2022-04-22: 6752 SHARP rows\n"}
+,{"stream_name":"stdout","time":827.73415621,"data":"[progress] SHARP week 16/157, elapsed 3.2m, est. remaining ~28.6m\n"}
+,{"stream_name":"stdout","time":845.224742097,"data":"2022-04-23..2022-04-29: 11965 SHARP rows\n"}
+,{"stream_name":"stdout","time":845.224806243,"data":"[progress] SHARP week 17/157, elapsed 3.5m, est. remaining ~29.2m\n"}
+,{"stream_name":"stdout","time":864.126651234,"data":"2022-04-30..2022-05-06: 12551 SHARP rows\n"}
+,{"stream_name":"stdout","time":864.126698274,"data":"[progress] SHARP week 18/157, elapsed 3.9m, est. remaining ~29.8m\n"}
+,{"stream_name":"stdout","time":875.374578353,"data":"2022-05-07..2022-05-13: 7753 SHARP rows\n"}
+,{"stream_name":"stdout","time":875.374625668,"data":"[progress] SHARP week 19/157, elapsed 4.0m, est. remaining ~29.4m\n"}
+,{"stream_name":"stdout","time":887.719549362,"data":"2022-05-14..2022-05-20: 8269 SHARP rows\n"}
+,{"stream_name":"stdout","time":887.719611987,"data":"[progress] SHARP week 20/157, elapsed 4.2m, est. remaining ~29.1m\n"}
+,{"stream_name":"stdout","time":906.927559206,"data":"2022-05-21..2022-05-27: 12705 SHARP rows\n"}
+,{"stream_name":"stdout","time":906.927596853,"data":"[progress] SHARP week 21/157, elapsed 4.6m, est. remaining ~29.6m\n"}
+,{"stream_name":"stdout","time":920.737997167,"data":"2022-05-28..2022-06-03: 9463 SHARP rows\n"}
+,{"stream_name":"stdout","time":920.738048832,"data":"[progress] SHARP week 22/157, elapsed 4.8m, est. remaining ~29.4m\n"}
+,{"stream_name":"stdout","time":931.679345349,"data":"2022-06-04..2022-06-10: 7704 SHARP rows\n"}
+,{"stream_name":"stdout","time":931.679408881,"data":"[progress] SHARP week 23/157, elapsed 5.0m, est. remaining ~29.0m\n"}
+,{"stream_name":"stdout","time":943.221558077,"data":"2022-06-11..2022-06-17: 8305 SHARP rows\n"}
+,{"stream_name":"stdout","time":943.221606683,"data":"[progress] SHARP week 24/157, elapsed 5.2m, est. remaining ~28.7m\n"}
+,{"stream_name":"stdout","time":956.01261962,"data":"2022-06-18..2022-06-24: 8993 SHARP rows\n"}
+,{"stream_name":"stdout","time":956.012680618,"data":"[progress] SHARP week 25/157, elapsed 5.4m, est. remaining ~28.4m\n"}
+,{"stream_name":"stdout","time":973.06462711,"data":"2022-06-25..2022-07-01: 11400 SHARP rows\n"}
+,{"stream_name":"stdout","time":973.064674239,"data":"[progress] SHARP week 26/157, elapsed 5.7m, est. remaining ~28.6m\n"}
+,{"stream_name":"stdout","time":993.558295455,"data":"2022-07-02..2022-07-08: 13275 SHARP rows\n"}
+,{"stream_name":"stdout","time":993.558331843,"data":"[progress] SHARP week 27/157, elapsed 6.0m, est. remaining ~28.9m\n"}
+,{"stream_name":"stdout","time":1011.395878773,"data":"2022-07-09..2022-07-15: 11858 SHARP rows\n"}
+,{"stream_name":"stdout","time":1011.395952948,"data":"[progress] SHARP week 28/157, elapsed 6.3m, est. remaining ~29.1m\n"}
+,{"stream_name":"stdout","time":1026.841119403,"data":"2022-07-16..2022-07-22: 10372 SHARP rows\n"}
+,{"stream_name":"stdout","time":1026.841152401,"data":"[progress] SHARP week 29/157, elapsed 6.6m, est. remaining ~29.0m\n"}
+,{"stream_name":"stdout","time":1040.930601015,"data":"2022-07-23..2022-07-29: 9558 SHARP rows\n"}
+,{"stream_name":"stdout","time":1040.930703518,"data":"[progress] SHARP week 30/157, elapsed 6.8m, est. remaining ~28.8m\n"}
+,{"stream_name":"stdout","time":1052.261288197,"data":"2022-07-30..2022-08-05: 7772 SHARP rows\n"}
+,{"stream_name":"stdout","time":1052.261351194,"data":"[progress] SHARP week 31/157, elapsed 7.0m, est. remaining ~28.4m\n"}
+,{"stream_name":"stdout","time":1068.984104613,"data":"2022-08-06..2022-08-12: 11339 SHARP rows\n"}
+,{"stream_name":"stdout","time":1068.984165544,"data":"[progress] SHARP week 32/157, elapsed 7.3m, est. remaining ~28.4m\n"}
+,{"stream_name":"stdout","time":1085.366285221,"data":"2022-08-13..2022-08-19: 11137 SHARP rows\n"}
+,{"stream_name":"stdout","time":1085.366330551,"data":"[progress] SHARP week 33/157, elapsed 7.5m, est. remaining ~28.3m\n"}
+,{"stream_name":"stdout","time":1099.326246631,"data":"2022-08-20..2022-08-26: 9616 SHARP rows\n"}
+,{"stream_name":"stdout","time":1099.326281966,"data":"[progress] SHARP week 34/157, elapsed 7.8m, est. remaining ~28.1m\n"}
+,{"stream_name":"stdout","time":1114.299809868,"data":"2022-08-27..2022-09-02: 9957 SHARP rows\n"}
+,{"stream_name":"stdout","time":1114.299881634,"data":"[progress] SHARP week 35/157, elapsed 8.0m, est. remaining ~28.0m\n"}
+,{"stream_name":"stdout","time":1129.276098124,"data":"2022-09-03..2022-09-09: 9633 SHARP rows\n"}
+,{"stream_name":"stdout","time":1129.27614922,"data":"[progress] SHARP week 36/157, elapsed 8.3m, est. remaining ~27.8m\n"}
+,{"stream_name":"stdout","time":1144.401398079,"data":"2022-09-10..2022-09-16: 9820 SHARP rows\n"}
+,{"stream_name":"stdout","time":1144.401432547,"data":"[progress] SHARP week 37/157, elapsed 8.5m, est. remaining ~27.7m\n"}
+,{"stream_name":"stdout","time":1153.792934792,"data":"2022-09-17..2022-09-23: 6272 SHARP rows\n"}
+,{"stream_name":"stdout","time":1153.79297882,"data":"[progress] SHARP week 38/157, elapsed 8.7m, est. remaining ~27.2m\n"}
+,{"stream_name":"stdout","time":1165.017088059,"data":"2022-09-24..2022-09-30: 7260 SHARP rows\n"}
+,{"stream_name":"stdout","time":1165.017133238,"data":"[progress] SHARP week 39/157, elapsed 8.9m, est. remaining ~26.8m\n"}
+,{"stream_name":"stdout","time":1178.43123824,"data":"2022-10-01..2022-10-07: 8851 SHARP rows\n"}
+,{"stream_name":"stdout","time":1178.431282034,"data":"[progress] SHARP week 40/157, elapsed 9.1m, est. remaining ~26.6m\n"}
+,{"stream_name":"stdout","time":1202.080022189,"data":"2022-10-08..2022-10-14: 14232 SHARP rows\n"}
+,{"stream_name":"stdout","time":1202.080067962,"data":"[progress] SHARP week 41/157, elapsed 9.5m, est. remaining ~26.8m\n"}
+,{"stream_name":"stdout","time":1217.815726344,"data":"2022-10-15..2022-10-21: 10252 SHARP rows\n"}
+,{"stream_name":"stdout","time":1217.815778691,"data":"[progress] SHARP week 42/157, elapsed 9.7m, est. remaining ~26.7m\n"}
+,{"stream_name":"stdout","time":1231.753934886,"data":"2022-10-22..2022-10-28: 9224 SHARP rows\n"}
+,{"stream_name":"stdout","time":1231.75398424,"data":"[progress] SHARP week 43/157, elapsed 10.0m, est. remaining ~26.5m\n"}
+,{"stream_name":"stdout","time":1248.399878877,"data":"2022-10-29..2022-11-04: 11111 SHARP rows\n"}
+,{"stream_name":"stdout","time":1248.399915216,"data":"[progress] SHARP week 44/157, elapsed 10.3m, est. remaining ~26.3m\n"}
+,{"stream_name":"stdout","time":1264.132858199,"data":"2022-11-05..2022-11-11: 10670 SHARP rows\n"}
+,{"stream_name":"stdout","time":1264.13292307,"data":"[progress] SHARP week 45/157, elapsed 10.5m, est. remaining ~26.2m\n"}
+,{"stream_name":"stdout","time":1279.064501842,"data":"2022-11-12..2022-11-18: 9663 SHARP rows\n"}
+,{"stream_name":"stdout","time":1279.064558514,"data":"[progress] SHARP week 46/157, elapsed 10.8m, est. remaining ~26.0m\n"}
+,{"stream_name":"stdout","time":1289.713979825,"data":"2022-11-19..2022-11-25: 7142 SHARP rows\n"}
+,{"stream_name":"stdout","time":1289.71404772,"data":"[progress] SHARP week 47/157, elapsed 10.9m, est. remaining ~25.6m\n"}
+,{"stream_name":"stdout","time":1305.795379181,"data":"2022-11-26..2022-12-02: 10605 SHARP rows\n"}
+,{"stream_name":"stdout","time":1305.795444769,"data":"[progress] SHARP week 48/157, elapsed 11.2m, est. remaining ~25.5m\n"}
+,{"stream_name":"stdout","time":1320.137221912,"data":"2022-12-03..2022-12-09: 9654 SHARP rows\n"}
+,{"stream_name":"stdout","time":1320.13727613,"data":"[progress] SHARP week 49/157, elapsed 11.5m, est. remaining ~25.2m\n"}
+,{"stream_name":"stdout","time":1337.509867482,"data":"2022-12-10..2022-12-16: 11285 SHARP rows\n"}
+,{"stream_name":"stdout","time":1337.509942262,"data":"[progress] SHARP week 50/157, elapsed 11.7m, est. remaining ~25.1m\n"}
+,{"stream_name":"stdout","time":1351.904696982,"data":"2022-12-17..2022-12-23: 9643 SHARP rows\n"}
+,{"stream_name":"stdout","time":1351.904779377,"data":"[progress] SHARP week 51/157, elapsed 12.0m, est. remaining ~24.9m\n"}
+,{"stream_name":"stdout","time":1367.30199242,"data":"2022-12-24..2022-12-30: 10110 SHARP rows\n"}
+,{"stream_name":"stdout","time":1367.302047621,"data":"[progress] SHARP week 52/157, elapsed 12.2m, est. remaining ~24.7m\n"}
+,{"stream_name":"stdout","time":1383.05094039,"data":"2022-12-31..2023-01-06: 10560 SHARP rows\n"}
+,{"stream_name":"stdout","time":1383.050981574,"data":"[progress] SHARP week 53/157, elapsed 12.5m, est. remaining ~24.5m\n"}
+,{"stream_name":"stdout","time":1399.446968455,"data":"2023-01-07..2023-01-13: 10700 SHARP rows\n"}
+,{"stream_name":"stdout","time":1399.447013832,"data":"[progress] SHARP week 54/157, elapsed 12.8m, est. remaining ~24.4m\n"}
+,{"stream_name":"stdout","time":1413.873759136,"data":"2023-01-14..2023-01-20: 9754 SHARP rows\n"}
+,{"stream_name":"stdout","time":1413.873801447,"data":"[progress] SHARP week 55/157, elapsed 13.0m, est. remaining ~24.1m\n"}
+,{"stream_name":"stdout","time":1427.343937475,"data":"2023-01-21..2023-01-27: 9461 SHARP rows\n"}
+,{"stream_name":"stdout","time":1427.343992605,"data":"[progress] SHARP week 56/157, elapsed 13.2m, est. remaining ~23.9m\n"}
+,{"stream_name":"stdout","time":1447.146978276,"data":"2023-01-28..2023-02-03: 13068 SHARP rows\n"}
+,{"stream_name":"stdout","time":1447.147014216,"data":"[progress] SHARP week 57/157, elapsed 13.6m, est. remaining ~23.8m\n"}
+,{"stream_name":"stdout","time":1463.902602088,"data":"2023-02-04..2023-02-10: 11396 SHARP rows\n"}
+,{"stream_name":"stdout","time":1463.902651396,"data":"[progress] SHARP week 58/157, elapsed 13.9m, est. remaining ~23.6m\n"}
+,{"stream_name":"stdout","time":1483.849345847,"data":"2023-02-11..2023-02-17: 13093 SHARP rows\n"}
+,{"stream_name":"stdout","time":1483.849388159,"data":"[progress] SHARP week 59/157, elapsed 14.2m, est. remaining ~23.6m\n"}
+,{"stream_name":"stdout","time":1505.750609343,"data":"2023-02-18..2023-02-24: 14259 SHARP rows\n"}
+,{"stream_name":"stdout","time":1505.750665002,"data":"[progress] SHARP week 60/157, elapsed 14.5m, est. remaining ~23.5m\n"}
+,{"stream_name":"stdout","time":1532.791014966,"data":"2023-02-25..2023-03-03: 16651 SHARP rows\n"}
+,{"stream_name":"stdout","time":1532.79105043,"data":"[progress] SHARP week 61/157, elapsed 15.0m, est. remaining ~23.6m\n"}
+,{"stream_name":"stdout","time":1563.254947669,"data":"2023-03-04..2023-03-10: 18311 SHARP rows\n"}
+,{"stream_name":"stdout","time":1563.254983727,"data":"[progress] SHARP week 62/157, elapsed 15.5m, est. remaining ~23.8m\n"}
+,{"stream_name":"stdout","time":1590.838631383,"data":"2023-03-11..2023-03-17: 14925 SHARP rows\n"}
+,{"stream_name":"stdout","time":1590.838681152,"data":"[progress] SHARP week 63/157, elapsed 16.0m, est. remaining ~23.8m\n"}
+,{"stream_name":"stdout","time":1610.612666992,"data":"2023-03-18..2023-03-24: 11624 SHARP rows\n"}
+,{"stream_name":"stdout","time":1610.612704818,"data":"[progress] SHARP week 64/157, elapsed 16.3m, est. remaining ~23.7m\n"}
+,{"stream_name":"stdout","time":1630.019252756,"data":"2023-03-25..2023-03-31: 12464 SHARP rows\n"}
+,{"stream_name":"stdout","time":1630.019300282,"data":"[progress] SHARP week 65/157, elapsed 16.6m, est. remaining ~23.5m\n"}
+,{"stream_name":"stdout","time":1649.325897203,"data":"2023-04-01..2023-04-07: 12756 SHARP rows\n"}
+,{"stream_name":"stdout","time":1649.325936653,"data":"[progress] SHARP week 66/157, elapsed 16.9m, est. remaining ~23.4m\n"}
+,{"stream_name":"stdout","time":1680.613368421,"data":"2023-04-08..2023-04-14: 18478 SHARP rows\n"}
+,{"stream_name":"stdout","time":1680.613410643,"data":"[progress] SHARP week 67/157, elapsed 17.5m, est. remaining ~23.5m\n"}
+,{"stream_name":"stdout","time":1704.607568926,"data":"2023-04-15..2023-04-21: 15212 SHARP rows\n"}
+,{"stream_name":"stdout","time":1704.607613146,"data":"[progress] SHARP week 68/157, elapsed 17.9m, est. remaining ~23.4m\n"}
+,{"stream_name":"stdout","time":1726.860677844,"data":"2023-04-22..2023-04-28: 14263 SHARP rows\n"}
+,{"stream_name":"stdout","time":1726.860723122,"data":"[progress] SHARP week 69/157, elapsed 18.2m, est. remaining ~23.3m\n"}
+,{"stream_name":"stdout","time":1744.152482663,"data":"2023-04-29..2023-05-05: 11429 SHARP rows\n"}
+,{"stream_name":"stdout","time":1744.152544172,"data":"[progress] SHARP week 70/157, elapsed 18.5m, est. remaining ~23.0m\n"}
+,{"stream_name":"stdout","time":1767.390872134,"data":"2023-05-06..2023-05-12: 14877 SHARP rows\n"}
+,{"stream_name":"stdout","time":1767.390933194,"data":"[progress] SHARP week 71/157, elapsed 18.9m, est. remaining ~22.9m\n"}
+,{"stream_name":"stdout","time":1789.701444456,"data":"2023-05-13..2023-05-19: 14649 SHARP rows\n"}
+,{"stream_name":"stdout","time":1789.701486521,"data":"[progress] SHARP week 72/157, elapsed 19.3m, est. remaining ~22.8m\n"}
+,{"stream_name":"stdout","time":1800.418015946,"data":"2023-05-20..2023-05-26: 7917 SHARP rows\n"}
+,{"stream_name":"stdout","time":1800.418069252,"data":"[progress] SHARP week 73/157, elapsed 19.5m, est. remaining ~22.4m\n"}
+,{"stream_name":"stdout","time":1819.846039565,"data":"2023-05-27..2023-06-02: 12613 SHARP rows\n"}
+,{"stream_name":"stdout","time":1819.8461018,"data":"[progress] SHARP week 74/157, elapsed 19.8m, est. remaining ~22.2m\n"}
+,{"stream_name":"stdout","time":1845.715995739,"data":"2023-06-03..2023-06-09: 15978 SHARP rows\n"}
+,{"stream_name":"stdout","time":1845.716025444,"data":"[progress] SHARP week 75/157, elapsed 20.2m, est. remaining ~22.1m\n"}
+,{"stream_name":"stdout","time":1872.353338313,"data":"2023-06-10..2023-06-16: 16985 SHARP rows\n"}
+,{"stream_name":"stdout","time":1872.353392085,"data":"[progress] SHARP week 76/157, elapsed 20.7m, est. remaining ~22.0m\n"}
+,{"stream_name":"stdout","time":1893.997214359,"data":"2023-06-17..2023-06-23: 13950 SHARP rows\n"}
+,{"stream_name":"stdout","time":1893.997259794,"data":"[progress] SHARP week 77/157, elapsed 21.0m, est. remaining ~21.8m\n"}
+,{"stream_name":"stdout","time":1912.446112361,"data":"2023-06-24..2023-06-30: 12304 SHARP rows\n"}
+,{"stream_name":"stdout","time":1912.446158653,"data":"[progress] SHARP week 78/157, elapsed 21.3m, est. remaining ~21.6m\n"}
+,{"stream_name":"stdout","time":1932.685378781,"data":"2023-07-01..2023-07-07: 13636 SHARP rows\n"}
+,{"stream_name":"stdout","time":1932.685411961,"data":"[progress] SHARP week 79/157, elapsed 21.7m, est. remaining ~21.4m\n"}
+,{"stream_name":"stdout","time":1954.769015438,"data":"2023-07-08..2023-07-14: 13841 SHARP rows\n"}
+,{"stream_name":"stdout","time":1954.769060113,"data":"[progress] SHARP week 80/157, elapsed 22.0m, est. remaining ~21.2m\n"}
+,{"stream_name":"stdout","time":1978.128485492,"data":"2023-07-15..2023-07-21: 14883 SHARP rows\n"}
+,{"stream_name":"stdout","time":1978.128539212,"data":"[progress] SHARP week 81/157, elapsed 22.4m, est. remaining ~21.0m\n"}
+,{"stream_name":"stdout","time":1993.317312401,"data":"2023-07-22..2023-07-28: 10449 SHARP rows\n"}
+,{"stream_name":"stdout","time":1993.317361057,"data":"[progress] SHARP week 82/157, elapsed 22.7m, est. remaining ~20.7m\n"}
+,{"stream_name":"stdout","time":2005.404746414,"data":"2023-07-29..2023-08-04: 8244 SHARP rows\n"}
+,{"stream_name":"stdout","time":2005.404794159,"data":"[progress] SHARP week 83/157, elapsed 22.9m, est. remaining ~20.4m\n"}
+,{"stream_name":"stdout","time":2026.866243554,"data":"2023-08-05..2023-08-11: 13604 SHARP rows\n"}
+,{"stream_name":"stdout","time":2026.866286117,"data":"[progress] SHARP week 84/157, elapsed 23.2m, est. remaining ~20.2m\n"}
+,{"stream_name":"stdout","time":2055.753023549,"data":"2023-08-12..2023-08-18: 17326 SHARP rows\n"}
+,{"stream_name":"stdout","time":2055.753072398,"data":"[progress] SHARP week 85/157, elapsed 23.7m, est. remaining ~20.1m\n"}
+,{"stream_name":"stdout","time":2074.295595635,"data":"2023-08-19..2023-08-25: 12036 SHARP rows\n"}
+,{"stream_name":"stdout","time":2074.295630162,"data":"[progress] SHARP week 86/157, elapsed 24.0m, est. remaining ~19.8m\n"}
+,{"stream_name":"stdout","time":2102.142399473,"data":"2023-08-26..2023-09-01: 16809 SHARP rows\n"}
+,{"stream_name":"stdout","time":2102.142442134,"data":"[progress] SHARP week 87/157, elapsed 24.5m, est. remaining ~19.7m\n"}
+,{"stream_name":"stdout","time":2123.483327428,"data":"2023-09-02..2023-09-08: 13357 SHARP rows\n"}
+,{"stream_name":"stdout","time":2123.483370539,"data":"[progress] SHARP week 88/157, elapsed 24.8m, est. remaining ~19.5m\n"}
+,{"stream_name":"stdout","time":2148.482395953,"data":"2023-09-09..2023-09-15: 15028 SHARP rows\n"}
+,{"stream_name":"stdout","time":2148.482442786,"data":"[progress] SHARP week 89/157, elapsed 25.3m, est. remaining ~19.3m\n"}
+,{"stream_name":"stdout","time":2168.087512223,"data":"2023-09-16..2023-09-22: 11826 SHARP rows\n"}
+,{"stream_name":"stdout","time":2168.087551845,"data":"[progress] SHARP week 90/157, elapsed 25.6m, est. remaining ~19.0m\n"}
+,{"stream_name":"stdout","time":2193.56448863,"data":"2023-09-23..2023-09-29: 13798 SHARP rows\n"}
+,{"stream_name":"stdout","time":2193.564549052,"data":"[progress] SHARP week 91/157, elapsed 26.0m, est. remaining ~18.9m\n"}
+,{"stream_name":"stdout","time":2218.549386247,"data":"2023-09-30..2023-10-06: 15817 SHARP rows\n"}
+,{"stream_name":"stdout","time":2218.549429749,"data":"[progress] SHARP week 92/157, elapsed 26.4m, est. remaining ~18.7m\n"}
+,{"stream_name":"stdout","time":2251.280435841,"data":"2023-10-07..2023-10-13: 19191 SHARP rows\n"}
+,{"stream_name":"stdout","time":2251.280473965,"data":"[progress] SHARP week 93/157, elapsed 27.0m, est. remaining ~18.6m\n"}
+,{"stream_name":"stdout","time":2284.20848302,"data":"2023-10-14..2023-10-20: 19324 SHARP rows\n"}
+,{"stream_name":"stdout","time":2284.208542142,"data":"[progress] SHARP week 94/157, elapsed 27.5m, est. remaining ~18.4m\n"}
+,{"stream_name":"stdout","time":2300.408698501,"data":"2023-10-21..2023-10-27: 11055 SHARP rows\n"}
+,{"stream_name":"stdout","time":2300.408754624,"data":"[progress] SHARP week 95/157, elapsed 27.8m, est. remaining ~18.1m\n"}
+,{"stream_name":"stdout","time":2323.79309463,"data":"2023-10-28..2023-11-03: 14662 SHARP rows\n"}
+,{"stream_name":"stdout","time":2323.793129589,"data":"[progress] SHARP week 96/157, elapsed 28.2m, est. remaining ~17.9m\n"}
+,{"stream_name":"stdout","time":2345.787652529,"data":"2023-11-04..2023-11-10: 13535 SHARP rows\n"}
+,{"stream_name":"stdout","time":2345.787700892,"data":"[progress] SHARP week 97/157, elapsed 28.5m, est. remaining ~17.7m\n"}
+,{"stream_name":"stdout","time":2368.602567259,"data":"2023-11-11..2023-11-17: 14388 SHARP rows\n"}
+,{"stream_name":"stdout","time":2368.602601504,"data":"[progress] SHARP week 98/157, elapsed 28.9m, est. remaining ~17.4m\n"}
+,{"stream_name":"stdout","time":2385.443178939,"data":"2023-11-18..2023-11-24: 11204 SHARP rows\n"}
+,{"stream_name":"stdout","time":2385.443224404,"data":"[progress] SHARP week 99/157, elapsed 29.2m, est. remaining ~17.1m\n"}
+,{"stream_name":"stdout","time":2404.710162612,"data":"2023-11-25..2023-12-01: 12818 SHARP rows\n"}
+,{"stream_name":"stdout","time":2404.710194135,"data":"[progress] SHARP week 100/157, elapsed 29.5m, est. remaining ~16.8m\n"}
+,{"stream_name":"stdout","time":2420.489777512,"data":"2023-12-02..2023-12-08: 10902 SHARP rows\n"}
+,{"stream_name":"stdout","time":2420.48981862,"data":"[progress] SHARP week 101/157, elapsed 29.8m, est. remaining ~16.5m\n"}
+,{"stream_name":"stdout","time":2434.760681565,"data":"2023-12-09..2023-12-15: 8402 SHARP rows\n"}
+,{"stream_name":"stdout","time":2434.760714895,"data":"[progress] SHARP week 102/157, elapsed 30.0m, est. remaining ~16.2m\n"}
+,{"stream_name":"stdout","time":2456.444897526,"data":"2023-12-16..2023-12-22: 13127 SHARP rows\n"}
+,{"stream_name":"stdout","time":2456.444956096,"data":"[progress] SHARP week 103/157, elapsed 30.4m, est. remaining ~15.9m\n"}
+,{"stream_name":"stdout","time":2481.143833154,"data":"2023-12-23..2023-12-29: 15498 SHARP rows\n"}
+,{"stream_name":"stdout","time":2481.14386681,"data":"[progress] SHARP week 104/157, elapsed 30.8m, est. remaining ~15.7m\n"}
+,{"stream_name":"stdout","time":2503.335739645,"data":"2023-12-30..2024-01-05: 14028 SHARP rows\n"}
+,{"stream_name":"stdout","time":2503.335790045,"data":"[progress] SHARP week 105/157, elapsed 31.2m, est. remaining ~15.4m\n"}
+,{"stream_name":"stdout","time":2520.972523999,"data":"2024-01-06..2024-01-12: 11801 SHARP rows\n"}
+,{"stream_name":"stdout","time":2520.972567095,"data":"[progress] SHARP week 106/157, elapsed 31.5m, est. remaining ~15.1m\n"}
+,{"stream_name":"stdout","time":2545.192269766,"data":"2024-01-13..2024-01-19: 14569 SHARP rows\n"}
+,{"stream_name":"stdout","time":2545.192320579,"data":"[progress] SHARP week 107/157, elapsed 31.9m, est. remaining ~14.9m\n"}
+,{"stream_name":"stdout","time":2570.475237037,"data":"2024-01-20..2024-01-26: 15123 SHARP rows\n"}
+,{"stream_name":"stdout","time":2570.47528282,"data":"[progress] SHARP week 108/157, elapsed 32.3m, est. remaining ~14.7m\n"}
+,{"stream_name":"stdout","time":2594.830926112,"data":"2024-01-27..2024-02-02: 14580 SHARP rows\n"}
+,{"stream_name":"stdout","time":2594.830972115,"data":"[progress] SHARP week 109/157, elapsed 32.7m, est. remaining ~14.4m\n"}
+,{"stream_name":"stdout","time":2615.775630109,"data":"2024-02-03..2024-02-09: 12527 SHARP rows\n"}
+,{"stream_name":"stdout","time":2615.775676771,"data":"[progress] SHARP week 110/157, elapsed 33.0m, est. remaining ~14.1m\n"}
+,{"stream_name":"stdout","time":2643.635289188,"data":"2024-02-10..2024-02-16: 16125 SHARP rows\n"}
+,{"stream_name":"stdout","time":2643.635335057,"data":"[progress] SHARP week 111/157, elapsed 33.5m, est. remaining ~13.9m\n"}
+,{"stream_name":"stdout","time":2664.331902966,"data":"2024-02-17..2024-02-23: 12852 SHARP rows\n"}
+,{"stream_name":"stdout","time":2664.331937312,"data":"[progress] SHARP week 112/157, elapsed 33.9m, est. remaining ~13.6m\n"}
+,{"stream_name":"stdout","time":2680.629717972,"data":"2024-02-24..2024-03-01: 10518 SHARP rows\n"}
+,{"stream_name":"stdout","time":2680.629769235,"data":"[progress] SHARP week 113/157, elapsed 34.1m, est. remaining ~13.3m\n"}
+,{"stream_name":"stdout","time":2697.94979237,"data":"2024-03-02..2024-03-08: 11099 SHARP rows\n"}
+,{"stream_name":"stdout","time":2697.949842239,"data":"[progress] SHARP week 114/157, elapsed 34.4m, est. remaining ~13.0m\n"}
+,{"stream_name":"stdout","time":2726.212039182,"data":"2024-03-09..2024-03-15: 17139 SHARP rows\n"}
+,{"stream_name":"stdout","time":2726.212092212,"data":"[progress] SHARP week 115/157, elapsed 34.9m, est. remaining ~12.7m\n"}
+,{"stream_name":"stdout","time":2748.672675953,"data":"2024-03-16..2024-03-22: 14245 SHARP rows\n"}
+,{"stream_name":"stdout","time":2748.672734316,"data":"[progress] SHARP week 116/157, elapsed 35.3m, est. remaining ~12.5m\n"}
+,{"stream_name":"stdout","time":2765.83603174,"data":"2024-03-23..2024-03-29: 11598 SHARP rows\n"}
+,{"stream_name":"stdout","time":2765.836080784,"data":"[progress] SHARP week 117/157, elapsed 35.6m, est. remaining ~12.2m\n"}
+,{"stream_name":"stdout","time":2787.277883395,"data":"2024-03-30..2024-04-05: 13857 SHARP rows\n"}
+,{"stream_name":"stdout","time":2787.277914654,"data":"[progress] SHARP week 118/157, elapsed 35.9m, est. remaining ~11.9m\n"}
+,{"stream_name":"stdout","time":2808.815967716,"data":"2024-04-06..2024-04-12: 13796 SHARP rows\n"}
+,{"stream_name":"stdout","time":2808.816012998,"data":"[progress] SHARP week 119/157, elapsed 36.3m, est. remaining ~11.6m\n"}
+,{"stream_name":"stdout","time":2830.314606471,"data":"2024-04-13..2024-04-19: 13125 SHARP rows\n"}
+,{"stream_name":"stdout","time":2830.314635995,"data":"[progress] SHARP week 120/157, elapsed 36.6m, est. remaining ~11.3m\n"}
+,{"stream_name":"stdout","time":2851.822899967,"data":"2024-04-20..2024-04-26: 14027 SHARP rows\n"}
+,{"stream_name":"stdout","time":2851.822946248,"data":"[progress] SHARP week 121/157, elapsed 37.0m, est. remaining ~11.0m\n"}
+,{"stream_name":"stdout","time":2876.117146448,"data":"2024-04-27..2024-05-03: 14912 SHARP rows\n"}
+,{"stream_name":"stdout","time":2876.117178422,"data":"[progress] SHARP week 122/157, elapsed 37.4m, est. remaining ~10.7m\n"}
+,{"stream_name":"stdout","time":2894.068687739,"data":"2024-05-04..2024-05-10: 10949 SHARP rows\n"}
+,{"stream_name":"stdout","time":2894.068735663,"data":"[progress] SHARP week 123/157, elapsed 37.7m, est. remaining ~10.4m\n"}
+,{"stream_name":"stdout","time":2910.371914128,"data":"2024-05-11..2024-05-17: 11348 SHARP rows\n"}
+,{"stream_name":"stdout","time":2910.371967378,"data":"[progress] SHARP week 124/157, elapsed 38.0m, est. remaining ~10.1m\n"}
+,{"stream_name":"stdout","time":2929.770819088,"data":"2024-05-18..2024-05-24: 12776 SHARP rows\n"}
+,{"stream_name":"stdout","time":2929.770886399,"data":"[progress] SHARP week 125/157, elapsed 38.3m, est. remaining ~9.8m\n"}
+,{"stream_name":"stdout","time":2946.26800751,"data":"2024-05-25..2024-05-31: 11026 SHARP rows\n"}
+,{"stream_name":"stdout","time":2946.268041196,"data":"[progress] SHARP week 126/157, elapsed 38.6m, est. remaining ~9.5m\n"}
+,{"stream_name":"stdout","time":2967.487455954,"data":"2024-06-01..2024-06-07: 14142 SHARP rows\n"}
+,{"stream_name":"stdout","time":2967.487542098,"data":"[progress] SHARP week 127/157, elapsed 38.9m, est. remaining ~9.2m\n"}
+,{"stream_name":"stdout","time":2999.025684197,"data":"2024-06-08..2024-06-14: 18864 SHARP rows\n"}
+,{"stream_name":"stdout","time":2999.025731535,"data":"[progress] SHARP week 128/157, elapsed 39.4m, est. remaining ~8.9m\n"}
+,{"stream_name":"stdout","time":3024.148377067,"data":"2024-06-15..2024-06-21: 13550 SHARP rows\n"}
+,{"stream_name":"stdout","time":3024.148477345,"data":"[progress] SHARP week 129/157, elapsed 39.9m, est. remaining ~8.7m\n"}
+,{"stream_name":"stdout","time":3037.725449596,"data":"2024-06-22..2024-06-28: 9426 SHARP rows\n"}
+,{"stream_name":"stdout","time":3037.725517139,"data":"[progress] SHARP week 130/157, elapsed 40.1m, est. remaining ~8.3m\n"}
+,{"stream_name":"stdout","time":3053.936388307,"data":"2024-06-29..2024-07-05: 11089 SHARP rows\n"}
+,{"stream_name":"stdout","time":3053.93645845,"data":"[progress] SHARP week 131/157, elapsed 40.4m, est. remaining ~8.0m\n"}
+,{"stream_name":"stdout","time":3074.77947788,"data":"2024-07-06..2024-07-12: 13512 SHARP rows\n"}
+,{"stream_name":"stdout","time":3074.779562818,"data":"[progress] SHARP week 132/157, elapsed 40.7m, est. remaining ~7.7m\n"}
+,{"stream_name":"stdout","time":3095.989193833,"data":"2024-07-13..2024-07-19: 13401 SHARP rows\n"}
+,{"stream_name":"stdout","time":3095.9892384,"data":"[progress] SHARP week 133/157, elapsed 41.1m, est. remaining ~7.4m\n"}
+,{"stream_name":"stdout","time":3115.708800855,"data":"2024-07-20..2024-07-26: 12794 SHARP rows\n"}
+,{"stream_name":"stdout","time":3115.708908206,"data":"[progress] SHARP week 134/157, elapsed 41.4m, est. remaining ~7.1m\n"}
+,{"stream_name":"stdout","time":3131.616773626,"data":"2024-07-27..2024-08-02: 11020 SHARP rows\n"}
+,{"stream_name":"stdout","time":3131.616857114,"data":"[progress] SHARP week 135/157, elapsed 41.6m, est. remaining ~6.8m\n"}
+,{"stream_name":"stdout","time":3148.626590593,"data":"2024-08-03..2024-08-09: 11544 SHARP rows\n"}
+,{"stream_name":"stdout","time":3148.62664302,"data":"[progress] SHARP week 136/157, elapsed 41.9m, est. remaining ~6.5m\n"}
+,{"stream_name":"stdout","time":3166.583757725,"data":"2024-08-10..2024-08-16: 11927 SHARP rows\n"}
+,{"stream_name":"stdout","time":3166.583836807,"data":"[progress] SHARP week 137/157, elapsed 42.2m, est. remaining ~6.2m\n"}
+,{"stream_name":"stdout","time":3185.330366701,"data":"2024-08-17..2024-08-23: 12974 SHARP rows\n"}
+,{"stream_name":"stdout","time":3185.330434772,"data":"[progress] SHARP week 138/157, elapsed 42.5m, est. remaining ~5.9m\n"}
+,{"stream_name":"stdout","time":3207.783467803,"data":"2024-08-24..2024-08-30: 13919 SHARP rows\n"}
+,{"stream_name":"stdout","time":3207.783588974,"data":"[progress] SHARP week 139/157, elapsed 42.9m, est. remaining ~5.6m\n"}
+,{"stream_name":"stdout","time":3226.593586914,"data":"2024-08-31..2024-09-06: 12457 SHARP rows\n"}
+,{"stream_name":"stdout","time":3226.593636057,"data":"[progress] SHARP week 140/157, elapsed 43.2m, est. remaining ~5.2m\n"}
+,{"stream_name":"stdout","time":3250.489236006,"data":"2024-09-07..2024-09-13: 15407 SHARP rows\n"}
+,{"stream_name":"stdout","time":3250.489318118,"data":"[progress] SHARP week 141/157, elapsed 43.6m, est. remaining ~5.0m\n"}
+,{"stream_name":"stdout","time":3273.755585711,"data":"2024-09-14..2024-09-20: 14801 SHARP rows\n"}
+,{"stream_name":"stdout","time":3273.755633249,"data":"[progress] SHARP week 142/157, elapsed 44.0m, est. remaining ~4.6m\n"}
+,{"stream_name":"stdout","time":3292.332851933,"data":"2024-09-21..2024-09-27: 12528 SHARP rows\n"}
+,{"stream_name":"stdout","time":3292.332928659,"data":"[progress] SHARP week 143/157, elapsed 44.3m, est. remaining ~4.3m\n"}
+,{"stream_name":"stdout","time":3308.055160854,"data":"2024-09-28..2024-10-04: 10199 SHARP rows\n"}
+,{"stream_name":"stdout","time":3308.055197246,"data":"[progress] SHARP week 144/157, elapsed 44.6m, est. remaining ~4.0m\n"}
+,{"stream_name":"stdout","time":3333.346598155,"data":"2024-10-05..2024-10-11: 14721 SHARP rows\n"}
+,{"stream_name":"stdout","time":3333.346684155,"data":"[progress] SHARP week 145/157, elapsed 45.0m, est. remaining ~3.7m\n"}
+,{"stream_name":"stdout","time":3360.302736899,"data":"2024-10-12..2024-10-18: 16524 SHARP rows\n"}
+,{"stream_name":"stdout","time":3360.302787765,"data":"[progress] SHARP week 146/157, elapsed 45.5m, est. remaining ~3.4m\n"}
+,{"stream_name":"stdout","time":3381.856985122,"data":"2024-10-19..2024-10-25: 13430 SHARP rows\n"}
+,{"stream_name":"stdout","time":3381.857044369,"data":"[progress] SHARP week 147/157, elapsed 45.8m, est. remaining ~3.1m\n"}
+,{"stream_name":"stdout","time":3394.878782103,"data":"2024-10-26..2024-11-01: 8631 SHARP rows\n"}
+,{"stream_name":"stdout","time":3394.878856679,"data":"[progress] SHARP week 148/157, elapsed 46.0m, est. remaining ~2.8m\n"}
+,{"stream_name":"stdout","time":3412.092363378,"data":"2024-11-02..2024-11-08: 11460 SHARP rows\n"}
+,{"stream_name":"stdout","time":3412.092425982,"data":"[progress] SHARP week 149/157, elapsed 46.3m, est. remaining ~2.5m\n"}
+,{"stream_name":"stdout","time":3430.505035114,"data":"2024-11-09..2024-11-15: 12363 SHARP rows\n"}
+,{"stream_name":"stdout","time":3430.505108381,"data":"[progress] SHARP week 150/157, elapsed 46.6m, est. remaining ~2.2m\n"}
+,{"stream_name":"stdout","time":3461.60202226,"data":"2024-11-16..2024-11-22: 18049 SHARP rows\n"}
+,{"stream_name":"stdout","time":3461.602079948,"data":"[progress] SHARP week 151/157, elapsed 47.1m, est. remaining ~1.9m\n"}
+,{"stream_name":"stdout","time":3482.844907095,"data":"2024-11-23..2024-11-29: 13609 SHARP rows\n"}
+,{"stream_name":"stdout","time":3482.844966524,"data":"[progress] SHARP week 152/157, elapsed 47.5m, est. remaining ~1.6m\n"}
+,{"stream_name":"stdout","time":3500.585880127,"data":"2024-11-30..2024-12-06: 11594 SHARP rows\n"}
+,{"stream_name":"stdout","time":3500.585955693,"data":"[progress] SHARP week 153/157, elapsed 47.8m, est. remaining ~1.2m\n"}
+,{"stream_name":"stdout","time":3520.26221043,"data":"2024-12-07..2024-12-13: 12269 SHARP rows\n"}
+,{"stream_name":"stdout","time":3520.262282062,"data":"[progress] SHARP week 154/157, elapsed 48.1m, est. remaining ~0.9m\n"}
+,{"stream_name":"stdout","time":3552.651727385,"data":"2024-12-14..2024-12-20: 17796 SHARP rows\n"}
+,{"stream_name":"stdout","time":3552.651782957,"data":"[progress] SHARP week 155/157, elapsed 48.7m, est. remaining ~0.6m\n"}
+,{"stream_name":"stdout","time":3575.647030435,"data":"2024-12-21..2024-12-27: 13967 SHARP rows\n"}
+,{"stream_name":"stdout","time":3575.647075637,"data":"[progress] SHARP week 156/157, elapsed 49.0m, est. remaining ~0.3m\n"}
+,{"stream_name":"stdout","time":3583.785573481,"data":"2024-12-28..2024-12-31: 5729 SHARP rows\n"}
+,{"stream_name":"stdout","time":3583.785609608,"data":"[progress] SHARP week 157/157, elapsed 49.2m, est. remaining ~0.0m\n"}
+,{"stream_name":"stdout","time":3586.734234654,"data":"TOTAL usable SHARP rows (NOAA AR known, no NaN features): 847358\n"}
+,{"stream_name":"stdout","time":3586.734273228,"data":"PHASE 1 CYCLE25 SHARP PULL: DONE\n"}
+,{"stream_name":"stdout","time":3742.311648324,"data":"TOTAL windows: 10547\n"}
+,{"stream_name":"stdout","time":3742.311712013,"data":"TOTAL regions: 684\n"}
+,{"stream_name":"stdout","time":3742.311719424,"data":"M-class positive windows: 407\n"}
+,{"stream_name":"stdout","time":3742.311724584,"data":"X-class positive windows: 51\n"}
+,{"stream_name":"stdout","time":3742.311738341,"data":"Wrote /kaggle/working/out/swan_sf_cycle25_windows_meta.parquet (0.2 MB)\n"}
+,{"stream_name":"stdout","time":3742.311744356,"data":"Wrote /kaggle/working/out/swan_sf_cycle25_windows_timeseries.parquet (58.0 MB)\n"}
+,{"stream_name":"stdout","time":3742.311749738,"data":"PHASE 1 CYCLE25 WINDOW BUILD: DONE\n"}
+,{"stream_name":"stderr","time":3747.460187739,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3747.460243188,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3747.666520258,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3747.666588495,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3748.592452241,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3748.709424534,"data":"[NbConvertApp] Writing 37811 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3752.045800734,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3752.712955096,"data":"[NbConvertApp] Writing 338759 bytes to __results__.html\n"}
+]

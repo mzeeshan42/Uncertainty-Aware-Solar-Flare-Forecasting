@@ -1,0 +1,377 @@
+--- PAGE 1 ---
+Literature Review: Uncertainty-Aware
+Probabilistic Solar Flare Forecasting from
+Multivariate Time Series
+Nov 5, 2026  ·  @Mohsin
+1. Introduction
+Deep learning on historical sunspot-region data can now predict solar flares well, but
+most models give only a "flare / no flare" answer and do not say how sure they are. Solar
+flares can disturb satellites, radio communication and power grids, so early and
+trustworthy forecasts are a practical need (Nishizuka et al., 2018). Since 2010, the Solar
+Dynamics Observatory has recorded magnetic parameters of every active region, and
+these records can be treated as multivariate time series (Angryk et al., 2020). Models
+such as LSTM and transformers learn from these series and reach good skill scores (Liu et
+al., 2019; Abduallah et al., 2023). Two problems remain: probabilities are often not reliable
+(Nishizuka et al., 2020), and results can change with the solar cycle or with careless data
+splitting (Wang et al., 2020; Ahmadzadeh et al., 2021). This review covers ten papers from
+Q1 journals in three groups: deep learning on historical time series, probabilistic and
+reliable forecasting, and fair data splitting and cross-cycle testing.
+2. Review of Related Work
+2.1 Deep learning on historical active-region data
+Four studies show how deep models learn from numeric, non-image data. Nishizuka et al.
+(2018) built Deep Flare Net (DeFN), a deep neural network that takes 79 features per
+sunspot region, extracted from about 300,000 SDO images (2010-2015), to predict the
+strongest flare in the next 24 hours. It was optimised for the true skill statistic (TSS) and a
+fixed 50% decision threshold, so its output is mainly a yes/no answer.
+Liu et al. (2019) were the first to apply an LSTM network. Each sample had 40 features (25
+SHARP magnetic parameters and 15 flare-history parameters) from May 2010 to May 2018,
+and a reduced set of 14-22 features worked better than all 40. Sun et al. (2022) compared
+CNN and LSTM models on two solar cycles (23 and 24). An LSTM trained on both cycles
+gave a significantly higher TSS than one trained on a single cycle, and attribution maps
+linked CNN predictions to emerging magnetic flux.
+Literature Review: Uncertainty-Aware Probabilistic Solar Flare Forecasting from Multivariate Time Series
+Page 1 of 7
+--- PAGE 2 ---
+Abduallah et al. (2023) moved to transformers with SolarFlareNet. It reads SHARP
+parameters as time series and predicts flares of class M5.0 and above, M and above, and
+C and above within 24-72 hours. It also adds a calibration-based probability method and
+runs as a near-real-time web system.
+In short, skill is mostly reported as yes/no scores such as TSS. A confidence value for each
+individual forecast is not the focus of these four papers.
+2.2 Probabilistic and reliable forecasting
+A probability is useful only if it is reliable: when a model says 30%, flares should follow in
+about 30% of such cases. Nishizuka et al. (2020) addressed this with DeFN-R. They kept
+the DeFN network but trained it to optimise the Brier skill score (BSS) instead of TSS, so
+its outputs match the observed event rate and users can pick their own threshold.
+Leka et al. (2019) compared operational flare-forecasting systems side by side with
+several metrics. Many methods beat the no-skill level, but no method was best for every
+flare definition and metric. This shows that one skill score is not enough and that
+probability quality needs its own metrics. Abduallah et al. (2023), described above, also
+add calibrated probabilities to a transformer.
+What is missing: among the papers reviewed here, none gives a confidence range for each
+individual forecast (for example, a prediction interval or an "unsure" flag).
+2.3 Benchmark data, fair testing and solar-cycle effects
+Angryk et al. (2020) released SWAN-SF, an open multivariate time-series dataset built
+from SHARP parameters of active regions between May 2010 and December 2018, with
+more than 10,000 flare reports. It is commonly used with a 12-hour observation window
+and a 24-hour prediction window, and it is available on Harvard Dataverse.
+Ahmadzadeh et al. (2021) used SWAN-SF to show that careless data splitting can inflate
+scores, because neighbouring time slices of the same region look alike (temporal
+coherence). They also discuss class imbalance, normalisation and cross-validation, and
+they favour time-series forecasting over single-time-point forecasting when these
+problems are handled.
+Wang et al. (2020) used an LSTM and found that skill changed within Solar Cycle 24: 2015-
+2018 gave better TSS and HSS than 2011-2014 for flares of class C and above, once flare
+rates were taken into account. Goodwin et al. (2024) tested decision tree, SVM and MLP
+classifiers on SWAN-SF with stationary, rolling and expanding training windows. With a
+Literature Review: Uncertainty-Aware Probabilistic Solar Flare Forecasting from Multivariate Time Series
+Page 2 of 7
+--- PAGE 3 ---
+20-month window, skill was similar across window types, feature counts and classifiers,
+and the false-positive rate rose with the solar X-ray background, so the cycle phase
+clearly matters.
+In short, time-based splits and cycle-aware testing are needed for honest results, but
+these studies use either simple classifiers or point predictions.
+3. Research Gap
+The open gap is a model that gives a reliable probability and a confidence range for each
+forecast, and is tested on a different solar cycle than the one it was trained on.
+Reliable probabilities exist (Nishizuka et al., 2020; Abduallah et al., 2023), but none of
+the reviewed papers gives a per-forecast confidence range.
+Transformers on numeric time series exist (Abduallah et al., 2023), but cycle-to-cycle
+behaviour has mainly been studied with LSTM or simple classifiers (Wang et al., 2020;
+Goodwin et al., 2024).
+Warnings about data leakage and class imbalance (Ahmadzadeh et al., 2021) are not
+yet part of every study's design.
+A March 2026 preprint applies conformal prediction to flare forecasting, but it uses
+full-disk magnetic images and regression, not historical time series, and it is not peer-
+reviewed yet (Hong et al., 2026).
+Proposed contribution: an uncertainty-aware transformer trained on SHARP / SWAN-SF
+time series from Solar Cycle 24 and tested on Cycle 25, reported with TSS, HSS, BSS and
+reliability diagrams. SWAN-SF ends in December 2018, so the Cycle 25 data must be built
+from SHARP and GOES records.
+4. Summary of Reviewed Papers
+Paper name Limitation Future work Contribution
+Deep Flare Net
+(DeFN) Model for
+Solar Flare
+Prediction
+(Nishizuka et al.,
+2018, ApJ)
+Fixed 50% yes/no
+threshold; mainly
+snapshot features,
+not sequences; 2010-
+2015 data; no
+uncertainty
+Reliable probabilities
+(taken up in DeFN-
+R); testing on later
+years
+Deep network on 79
+features per region,
+optimised for TSS
+Literature Review: Uncertainty-Aware Probabilistic Solar Flare Forecasting from Multivariate Time Series
+Page 3 of 7
+--- PAGE 4 ---
+Paper name Limitation Future work Contribution
+Predicting Solar
+Flares Using a Long
+Short-term Memory
+Network (Liu et al.,
+2019, ApJ)
+Yes/no output
+without uncertainty;
+Cycle 24 data only
+(2010-2018)
+Add uncertainty; test
+on other cycles and
+architectures
+First LSTM for flare
+prediction; 40
+inputs (25 SHARP +
+15 flare history); 14-
+22 selected
+features beat all 40
+Predicting Solar
+Flares Using CNN
+and LSTM on Two
+Solar Cycles of
+Active Region Data
+(Sun et al., 2022,
+ApJ)
+Task separates flare-
+imminent from quiet
+regions only; CNN
+used a polarity
+artifact of line-of-
+sight magnetograms;
+focus is TSS, not
+uncertainty
+Remove
+magnetogram
+artifacts; test on all
+region types and
+operational data
+CNN, LSTM and
+stacking compared
+on Cycles 23-24;
+training on both
+cycles raised LSTM
+TSS; Integrated
+Gradients
+explanation
+Operational
+prediction of solar
+flares using a
+transformer-based
+framework
+(Abduallah et al.,
+2023, Scientific
+Reports)
+Probabilities come
+from calibration
+added afterwards;
+no per-forecast
+confidence range;
+separate model per
+flare class
+Built-in uncertainty;
+one unified model;
+cross-cycle test
+SolarFlareNet:
+transformer on
+SHARP time series,
+24-72 h forecasts,
+live web system
+Reliable Probability
+Forecast of Solar
+Flares: Deep Flare
+Net-Reliable
+(DeFN-R)
+(Nishizuka et al.,
+2020, ApJ)
+Reliable on average
+but no confidence
+range per forecast;
+snapshot features on
+2010-2015 data
+Add uncertainty; test
+on later years
+Trained to optimise
+Brier skill score so
+probabilities match
+the event rate; user-
+chosen threshold
+Literature Review: Uncertainty-Aware Probabilistic Solar Flare Forecasting from Multivariate Time Series
+Page 4 of 7
+--- PAGE 5 ---
+Paper name Limitation Future work Contribution
+A Comparison of
+Flare Forecasting
+Methods. II.
+Benchmarks,
+Metrics, and
+Performance
+Results for
+Operational Solar
+Flare Forecasting
+Systems (Leka et
+al., 2019, ApJS)
+Compares existing
+operational systems
+only, no new model;
+ranking depends on
+flare definition and
+metric
+Follow-up work on
+implementation
+details and error
+patterns over time
+(later papers in the
+series)
+First direct head-to-
+head comparison
+with shared
+benchmarks and
+metrics; no single
+best method
+Multivariate time
+series dataset for
+space weather data
+analytics (Angryk
+et al., 2020,
+Scientific Data)
+Ends in 2018 (Cycle
+24 only); large flares
+are rare, so classes
+are very imbalanced
+Extend to Cycle 25;
+better rare-event
+sampling
+SWAN-SF: open
+SHARP time-series
+benchmark with
+flare labels, on
+Harvard Dataverse
+and a REST API
+How to Train Your
+Flare Prediction
+Model: Revisiting
+Robust Sampling of
+Rare Events
+(Ahmadzadeh et al.,
+2021, ApJS)
+Methods study: no
+new deep or
+probabilistic model;
+skill judged with TSS
+and HSS
+Apply the advice to
+modern deep models
+and probability
+metrics
+Showed temporal
+coherence can
+inflate scores;
+covered class
+imbalance,
+normalisation and
+cross-validation
+Predicting Solar
+Flares with
+Machine Learning:
+Investigating Solar
+Cycle Dependence
+(Wang et al., 2020,
+ApJ)
+Only periods inside
+Cycle 24; LSTM
+without uncertainty
+Test across full
+cycles, including
+Cycle 25
+Showed skill
+depends on cycle
+phase: 2015-2018
+beat 2011-2014 for
+flares of class C and
+above
+Literature Review: Uncertainty-Aware Probabilistic Solar Flare Forecasting from Multivariate Time Series
+Page 5 of 7
+--- PAGE 6 ---
+Note: ApJ = The Astrophysical Journal; ApJS = The Astrophysical Journal Supplement
+Series. The Limitation and Future work columns are written for this review's topic
+(uncertainty and cross-cycle testing) from each paper's abstract and reported results;
+check each against the full paper before submitting.
+References
+Abduallah, Y., Wang, J. T. L., Wang, H., & Xu, Y. (2023). Operational prediction of solar flares
+using a transformer-based framework. Scientific Reports, 13, 13665.
+https://doi.org/10.1038/s41598-023-40884-1
+Ahmadzadeh, A., Aydin, B., Georgoulis, M. K., Kempton, D. J., Mahajan, S. S., & Angryk, R. A.
+(2021). How to train your flare prediction model: Revisiting robust sampling of rare events.
+The Astrophysical Journal Supplement Series, 254(2), 23. https://doi.org/10.3847/1538-
+4365/abec88
+Angryk, R. A., Martens, P. C., Aydin, B., Kempton, D., Mahajan, S. S., Basodi, S., Ahmadzadeh,
+A., Cai, X., Filali Boubrahimi, S., Hamdi, S. M., Schuh, M. A., & Georgoulis, M. K. (2020).
+Multivariate time series dataset for space weather data analytics. Scientific Data, 7, 227.
+https://doi.org/10.1038/s41597-020-0548-x
+Goodwin, G. T., Sadykov, V. M., & Martens, P. C. (2024). Investigating performance trends
+of simulated real-time solar flare predictions: The impacts of training windows, data
+volumes, and the solar cycle. The Astrophysical Journal, 964(2), 163.
+https://doi.org/10.3847/1538-4357/ad276c
+Paper name Limitation Future work Contribution
+Investigating
+Performance
+Trends of Simulated
+Real-time Solar
+Flare Predictions:
+The Impacts of
+Training Windows,
+Data Volumes, and
+the Solar Cycle
+(Goodwin et al.,
+2024, ApJ)
+Simple classifiers
+only (decision tree,
+SVM, MLP); no
+uncertainty
+Deep sequence
+models; adaptive
+training windows
+Compared
+stationary, rolling
+and expanding
+windows on SWAN-
+SF; about 20
+months of data was
+enough; false
+positives followed
+the X-ray
+background
+Literature Review: Uncertainty-Aware Probabilistic Solar Flare Forecasting from Multivariate Time Series
+Page 6 of 7
+--- PAGE 7 ---
+Hong, J., Pandey, C., & Aydin, B. (2026). Uncertainty-aware solar flare regression. arXiv
+preprint (not peer-reviewed), arXiv:2603.06712. https://arxiv.org/abs/2603.06712
+Leka, K. D., Park, S.-H., Kusano, K., et al. (2019). A comparison of flare forecasting methods.
+II. Benchmarks, metrics, and performance results for operational solar flare forecasting
+systems. The Astrophysical Journal Supplement Series, 243(2), 36.
+https://doi.org/10.3847/1538-4365/ab2e12
+Liu, H., Liu, C., Wang, J. T. L., & Wang, H. (2019). Predicting solar flares using a long short-
+term memory network. The Astrophysical Journal, 877(2), 121. https://doi.org/10.3847/1538-
+4357/ab1b3c
+Nishizuka, N., Sugiura, K., Kubo, Y., Den, M., & Ishii, M. (2018). Deep Flare Net (DeFN) model
+for solar flare prediction. The Astrophysical Journal, 858(2), 113.
+https://doi.org/10.3847/1538-4357/aab9a7
+Nishizuka, N., Kubo, Y., Sugiura, K., Den, M., & Ishii, M. (2020). Reliable probability forecast
+of solar flares: Deep Flare Net-Reliable (DeFN-R). The Astrophysical Journal, 899(2), 150.
+https://doi.org/10.3847/1538-4357/aba2f2
+Sun, Z., Bobra, M. G., Wang, X., Wang, Y., Sun, H., Gombosi, T., Chen, Y., & Hero, A. (2022).
+Predicting solar flares using CNN and LSTM on two solar cycles of active region data. The
+Astrophysical Journal, 931(2), 163. https://doi.org/10.3847/1538-4357/ac64a6
+Wang, X., Chen, Y., Toth, G., Manchester, W. B., Gombosi, T. I., Hero, A. O., Jiao, Z., Sun, H.,
+Jin, M., & Liu, Y. (2020). Predicting solar flares with machine learning: Investigating solar
+cycle dependence. The Astrophysical Journal, 895(1), 3. https://doi.org/10.3847/1538-
+4357/ab89ac
+Literature Review: Uncertainty-Aware Probabilistic Solar Flare Forecasting from Multivariate Time Series
+Page 7 of 7

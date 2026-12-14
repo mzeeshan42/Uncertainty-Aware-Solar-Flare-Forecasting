@@ -1,0 +1,54 @@
+{
+  "lstm_baseline": {
+    "wall_clock_s": 0.25586509704589844,
+    "raw": {
+      "tss": 0.13333333333333333,
+      "hss": 0.1875,
+      "brier": 0.19782671103154287,
+      "bss": -0.055075792168228555,
+      "ece": 0.19821852578057184
+    },
+    "calibrated": {
+      "tss": 0.31851851851851853,
+      "hss": 0.3282442748091603,
+      "brier": 0.14002307514258336,
+      "bss": 0.2532102659062221,
+      "ece": 0.11906605946891095
+    },
+    "conformal_alpha": 0.1,
+    "conformal_qhat": 0.5875432193279266,
+    "coverage": {
+      "coverage_overall": 0.8833333333333333,
+      "mean_set_size": 1.2,
+      "empty_set_frac": 0.0,
+      "coverage_flare": 0.5777777777777777,
+      "coverage_no_flare": 0.9851851851851852
+    }
+  },
+  "tiny_transformer": {
+    "wall_clock_s": 1.781865119934082,
+    "raw": {
+      "tss": 0.3333333333333333,
+      "hss": 0.42857142857142855,
+      "brier": 0.132055458897707,
+      "bss": 0.29570421921222934,
+      "ece": 0.09575278958202237
+    },
+    "calibrated": {
+      "tss": 0.3333333333333333,
+      "hss": 0.42857142857142855,
+      "brier": 0.1392971180722742,
+      "bss": 0.2570820369478709,
+      "ece": 0.13121870728596305
+    },
+    "conformal_alpha": 0.1,
+    "conformal_qhat": 0.9311693608760834,
+    "coverage": {
+      "coverage_overall": 1.0,
+      "mean_set_size": 2.0,
+      "empty_set_frac": 0.0,
+      "coverage_flare": 1.0,
+      "coverage_no_flare": 1.0
+    }
+  }
+}
